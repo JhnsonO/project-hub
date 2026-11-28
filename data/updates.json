@@ -1382,6 +1382,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "db01c9099fb7cc9fc90aacb23491d22320ea53406f7200fe0f065a21284f6ee4"
+    },
+    {
+      "id": "chatgpt-20261128-acs-kit-shortlist",
+      "fingerprint": "1e81bdaec9b879108b397b326c5bda92ce2e1041582d9e106981fbd592caf962",
+      "date": "2026-11-28",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-tournaments-2027"
+      ],
+      "snapshot_hash": "61189ae48049fd4d978c056e15c0816e8fb8467653d2fb0326ada4b425b37e6d"
     }
   ]
 }
