@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "updated_by": "chatgpt",
   "groups": [
     "FFA",
@@ -4351,8 +4351,8 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "In progress · supplier quote pending",
-      "summary": "The live order scope has been reconciled and reusable supplier product assets are ready. Final quantities, sizes, branding, pricing, delivery, artwork proofs and production approval remain open.",
+      "status": "In progress · consolidated supplier batch under review",
+      "summary": "The private working register now consolidates order specifications, current mockup references and batch decisions. Final review, current supplier pricing, delivery, artwork proofs and production approval remain open.",
       "milestones": [
         {
           "name": "Order records established",
@@ -4367,9 +4367,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Finalise the outstanding order details and supplier quote, including sizes, branding, pricing, delivery and artwork proofs, before production approval.",
-      "watch": "The supplier pack is ready, but the quote remains a draft and no production approval has been given.",
-      "updated": "27 NOV",
+      "next_step": "Review the consolidated batch, resolve remaining sizes, quantities, artwork, pricing and delivery, then send the approved selection for a supplier quote.",
+      "watch": "The consolidated register is ready for review, but it has not been submitted to the supplier and production is not approved.",
+      "updated": "28 NOV",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -4420,8 +4420,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "Outstanding clothing scope has been reconciled and supplier materials are ready. Final quantities, sizes, branding, pricing, delivery and artwork proofs remain open; this is not purchase or production approval.",
-          "last_touched": "2026-11-27",
+          "note": "The private register now consolidates standard and custom specifications, current mockup references and fit mapping. Final sizes, quantities, artwork, pricing and delivery remain open.",
+          "last_touched": "2026-11-28",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -4525,6 +4525,30 @@
           ],
           "date_basis": "observed",
           "date_note": "Library metadata verified both supplier assets were created on 27 November 2026."
+        },
+        {
+          "id": "merch-consolidated-batch",
+          "name": "Consolidate order specifications and mockup references",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "The protected master now includes consolidated orders, current mockup references and a dated decision handover. This verifies the working batch, not supplier submission or production approval.",
+          "last_touched": "2026-11-28",
+          "lane": "Restock",
+          "start": "2026-11-28",
+          "end": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "depends_on": [
+            "merch-supplier-assets"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "28 November consolidated batch handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "The new protected spreadsheet tabs and handover were saved and read back on 28 November 2026."
         }
       ],
       "target_asked_on": "2026-10-29"
@@ -7407,6 +7431,318 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1qQ7738ArLwK_Y61QwMzrLfgC-sgx2_R2PfAeUqTDoEo/edit",
               "label": "Personal Car Purchase board and handover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic-african-foods",
+      "name": "Classic African Foods Operations",
+      "mono": "CF",
+      "group": "Personal",
+      "status": "Discovery · EPOS and pilot scope open",
+      "summary": "Operations and website discovery has started. The current website catalogue does not reliably reflect the shops; the next milestone is to identify the till and stock workflow and scope a one-branch pilot.",
+      "milestones": [
+        {
+          "name": "Review the current website",
+          "status": "done"
+        },
+        {
+          "name": "Map till and stock workflow",
+          "status": "doing"
+        },
+        {
+          "name": "Run a one-branch catalogue pilot",
+          "status": "todo"
+        },
+        {
+          "name": "Expand verified products and branches",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Identify the EPOS or stock system used by the shops and obtain a sample product and stock export from one pilot branch.",
+      "watch": "Do not launch online stock or checkout until the branch workflow, catalogue authority and stock accuracy have been validated.",
+      "updated": "28 NOV",
+      "target_asked_on": "2026-11-28",
+      "questions": [
+        {
+          "id": "classic-african-foods-epos",
+          "text": "Which EPOS system do the shops use?",
+          "asked_on": "2026-11-28"
+        }
+      ],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit"
+      },
+      "tasks": [
+        {
+          "id": "classic-african-foods-001",
+          "name": "Review the current public website and catalogue",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "The public site was reviewed and Johnson confirmed much of the displayed range is not sold. This establishes the discovery gap, not a completed catalogue audit.",
+          "last_touched": "2026-11-28",
+          "start": "2026-11-28",
+          "end": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "lane": "Discovery",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit",
+              "label": "Operations board and handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Website review and project discovery were recorded on 28 November 2026."
+        },
+        {
+          "id": "classic-african-foods-002",
+          "name": "Identify the EPOS system and obtain a sample export",
+          "status": "doing",
+          "owner": null,
+          "note": "Confirm the exact till or stock system and obtain a non-sensitive sample product and stock export from one branch.",
+          "last_touched": "2026-11-28",
+          "lane": "Systems",
+          "depends_on": [
+            "classic-african-foods-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit",
+              "label": "Operations board and handover"
+            }
+          ]
+        },
+        {
+          "id": "classic-african-foods-003",
+          "name": "Map one branch’s stock and order workflow",
+          "status": "todo",
+          "owner": null,
+          "note": "Walk through receiving, a till sale, stock adjustment, customer enquiry and collection-order exception with the pilot branch.",
+          "last_touched": "2026-11-28",
+          "lane": "Operations",
+          "depends_on": [
+            "classic-african-foods-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit",
+              "label": "Operations board and handover"
+            }
+          ]
+        },
+        {
+          "id": "classic-african-foods-004",
+          "name": "Clean a pilot product catalogue",
+          "status": "todo",
+          "owner": null,
+          "note": "Verify a limited product range, pack sizes, channel eligibility, store details and branch stock before publishing.",
+          "last_touched": "2026-11-28",
+          "lane": "Catalogue",
+          "depends_on": [
+            "classic-african-foods-003"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit",
+              "label": "Operations board and handover"
+            }
+          ]
+        },
+        {
+          "id": "classic-african-foods-005",
+          "name": "Pilot collection and stock handling",
+          "status": "blocked",
+          "owner": null,
+          "note": "Test a limited collection flow only after till capability, catalogue ownership and stock accuracy are established.",
+          "last_touched": "2026-11-28",
+          "lane": "Pilot",
+          "depends_on": [
+            "classic-african-foods-004"
+          ],
+          "blocked_reason": "EPOS capability and stock workflow are not yet known",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1NKiCR72LjKngJAsX1osWX-yAQ5lWAJvWwyqH3NWoF5U/edit",
+              "label": "Operations board and handover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffa-tournaments-2027",
+      "name": "FFA 2027 Tournament Programme",
+      "mono": "FT",
+      "group": "FFA",
+      "status": "Planning · ACS date and supplier checks open",
+      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS as the first delivery focus. The initial event sequence and ACS operating model are agreed; exact dates, current quotes and delivery roles remain open.",
+      "milestones": [
+        {
+          "name": "Define the 2027 programme",
+          "status": "done"
+        },
+        {
+          "name": "Confirm ACS feasibility",
+          "status": "doing"
+        },
+        {
+          "name": "Prepare and deliver ACS",
+          "status": "todo"
+        },
+        {
+          "name": "Adapt the model for later events",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Choose the ACS month, obtain current supplier and venue quotes, and set the kit order deadline before launch planning.",
+      "watch": "The event sequence and working model are agreed, but dates, costs, supplier lead times and operating assignments are not final.",
+      "updated": "28 NOV",
+      "target_asked_on": "2026-11-28",
+      "questions": [
+        {
+          "id": "ffa-tournaments-2027-acs-month",
+          "text": "Should the ACS tournament run in March or April 2027?",
+          "asked_on": "2026-11-28"
+        }
+      ],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit"
+      },
+      "tasks": [
+        {
+          "id": "ffa-tournaments-2027-001",
+          "name": "Define the initial 2027 tournament programme",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Four events are planned, possibly five, with ACS first followed by Church, General and Freshers tournaments. Proposed windows remain unconfirmed.",
+          "last_touched": "2026-11-28",
+          "start": "2026-11-27",
+          "end": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "lane": "Programme",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Initial planning was recorded across 27 and 28 November 2026."
+        },
+        {
+          "id": "ffa-tournaments-2027-002",
+          "name": "Agree the working ACS participation and kit model",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "The team format, personalised kit inclusion, prize structure and spectator model are agreed privately. Financial terms stay out of the public hub.",
+          "last_touched": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "lane": "ACS model",
+          "depends_on": [
+            "ffa-tournaments-2027-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-003",
+          "name": "Choose the ACS date",
+          "status": "doing",
+          "owner": null,
+          "note": "March or April 2027 is proposed. The exact date is not confirmed.",
+          "last_touched": "2026-11-28",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-004",
+          "name": "Refresh supplier and venue quotes",
+          "status": "doing",
+          "owner": null,
+          "note": "Confirm current kit pricing, shipping, lead time, artwork requirements, venue availability and the order deadline before commitment.",
+          "last_touched": "2026-11-28",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-005",
+          "name": "Confirm ACS outreach, promotion and event operations",
+          "status": "todo",
+          "owner": null,
+          "note": "Assign outreach, registration, promotion and event-day roles after the date and supplier lead time are known.",
+          "last_touched": "2026-11-28",
+          "lane": "ACS preparation",
+          "depends_on": [
+            "ffa-tournaments-2027-003",
+            "ffa-tournaments-2027-004"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-006",
+          "name": "Prepare briefs for the later 2027 tournaments",
+          "status": "todo",
+          "owner": null,
+          "note": "Adapt the accepted ACS model for the Church, General and Freshers tournaments after the first event plan is stable.",
+          "last_touched": "2026-11-28",
+          "lane": "Later events",
+          "depends_on": [
+            "ffa-tournaments-2027-005"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
             }
           ]
         }
