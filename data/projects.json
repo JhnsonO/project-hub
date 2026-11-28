@@ -7588,7 +7588,7 @@
       "mono": "FT",
       "group": "FFA",
       "status": "Planning · ACS date and supplier checks open",
-      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS as the first delivery focus. The initial event sequence and ACS operating model are agreed; exact dates, current quotes and delivery roles remain open.",
+      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS as the first delivery focus. The initial event sequence and ACS operating model are agreed; exact dates, current quotes and delivery roles remain open. A provisional 20-design ACS kit shortlist and clash plan are recorded.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -7737,6 +7737,26 @@
           "lane": "Later events",
           "depends_on": [
             "ffa-tournaments-2027-005"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-007",
+          "name": "Shortlist ACS kits and plan for colour clashes",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Twenty provisional kit designs were selected. Group allocation and supplier confirmation remain open.",
+          "last_touched": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-002"
           ],
           "evidence": [
             {
