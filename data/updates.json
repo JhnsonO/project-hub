@@ -1392,6 +1392,17 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "61189ae48049fd4d978c056e15c0816e8fb8467653d2fb0326ada4b425b37e6d"
+    },
+    {
+      "id": "chatgpt-20261129-daily-catchup-acs-merch-01",
+      "fingerprint": "ef03d1caf58c0558799f072662ebe8badeea271132d53d63979280c4243c16c2",
+      "date": "2026-11-29",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-tournaments-2027",
+        "merch"
+      ],
+      "snapshot_hash": "d73b193914b9edf847a5270959b17359f47af494a168802369aff2d8dca2c669"
     }
   ]
 }
