@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "updated_by": "chatgpt",
   "groups": [
     "FFA",
@@ -4351,8 +4351,8 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "In progress · consolidated supplier batch under review",
-      "summary": "The private working register now consolidates order specifications, current mockup references and batch decisions. Final review, current supplier pricing, delivery, artwork proofs and production approval remain open.",
+      "status": "In progress · final quantities block supplier handoff",
+      "summary": "The supplier is waiting for the final selection. The protected batch is consolidated, but remaining quantities, sizes, fit mapping, branding, artwork, pricing and delivery details must be resolved before submission.",
       "milestones": [
         {
           "name": "Order records established",
@@ -4367,9 +4367,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Review the consolidated batch, resolve remaining sizes, quantities, artwork, pricing and delivery, then send the approved selection for a supplier quote.",
-      "watch": "The consolidated register is ready for review, but it has not been submitted to the supplier and production is not approved.",
-      "updated": "28 NOV",
+      "next_step": "Reconcile and read back the remaining quantities, sizes, fit mapping, branding and artwork, then submit the approved batch for a supplier quote.",
+      "watch": "The supplier is ready for the final quantities, but the batch has not been submitted and production is not approved.",
+      "updated": "29 NOV",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -4420,8 +4420,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "The private register now consolidates standard and custom specifications, current mockup references and fit mapping. Final sizes, quantities, artwork, pricing and delivery remain open.",
-          "last_touched": "2026-11-28",
+          "note": "The supplier is waiting for final quantities. The protected register confirms unresolved product quantities and sizes remain; all specifications must be reconciled and read back before handoff.",
+          "last_touched": "2026-11-29",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -7587,8 +7587,8 @@
       "name": "FFA 2027 Tournament Programme",
       "mono": "FT",
       "group": "FFA",
-      "status": "Planning · ACS date and supplier checks open",
-      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS as the first delivery focus. The initial event sequence and ACS operating model are agreed; exact dates, current quotes and delivery roles remain open. A provisional 20-design ACS kit shortlist and clash plan are recorded.",
+      "status": "Planning · shortlist verification and ACS date open",
+      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS first. A provisional 20-design visual kit shortlist exists, while the full catalogue audit, supplier validation, exact date and current quotes remain open.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -7607,9 +7607,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Choose the ACS month, obtain current supplier and venue quotes, and set the kit order deadline before launch planning.",
-      "watch": "The event sequence and working model are agreed, but dates, costs, supplier lead times and operating assignments are not final.",
-      "updated": "28 NOV",
+      "next_step": "Validate the 20-design shortlist with the supplier, complete the detailed clash matrix, choose the ACS month and set the kit order deadline.",
+      "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
+      "updated": "29 NOV",
       "target_asked_on": "2026-11-28",
       "questions": [
         {
@@ -7751,8 +7751,8 @@
           "name": "Shortlist ACS kits and plan for colour clashes",
           "status": "done",
           "owner": "chatgpt",
-          "note": "Twenty provisional kit designs were selected. Group allocation and supplier confirmation remain open.",
-          "last_touched": "2026-11-28",
+          "note": "A four-page artifact contains 20 named visual kit references across four provisional groups. The visual shortlist is complete, but it is not a whole-catalogue or supplier-validated approval.",
+          "last_touched": "2026-11-29",
           "completed_on": "2026-11-28",
           "lane": "ACS feasibility",
           "depends_on": [
@@ -7763,6 +7763,25 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "2027 tournament board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-008",
+          "name": "Validate the ACS shortlist and complete the clash audit",
+          "status": "doing",
+          "owner": null,
+          "note": "Confirm supplier availability, sizing, personalisation, full front/back proofs and the order deadline; add full-resolution references and a formal pairwise clash matrix before final kit approval.",
+          "last_touched": "2026-11-29",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-007"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "29 November shortlist verification handover"
             }
           ]
         }
