@@ -4676,7 +4676,7 @@
       "mono": "PC",
       "group": "FFA",
       "status": "Players page live (unlinked) · profile route live · 56 draft cards loaded · stats from 4 Jan",
-      "summary": "The read-only player-card experience is live at the unlinked /players URL with nine approved starter display names and tiers. The backend feed still has no published cards, so the Squarespace embed supplies the current roster and profiles show zero stats until verified season data begins. The public profile route is deployed; player accounts and claiming remain out of scope. Johnson also confirmed that verified scorer, assister and missing-goal contributions should earn rewards; the values and abuse controls are not yet designed. On 25 Nov the staff Player cards screen was deployed and its staff-only test season was enabled from 1 Nov for live-session checking; the public Players page remains launch-gated with zero stats until 4 Jan 2027.",
+      "summary": "The read-only player-card experience is live at the unlinked /players URL with nine approved starter display names and tiers. The backend feed still has no published cards, so the Squarespace embed supplies the current roster and profiles show zero stats until verified season data begins. The public profile route is deployed; player accounts and claiming remain out of scope. Johnson also confirmed that verified scorer, assister and missing-goal contributions should earn rewards; the values and abuse controls are not yet designed. On 25 Nov the staff Player cards screen was deployed and its staff-only test season was enabled from 1 Nov for live-session checking; the public Players page remains launch-gated with zero stats until 4 Jan 2027. On 30 Nov the eight-character public registration and real level-reward direction were agreed; player attendance corrections are planned, not deployed.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -4699,9 +4699,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Reconcile one Monday, weekday and Saturday from booking to verified result and player credit before promoting January statistics.",
+      "next_step": "Reconcile one Monday, weekday and Saturday from booking to verified result and player credit before promoting January statistics. Design registration migration and attendance claims, then cost the proposed prize ladder.",
       "watch": "The live unlinked /players page currently shows nine starter cards from the Squarespace embed, while all backend draft records remain private and unpublished. Attendance, goals, assists, POTM, photos and Media links stay pending until verified data exists. Keep shared-booker names separate and same-name records under different contacts. No player accounts or claim flow. The material-specific 3D badge direction is accepted as a prototype, but inspector integration and desktop/mobile browser verification remain open. Contributor rewards are a confirmed direction only: no values, anti-abuse rules or missing-goal infrastructure are agreed. The staff-only test season is live from 1 Nov; public profiles stay at zero until 4 Jan. Older goals and assists can be absent where footage credits are still stored only as names. The centred-wisp/full-rim flame artifact is the preferred prototype reference, but its current readback is not browser or physical-phone acceptance. On 26 Nov Johnson selected a newer gold/amber rim ribbon with a violet-tipped top-centre wisp and required a text-free multi-angle source pack. The updated interactive artifact exists, but Johnson rejected an earlier derivative and final visual acceptance, independent browser verification and physical-phone performance remain open.",
-      "updated": "30 NOV",
+      "updated": "2026-11-30",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -6415,6 +6415,81 @@
               "label": "26 November flame reference and 3D source-pack handover"
             }
           ]
+        },
+        {
+          "last_touched": "2026-11-30",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ],
+          "id": "cards-registration-reward-design",
+          "name": "Agree player registration and level-reward direction",
+          "status": "done",
+          "completed_on": "2026-11-30",
+          "depends_on": [],
+          "note": "Eight-character public registration format agreed; players help report missing attendance and levels should unlock real prizes. Design only, not deployed."
+        },
+        {
+          "last_touched": "2026-11-30",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ],
+          "id": "cards-public-registration-build",
+          "name": "Implement permanent public player registration and lookup",
+          "status": "todo",
+          "depends_on": [
+            "cards-registration-reward-design"
+          ],
+          "note": "Retain stable internal identity; migrate existing cards safely and verify uniqueness and existing links."
+        },
+        {
+          "last_touched": "2026-11-30",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ],
+          "id": "cards-attendance-claims",
+          "name": "Extend Results review to missing attendance",
+          "status": "todo",
+          "depends_on": [
+            "cards-public-registration-build"
+          ],
+          "note": "Reuse existing staff approval flow, prevent duplicate attendance and replay points after verified corrections."
+        },
+        {
+          "last_touched": "2026-11-30",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ],
+          "id": "cards-level-prize-plan",
+          "name": "Cost and approve tier rewards and redemption rules",
+          "status": "todo",
+          "depends_on": [
+            "cards-registration-reward-design"
+          ],
+          "note": "Prize ladder is provisional; assess progression, eligibility, fulfilment and safe redemption before public promises."
         }
       ]
     },
