@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "updated_by": "chatgpt",
   "groups": [
     "FFA",
@@ -13,7 +13,7 @@
       "name": "FFA Website",
       "mono": "FW",
       "group": "FFA",
-      "status": "Live · MNL standings sync blocked",
+      "status": "Live · MNL standings populated",
       "summary": "The MNL result panels include the 9 and 16 November fixtures, but a fresh public check on 23 November still showed zero games and zero points in the leaderboard and season statistics. The standings projection needs repair; the existing site, shop and partner QA backlog remains open.",
       "milestones": [
         {
@@ -29,9 +29,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Trace the MNL table and season-statistics data source for the 9 and 16 November results, repair the projection and verify a clean public reload; then continue the existing mobile, SEO and checkout backlog.",
+      "next_step": "Reconcile November fixtures against individual standings.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "23 NOV",
+      "updated": "2026-11-30",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -656,13 +656,12 @@
         {
           "id": "web-031",
           "name": "Reconcile MNL results with the public table and stats",
-          "status": "blocked",
+          "status": "doing",
           "owner": null,
-          "note": "Fresh public readback on 23 November showed the 9 and 16 November result panels, but the leaderboard and season statistics still displayed zero games and zero points. Preserve the results, repair the standings projection and verify a clean reload; do not infer unresolved scorers or assists.",
-          "last_touched": "2026-11-23",
+          "note": "Live desktop standings populated on 30 November. Reconcile individual fixture contributions before closing.",
+          "last_touched": "2026-11-30",
           "lane": "Monday league",
           "depends_on": [],
-          "blocked_reason": "Results are live but the standings projection remains at zero",
           "evidence": [
             {
               "provider": "Google",
@@ -4700,9 +4699,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Compare the latest interactive badge directly against the two supplied flame videos and the three-view source pack, correct side and rear mismatches, then obtain visual approval and run a physical-phone check before Players integration. Also spot-check staff card previews against real sessions, re-paste the current /players Code Block and define the verified-contribution reward proposal.",
+      "next_step": "Reconcile one Monday, weekday and Saturday from booking to verified result and player credit before promoting January statistics.",
       "watch": "The live unlinked /players page currently shows nine starter cards from the Squarespace embed, while all backend draft records remain private and unpublished. Attendance, goals, assists, POTM, photos and Media links stay pending until verified data exists. Keep shared-booker names separate and same-name records under different contacts. No player accounts or claim flow. The material-specific 3D badge direction is accepted as a prototype, but inspector integration and desktop/mobile browser verification remain open. Contributor rewards are a confirmed direction only: no values, anti-abuse rules or missing-goal infrastructure are agreed. The staff-only test season is live from 1 Nov; public profiles stay at zero until 4 Jan. Older goals and assists can be absent where footage credits are still stored only as names. The centred-wisp/full-rim flame artifact is the preferred prototype reference, but its current readback is not browser or physical-phone acceptance. On 26 Nov Johnson selected a newer gold/amber rim ribbon with a violet-tipped top-centre wisp and required a text-free multi-angle source pack. The updated interactive artifact exists, but Johnson rejected an earlier derivative and final visual acceptance, independent browser verification and physical-phone performance remain open.",
-      "updated": "26 NOV",
+      "updated": "2026-11-30",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
