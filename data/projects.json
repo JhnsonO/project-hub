@@ -4675,8 +4675,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Players page live (unlinked) · profile route live · 56 draft cards loaded · stats from 4 Jan",
-      "summary": "The read-only player-card experience is live at the unlinked /players URL with nine approved starter display names and tiers. The backend feed still has no published cards, so the Squarespace embed supplies the current roster and profiles show zero stats until verified season data begins. The public profile route is deployed; player accounts and claiming remain out of scope. Johnson also confirmed that verified scorer, assister and missing-goal contributions should earn rewards; the values and abuse controls are not yet designed. On 25 Nov the staff Player cards screen was deployed and its staff-only test season was enabled from 1 Nov for live-session checking; the public Players page remains launch-gated with zero stats until 4 Jan 2027.",
+      "status": "Players live · preseason stats approved · registration and reporting design agreed",
+      "summary": "The read-only player-card experience is live at the unlinked /players URL with nine approved starter display names and tiers. The backend feed still has no published cards, so the Squarespace embed supplies the current roster and profiles show zero stats until verified season data begins. The public profile route is deployed; player accounts and claiming remain out of scope. Johnson also confirmed that verified scorer, assister and missing-goal contributions should earn rewards; the values and abuse controls are not yet designed. On 25 Nov the staff Player cards screen was deployed and its staff-only test season was enabled from 1 Nov for live-session checking; the public Players page remains launch-gated with zero stats until 4 Jan 2027. On 30 Nov Johnson approved public preseason match statistics before the 4 Jan official reset, an immutable eight-character public player registration format, Results-page attendance reporting using a player card or registration, and real prizes tied to levels. These product decisions are recorded but the registration migration, reporting flow, reward values and production acceptance are not deployed.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -4699,8 +4699,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Reconcile one Monday, weekday and Saturday from booking to verified result and player credit before promoting January statistics.",
-      "watch": "The live unlinked /players page currently shows nine starter cards from the Squarespace embed, while all backend draft records remain private and unpublished. Attendance, goals, assists, POTM, photos and Media links stay pending until verified data exists. Keep shared-booker names separate and same-name records under different contacts. No player accounts or claim flow. The material-specific 3D badge direction is accepted as a prototype, but inspector integration and desktop/mobile browser verification remain open. Contributor rewards are a confirmed direction only: no values, anti-abuse rules or missing-goal infrastructure are agreed. The staff-only test season is live from 1 Nov; public profiles stay at zero until 4 Jan. Older goals and assists can be absent where footage credits are still stored only as names. The centred-wisp/full-rim flame artifact is the preferred prototype reference, but its current readback is not browser or physical-phone acceptance. On 26 Nov Johnson selected a newer gold/amber rim ribbon with a violet-tipped top-centre wisp and required a text-free multi-angle source pack. The updated interactive artifact exists, but Johnson rejected an earlier derivative and final visual acceptance, independent browser verification and physical-phone performance remain open.",
+      "next_step": "Verify the open player identity and substitution changes, then build and backfill eight-character registrations, reuse the claims queue for attendance reports and dry-run level-prize liability before approving any public reward promise.",
+      "watch": "The live unlinked /players page currently shows nine starter cards from the Squarespace embed, while all backend draft records remain private and unpublished. Attendance, goals, assists, POTM, photos and Media links stay pending until verified data exists. Keep shared-booker names separate and same-name records under different contacts. No player accounts or claim flow. The material-specific 3D badge direction is accepted as a prototype, but inspector integration and desktop/mobile browser verification remain open. Contributor rewards are a confirmed direction only: no values, anti-abuse rules or missing-goal infrastructure are agreed. The staff-only test season is live from 1 Nov; public profiles stay at zero until 4 Jan. Older goals and assists can be absent where footage credits are still stored only as names. The centred-wisp/full-rim flame artifact is the preferred prototype reference, but its current readback is not browser or physical-phone acceptance. On 26 Nov Johnson selected a newer gold/amber rim ribbon with a violet-tipped top-centre wisp and required a text-free multi-angle source pack. The updated interactive artifact exists, but Johnson rejected an earlier derivative and final visual acceptance, independent browser verification and physical-phone performance remain open. The 30 Nov registration, player-reporting and level-prize direction is approved as design only. Keep stable player IDs and aliases underneath the public registration; Acuity bookings support session linkage but do not alone prove attendance. Prize values, eligibility, fulfilment, abuse controls and retroactive treatment remain unapproved.",
       "updated": "30 NOV",
       "target_asked_on": "2026-11-06",
       "questions": [
@@ -4739,8 +4739,8 @@
           "name": "Verify attendance sources and deduplication rules",
           "status": "doing",
           "owner": null,
-          "note": "Recovered 272 historical TicketSource event booking CSVs and compared with the October Stripe identity audit. Source coverage, identity matching and physical attendance verification remain incomplete. Private detailed work is in the canonical handover.",
-          "last_touched": "2026-11-07",
+          "note": "Reconcile booking aliases, substitutions and shared contacts against the permanent player identity. The 30 Nov audit confirmed that display names cannot be the identity key and Acuity bookings do not alone prove attendance.",
+          "last_touched": "2026-11-30",
           "lane": "Data",
           "depends_on": [],
           "evidence": [
@@ -4929,8 +4929,8 @@
           "name": "Verify physical attendance and resolve historic player identities",
           "status": "todo",
           "owner": null,
-          "note": "Resolve anonymous/shared bookings, overlapping payment records and cancelled/no-show cases using complete Acuity/TicketSource exports and session check-in data. Do not publish individual data or award milestones until verified.",
-          "last_touched": "2026-11-07",
+          "note": "Resolve existing roster aliases and unmatched historical records before publishing competitive stats. Preserve history when renaming a player and keep ambiguous people separate until staff-confirmed.",
+          "last_touched": "2026-11-30",
           "lane": "Data",
           "depends_on": [
             "cards-010"
@@ -6205,10 +6205,10 @@
         {
           "id": "cards-075",
           "name": "Design verified contribution rewards",
-          "status": "todo",
+          "status": "doing",
           "owner": null,
-          "note": "Reward verified identification of scorers, assisters and missing goals instead of relying only on penalties for wrong calls. Define eligible actions, staff approval and abuse controls before assigning Tier Points; missing-goal reporting infrastructure is deferred.",
-          "last_touched": "2026-11-23",
+          "note": "Johnson confirmed real prizes tied to levels as the participation direction. Model incremental cost, eligibility, fulfilment, redemption and seeded-tier treatment before approving values or publishing promises.",
+          "last_touched": "2026-11-30",
           "lane": "Product",
           "depends_on": [],
           "evidence": [
@@ -6414,6 +6414,31 @@
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "26 November flame reference and 3D source-pack handover"
             }
+          ]
+        },
+        {
+          "id": "cards-078",
+          "name": "Backfill immutable eight-character player registrations",
+          "status": "todo",
+          "owner": null,
+          "note": "Use the approved initial-plus-joining-year-plus-random format for a unique public registration while retaining the existing permanent player ID as the internal identity key. Migration, collision handling and lookup are not built.",
+          "last_touched": "2026-11-30",
+          "lane": "Player identity",
+          "depends_on": [
+            "cards-001",
+            "cards-011"
+          ]
+        },
+        {
+          "id": "cards-079",
+          "name": "Build Results-page attendance reporting",
+          "status": "todo",
+          "owner": null,
+          "note": "Allow players to report a missed session using their player card link or registration. Reuse staff review and preserve corrections; do not turn an Acuity booking into verified attendance automatically.",
+          "last_touched": "2026-11-30",
+          "lane": "Player reporting",
+          "depends_on": [
+            "cards-078"
           ]
         }
       ]
@@ -7077,8 +7102,8 @@
       "name": "UK Medical Registration",
       "mono": "MR",
       "group": "Personal",
-      "status": "Qualification evidence in progress",
-      "summary": "Johnson is preparing a GMC full-registration application using a Romanian medical qualification. Current GMC guidance rules out provisional registration for Romanian graduates; the final diploma title and eligibility without internship or residency need confirmation before verification or application.",
+      "status": "Early diploma request drafted · send pending",
+      "summary": "Johnson is preparing a GMC full-registration application using a Romanian medical qualification. Current GMC guidance rules out provisional registration for Romanian graduates; the final diploma title and eligibility without internship or residency need confirmation before verification or application. On 30 Nov an early-release email was drafted and revised, but no sending evidence was found.",
       "milestones": [
         {
           "name": "Verify the GMC route",
@@ -7097,9 +7122,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Obtain the final Romanian diploma, confirm its exact title and ask GMC to confirm the full-registration route given no internship or residency before paying for EPIC verification or applying.",
+      "next_step": "Send the prepared early-release request, retain the university response, then verify the exact diploma title before changing the GMC or EPIC steps.",
       "watch": "GMC says Romanian graduates cannot apply for provisional registration. If the final degree title is not the listed Romanian qualification, an equivalence document may be required. No application or verification has been completed.",
-      "updated": "24 NOV",
+      "updated": "30 NOV",
       "target_asked_on": "2026-11-24",
       "questions": [
         {
@@ -7140,8 +7165,8 @@
           "name": "Obtain and verify the final Romanian medical diploma",
           "status": "doing",
           "owner": null,
-          "note": "Obtain the final diploma and confirm its exact title and award date. The current temporary certificate has not been confirmed as sufficient for the application.",
-          "last_touched": "2026-11-24",
+          "note": "An early-release email is drafted. Send it, retain the response and verify the exact diploma title and award date when received.",
+          "last_touched": "2026-11-30",
           "lane": "Evidence",
           "depends_on": [
             "medical-registration-001"
@@ -7291,6 +7316,16 @@
               "label": "UK Medical Registration board and handover"
             }
           ]
+        },
+        {
+          "id": "medical-registration-010",
+          "name": "Send the early diploma release request",
+          "status": "doing",
+          "owner": null,
+          "note": "The email draft and supporting document are ready. No sending evidence was found, so submission and university acknowledgement remain open.",
+          "last_touched": "2026-11-30",
+          "lane": "Qualification evidence",
+          "depends_on": []
         }
       ]
     },
@@ -7783,6 +7818,104 @@
               "label": "29 November shortlist verification handover"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "ffa-social",
+      "name": "FFA Social Media",
+      "mono": "SM",
+      "group": "FFA",
+      "status": "Cross-platform testing active · Monday cadence agreed",
+      "summary": "A 30 Nov FFA social meeting recorded reach improving to about 3,000 views. Johnson agreed to keep testing content across TikTok and Instagram, post and interact on Mondays, investigate Buffer and complete an agreed collaborator follow-up. Camera upgrades are planned for mid-to-late 2027, with goal-camera supplementation under consideration.",
+      "milestones": [
+        {
+          "name": "Establish weekly cadence",
+          "status": "doing"
+        },
+        {
+          "name": "Identify repeatable content formats",
+          "status": "doing"
+        },
+        {
+          "name": "Decide scheduling workflow",
+          "status": "doing"
+        },
+        {
+          "name": "Plan capture upgrade",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Run the Monday post-and-interact cycle, record cross-platform results, confirm the collaborator follow-up and complete a practical Buffer keep-or-reject test.",
+      "watch": "The approximately 3,000-view result is meeting evidence, not a guaranteed baseline. The collaborator follow-up, Buffer adoption and equipment work are not complete. No camera purchase is approved.",
+      "updated": "30 NOV",
+      "target": null,
+      "target_asked_on": "2026-11-30",
+      "questions": [
+        {
+          "id": "ffa-social-testing-exit",
+          "text": "What result should end the current content-testing phase?",
+          "asked_on": "2026-11-30"
+        }
+      ],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1GJ_KDDMX4O6F5k1VT9saQlu983V4O3U3vQ8IMbNXhgs/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1GJ_KDDMX4O6F5k1VT9saQlu983V4O3U3vQ8IMbNXhgs/edit"
+      },
+      "tasks": [
+        {
+          "id": "ffa-social-001",
+          "name": "Test content formats across TikTok and Instagram",
+          "status": "doing",
+          "owner": null,
+          "note": "Continue cross-platform tests and record which formats repeat the recent improvement rather than relying on one result.",
+          "last_touched": "2026-11-30",
+          "lane": "Content",
+          "depends_on": []
+        },
+        {
+          "id": "ffa-social-002",
+          "name": "Post and interact on Mondays",
+          "status": "doing",
+          "owner": null,
+          "note": "Weekly operating cadence agreed on 30 Nov.",
+          "last_touched": "2026-11-30",
+          "lane": "Cadence",
+          "depends_on": []
+        },
+        {
+          "id": "ffa-social-003",
+          "name": "Complete the agreed collaborator follow-up",
+          "status": "doing",
+          "owner": null,
+          "note": "Johnson committed to the follow-up on 30 Nov; completion has not been verified.",
+          "last_touched": "2026-11-30",
+          "lane": "Coordination",
+          "depends_on": []
+        },
+        {
+          "id": "ffa-social-004",
+          "name": "Test Buffer and decide whether to adopt it",
+          "status": "doing",
+          "owner": null,
+          "note": "Run a practical scheduling/workflow test and record a keep-or-reject decision.",
+          "last_touched": "2026-11-30",
+          "lane": "Workflow",
+          "depends_on": []
+        },
+        {
+          "id": "ffa-social-005",
+          "name": "Review camera and goal-camera upgrade options",
+          "status": "todo",
+          "owner": null,
+          "note": "Camera upgrade is targeted for mid-to-late 2027; goal-camera supplementation is a candidate, not an approved purchase.",
+          "last_touched": "2026-11-30",
+          "lane": "Capture",
+          "depends_on": []
         }
       ]
     }
