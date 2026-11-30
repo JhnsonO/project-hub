@@ -1414,6 +1414,16 @@
         "cards"
       ],
       "snapshot_hash": "87e2cdda1fafa24216cf6cc986e583e576a9979717cb8487cbd9435e54de9e4a"
+    },
+    {
+      "id": "chatgpt-20261130-ffa-registration-rewards-01",
+      "fingerprint": "432b49e662ab823ff11a949bfdd9618f4c01d6a87ee5269a5c66e57571eceba5",
+      "date": "2026-11-30",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "d3f463b07193a32a46edaa395d83da92e26a54d064cb3a7fc02ccc7358121202"
     }
   ]
 }
