@@ -1417,13 +1417,13 @@
     },
     {
       "id": "chatgpt-20261130-ffa-registration-rewards-01",
-      "fingerprint": "432b49e662ab823ff11a949bfdd9618f4c01d6a87ee5269a5c66e57571eceba5",
+      "fingerprint": "25cd15076cfdd64235d4ad3ab7ab94e887747f2151bdd07a4d59a22bf35d2c73",
       "date": "2026-11-30",
       "editor": "chatgpt",
       "projects": [
         "cards"
       ],
-      "snapshot_hash": "d3f463b07193a32a46edaa395d83da92e26a54d064cb3a7fc02ccc7358121202"
+      "snapshot_hash": "a1ce0c1c1251f3ddeee0cf3dd585767e54936c1847338a0baa9f447233901439"
     }
   ]
 }
