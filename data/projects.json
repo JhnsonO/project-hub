@@ -4699,8 +4699,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Reconcile booked sessions against attendance, then verify score confirmation and points replay with a Monday, weekday and Saturday session.",
-      "watch": "The public preseason is active. Attendance completeness and the end-to-end Tier Points flow still need production verification before January.",
+      "next_step": "Resolve unmatched calendar slots and complete roster and score verification before the January reset.",
+      "watch": "November production replay verified. Calendar mapping, complete historical attendance, and confirmed scores still need work before launch.",
       "updated": "01 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
