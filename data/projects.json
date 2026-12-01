@@ -4675,8 +4675,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Players live · preseason stats approved · registration and reporting design agreed",
-      "summary": "The read-only player-card experience is live at the unlinked /players URL with nine approved starter display names and tiers. The backend feed still has no published cards, so the Squarespace embed supplies the current roster and profiles show zero stats until verified season data begins. The public profile route is deployed; player accounts and claiming remain out of scope. Johnson also confirmed that verified scorer, assister and missing-goal contributions should earn rewards; the values and abuse controls are not yet designed. On 25 Nov the staff Player cards screen was deployed and its staff-only test season was enabled from 1 Nov for live-session checking; the public Players page remains launch-gated with zero stats until 4 Jan 2027. On 30 Nov Johnson approved public preseason match statistics before the 4 Jan official reset, an immutable eight-character public player registration format, Results-page attendance reporting using a player card or registration, and real prizes tied to levels. These product decisions are recorded but the registration migration, reporting flow, reward values and production acceptance are not deployed.",
+      "status": "Staff profile controls, POTM, Tier Points and On Fire merged · production acceptance open",
+      "summary": "The public Players directory and profile route are live with 54 published cards and public preseason statistics. November reconciliation connected booking, roster, substitution and score inputs, while calendar mapping, complete attendance and confirmed results still need work. On 1 Dec ffa-media PRs 205–209 merged: full staff profile and audit controls, an explicit assumed-consent record for the previously published cards, Player of the Month confirmation and monthly race, Tier Points-driven tiers from 4 Jan, and scoring/winning On Fire streaks. Johnson also confirmed several October player identities and saved one alias-based booking link. Live-data, Postgres, real-phone and end-to-end January acceptance remain open.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -4699,8 +4699,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Resolve unmatched calendar slots and complete roster and score verification before the January reset.",
-      "watch": "November production replay verified. Calendar mapping, complete historical attendance, and confirmed scores still need work before launch.",
+      "next_step": "Verify the merged staff Cards controls against live data, run the first reviewed Tier Points save with matched Acuity sessions, and bring booking alias/duplicate review into the same player-management workflow before the January reset.",
+      "watch": "PRs 205–209 are merged to ffa-media main and the canonical handover records them live, but this catch-up did not independently repeat Railway, Postgres, live Acuity-save or real-phone acceptance. October identity confirmations stay private; uncertain and duplicate players remain held. POTM ties remain joint winners until a tie-break is approved.",
       "updated": "01 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
@@ -6440,6 +6440,93 @@
           "depends_on": [
             "cards-078"
           ]
+        },
+        {
+          "id": "cards-080",
+          "name": "Add full staff profile management controls",
+          "status": "done",
+          "owner": null,
+          "note": "ffa-media PR #205 merged on 1 Dec. Adds consent, manual Tier Points and stat corrections, known/shared emails, retire/archive, removal and audit history with admin-only sensitive controls. Live-data, Postgres and real-phone acceptance remain separate.",
+          "last_touched": "2026-12-01",
+          "completed_on": "2026-12-01",
+          "lane": "Staff cards",
+          "depends_on": [
+            "cards-077"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/205",
+              "label": "Merged staff profile controls"
+            }
+          ]
+        },
+        {
+          "id": "cards-081",
+          "name": "Build Player of the Month confirmation and monthly race",
+          "status": "done",
+          "owner": null,
+          "note": "ffa-media PR #207 merged on 1 Dec. Most sessions won in the calendar month, at most one per session, card holders only; admins confirm winners and the public feed exposes the confirmed award and current race. Ties remain joint winners pending the existing tie-break decision.",
+          "last_touched": "2026-12-01",
+          "completed_on": "2026-12-01",
+          "lane": "Awards",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/207",
+              "label": "Merged POTM and monthly race"
+            }
+          ]
+        },
+        {
+          "id": "cards-082",
+          "name": "Activate Tier Points-driven tiers from 4 January",
+          "status": "doing",
+          "owner": null,
+          "note": "ffa-media PR #208 merged on 1 Dec. Admins save reviewed session credits; points replay from 4 Jan plus manual adjustments, with the reviewed starting tier as a floor. Production Acuity save, Postgres and real-phone acceptance remain open.",
+          "last_touched": "2026-12-01",
+          "lane": "Tier Points",
+          "depends_on": [
+            "cards-001"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/208",
+              "label": "Merged Tier Points tiers"
+            }
+          ]
+        },
+        {
+          "id": "cards-083",
+          "name": "Publish scoring and winning On Fire streaks",
+          "status": "done",
+          "owner": null,
+          "note": "ffa-media PR #209 merged on 1 Dec. Current scoring streaks are orange and current winning streaks are blue; pending results do not break a winning run. Public display depends on qualifying live data.",
+          "last_touched": "2026-12-01",
+          "completed_on": "2026-12-01",
+          "lane": "Awards",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/209",
+              "label": "Merged On Fire streaks"
+            }
+          ]
+        },
+        {
+          "id": "cards-084",
+          "name": "Unify player identity and booking review in staff Cards",
+          "status": "doing",
+          "owner": null,
+          "note": "Johnson wants a seamless player database and management page. Staff profile controls now exist, but booking links, alias confirmation and duplicate review still span other workflows. Consolidate them without auto-merging uncertain people.",
+          "last_touched": "2026-12-01",
+          "lane": "Player identity",
+          "depends_on": [
+            "cards-080"
+          ]
         }
       ]
     },
@@ -7334,8 +7421,8 @@
       "name": "Car Purchase",
       "mono": "CP",
       "group": "Personal",
-      "status": "Audi e-tron 55 Sportback shortlist active",
-      "summary": "Johnson requires an Audi e-tron 55 quattro Sportback and is flexible on colour and trim. Two current leads have been identified, but neither is approved; comparison and due diligence remain open.",
+      "status": "UK-wide 55 Sportback search active · no main-budget candidate verified",
+      "summary": "Johnson requires an original-generation Audi e-tron 55 Sportback and is flexible on colour and trim. On 1 Dec he formalised a nationwide, photo-first search: verify the Sportback body from side or rear-three-quarter photos and verify the 55 drivetrain from the specification, regardless of advert title. Warranty is a priority, higher mileage is acceptable within the private limit, and repaired write-offs may be considered only when the category is established. The earlier leads sold or became unavailable; no new candidate within the private main budget was verified, while several stretch leads remain unapproved.",
       "milestones": [
         {
           "name": "Choose the vehicle target",
@@ -7354,9 +7441,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Compare the two current leads, then verify the stronger candidate’s history, battery or usable-range evidence, charging equipment and warranty before arranging a viewing.",
-      "watch": "No candidate is approved yet. Lower-priced leads can carry higher mileage and need stronger condition, battery, history and warranty evidence. Budget and finance details remain private.",
-      "updated": "27 NOV",
+      "next_step": "Refresh the UK-wide shortlist using the photo-plus-spec rule, remove sold or stale listings and verify warranty wording, history and battery evidence for the strongest surviving Sportback before arranging a viewing.",
+      "watch": "No candidate is approved. The 1 Dec search left Auto Trader nationwide coverage and MOTORS coverage incomplete, and coolant-leak motor warranty coverage was not verified. Budget, negotiation and finance details remain private.",
+      "updated": "01 DEC",
       "target_asked_on": "2026-11-26",
       "questions": [
         {
@@ -7397,8 +7484,8 @@
           "name": "Build a fresh shortlist of live cars",
           "status": "doing",
           "owner": null,
-          "note": "Fresh checks identified two current 55 Sportback leads. The shortlist remains in progress and neither candidate is approved; price and finance details stay private.",
-          "last_touched": "2026-11-27",
+          "note": "Search UK-wide and count a lead only when photos confirm the Sportback roof/deck and the specification confirms the 55 drivetrain. The earlier leads sold; no new candidate within the private main budget was verified on 1 Dec. Several stretch leads remain unapproved.",
+          "last_touched": "2026-12-01",
           "lane": "Search",
           "depends_on": [
             "car-purchase-001"
@@ -7416,8 +7503,8 @@
           "name": "Verify the strongest candidate",
           "status": "todo",
           "owner": null,
-          "note": "Check service and MOT history, write-off and finance status, recalls, tyres, charging equipment, battery or usable-range evidence and warranty terms.",
-          "last_touched": "2026-11-27",
+          "note": "For the strongest surviving lead, verify service/MOT and write-off history, outstanding finance, recalls, tyres, charging equipment, battery or usable-range evidence and explicit warranty coverage, including known high-cost motor/coolant risks.",
+          "last_touched": "2026-12-01",
           "lane": "Due diligence",
           "depends_on": [
             "car-purchase-002"
