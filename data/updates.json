@@ -1436,6 +1436,16 @@
         "cards"
       ],
       "snapshot_hash": "a1eb9805359bc3382030db39c8bc62ffd5927d6229e0e2f550a0842cb2a45634"
+    },
+    {
+      "id": "chatgpt-20261201-ffa-november-production-replay",
+      "fingerprint": "32d576ebd7de1ff00e8374c1ea89e7cadaec7ec47f0966d7e54a34c3013c2d7b",
+      "date": "2026-12-01",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "bc8fd3b10efdb3896dff1c295e7dd4b6a4f3fc27b01c49b7308bb9c6e884e48d"
     }
   ]
 }
