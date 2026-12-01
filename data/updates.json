@@ -1426,6 +1426,16 @@
         "ffa-social"
       ],
       "snapshot_hash": "09797b61d714576d0bbf6d0d77002dfcfbeb8b12a09d559fd381fe51b2d94b00"
+    },
+    {
+      "id": "chatgpt-20261201-ffa-launch-checkpoint",
+      "fingerprint": "5832660df676fa942c9353dd23a0b136617b196bd09a9cbe9fe1c46f6e878c84",
+      "date": "2026-12-01",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "a1eb9805359bc3382030db39c8bc62ffd5927d6229e0e2f550a0842cb2a45634"
     }
   ]
 }
