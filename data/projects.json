@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Parts 1 and 2 are live (ffa-media PRs #216, #217, #218): claims need the FFA Player ID; the Players page has Find my goals; Results asks for the ID; staff give a reason when rejecting and false claims ban claiming. Break-it testing fixed shared-phone claims, other-team goals, stale IDs and small-screen layout. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length; whether anonymous backing stays.",
+          "note": "Live (ffa-media PRs #216-#220): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player; the Players page Find my goals shows each goal clip before you say you scored or name someone else; players not on the team sheet can still claim; staff reject reasons and false-claim bans. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6565,18 +6565,13 @@
             },
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/216",
-              "label": "Part 1"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/219",
+              "label": "Goal preview and someone else scored"
             },
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/217",
-              "label": "Part 2"
-            },
-            {
-              "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/218",
-              "label": "Fixes from break-it testing"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/220",
+              "label": "Results votes need the ID"
             }
           ]
         }
