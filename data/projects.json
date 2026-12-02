@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-02",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -4675,8 +4675,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Staff profile controls, POTM, Tier Points and On Fire merged · production acceptance open",
-      "summary": "The public Players directory and profile route are live with 54 published cards and public preseason statistics. November reconciliation connected booking, roster, substitution and score inputs, while calendar mapping, complete attendance and confirmed results still need work. On 1 Dec ffa-media PRs 205–209 merged: full staff profile and audit controls, an explicit assumed-consent record for the previously published cards, Player of the Month confirmation and monthly race, Tier Points-driven tiers from 4 Jan, and scoring/winning On Fire streaks. Johnson also confirmed several October player identities and saved one alias-based booking link. Live-data, Postgres, real-phone and end-to-end January acceptance remain open.",
+      "status": "Goal claims v2 live · contributor points and strikes awaiting merge",
+      "summary": "The public Players directory and profiles are live. On 2 Dec, Player-ID guarded goal claims, scorer suggestions, confirmations and backing moved into one Results-page My goals workflow with goal clips and staff review. Contributor points and strike enforcement are built in ffa-media PR #222 with green checks, but that PR is still open and the feature is not live. Missing-goal claims, Not mine, live real-claim acceptance and real-phone checks remain open.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -4699,8 +4699,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Verify the merged staff Cards controls against live data, run the first reviewed Tier Points save with matched Acuity sessions, and bring booking alias/duplicate review into the same player-management workflow before the January reset.",
-      "watch": "PRs 205–209 are merged to ffa-media main and the canonical handover records them live, but this catch-up did not independently repeat Railway, Postgres, live Acuity-save or real-phone acceptance. October identity confirmations stay private; uncertain and duplicate players remain held. POTM ties remain joint winners until a tie-break is approved.",
+      "next_step": "Review and merge ffa-media PR #222, then re-paste the Results embed and verify contributor points and strike behaviour with a controlled live test before starting missing-goal claims and Not mine.",
+      "watch": "Goal claims v2 through PR #221 are recorded live, but no real claim was submitted in the verification. PR #222 is open, so contributor points and strike enforcement are not live. The false-claim ban length and several broader production acceptance checks remain unresolved.",
       "updated": "02 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Live (ffa-media PRs #216-#221): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player. Claiming now lives in one place: a My goals view on the Results page shows each player's own recent team goals with clips, I scored it or someone else, and a route for players not on the team sheet; the Players page links there. Staff reject reasons and false-claim bans are live. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length.",
+          "note": "Live through ffa-media PRs #216–#221: claims, suggestions, confirmations and backing require the FFA Player ID and count once per player. My goals on Results shows each player’s own recent team goals with clips, I scored it or someone else, and the not-on-team-sheet route; Players links there. Staff reject reasons and false-claim bans are live. Contributor points and strikes are built separately in open PR #222. Missing-goal claims and Not mine remain.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6562,6 +6562,26 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/221",
               "label": "My goals on Results"
+            }
+          ]
+        },
+        {
+          "id": "cards-087",
+          "name": "Merge and deploy contributor points and strike enforcement",
+          "status": "doing",
+          "owner": "claude",
+          "note": "ffa-media PR #222 is open with checks green. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. It is built but not merged or live; controlled production and real-phone acceptance remain pending.",
+          "last_touched": "2026-12-02",
+          "lane": "Tier Points",
+          "depends_on": [
+            "cards-085",
+            "cards-086"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/222",
+              "label": "Open contributor points and strikes PR"
             }
           ]
         }
