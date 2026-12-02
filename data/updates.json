@@ -1537,6 +1537,16 @@
         "cards"
       ],
       "snapshot_hash": "b680fc1153167bbc6331c21ef034c4d93e72b5df56767ec4ebd3afa50b87ed49"
+    },
+    {
+      "id": "claude-20261202-my-sessions",
+      "fingerprint": "ca7ad9042246ffc9c168d16323704f7757e33eb6a5ac86a1b35937c7f308c335",
+      "date": "2026-12-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "80f49c181b201bbb395975720cbc94abae7d44757a2e73a1a618252f5f3c65e1"
     }
   ]
 }
