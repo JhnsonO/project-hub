@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-02",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Live through ffa-media PRs #216–#221: claims, suggestions, confirmations and backing require the FFA Player ID and count once per player. My goals on Results shows each player’s own recent team goals with clips, I scored it or someone else, and the not-on-team-sheet route; Players links there. Staff reject reasons and false-claim bans are live. Contributor points and strikes are built separately in open PR #222. Missing-goal claims and Not mine remain.",
+          "note": "Live (ffa-media PRs #216-#222): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player. Claiming lives on the Results page (My goals), with clips, I scored it or someone else, and a route for players not on the team sheet. Staff reject reasons and false-claim bans are live. Contributor points are live: 1/8 point for each correct scorer or assist named (max 1/2 per session, none for yourself, counted from 4 Jan); 3 wrong in the last 10 costs 1 point and a 30-day suggestion ban, a second strike bans until lifted. Still to build: missing-goal claims, Not mine, staff Skip/Change decision. Open: false-claim ban length.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6560,8 +6560,8 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/221",
-              "label": "My goals on Results"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/222",
+              "label": "Contributor points and strikes"
             }
           ]
         },

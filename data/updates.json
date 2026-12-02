@@ -1527,6 +1527,16 @@
         "cards"
       ],
       "snapshot_hash": "227ced13517fa4b9777f9def0c1d46bb13ef4a5b75850d5802bcd52dae094379"
+    },
+    {
+      "id": "claude-20261202-contributor-points",
+      "fingerprint": "a8adb07f6c0f88ce66ad9068a17f7635c9a0df106a227d7fe165264111f9eb7d",
+      "date": "2026-12-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "b680fc1153167bbc6331c21ef034c4d93e72b5df56767ec4ebd3afa50b87ed49"
     }
   ]
 }
