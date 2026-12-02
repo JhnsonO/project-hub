@@ -1507,6 +1507,16 @@
         "cards"
       ],
       "snapshot_hash": "3c797425c32b9551eda62af24d2ee076a81764c42087e684c6f7d59b19deb2bd"
+    },
+    {
+      "id": "claude-20261202-my-goals-on-results",
+      "fingerprint": "e7c4fcc7d80d6247f747f35a46fcb0a03c67e1718207e040ab73c7d0f3e1c243",
+      "date": "2026-12-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "a170a36c1f363da00ae4462774ca4a7eaec01845e08eb1b7324cd077ba55d17f"
     }
   ]
 }

@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Live (ffa-media PRs #216-#220): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player; the Players page Find my goals shows each goal clip before you say you scored or name someone else; players not on the team sheet can still claim; staff reject reasons and false-claim bans. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length.",
+          "note": "Live (ffa-media PRs #216-#221): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player. Claiming now lives in one place: a My goals view on the Results page shows each player's own recent team goals with clips, I scored it or someone else, and a route for players not on the team sheet; the Players page links there. Staff reject reasons and false-claim bans are live. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6560,18 +6560,8 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/issues/215",
-              "label": "Build plan issue"
-            },
-            {
-              "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/219",
-              "label": "Goal preview and someone else scored"
-            },
-            {
-              "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/220",
-              "label": "Results votes need the ID"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/221",
+              "label": "My goals on Results"
             }
           ]
         }
