@@ -1457,6 +1457,16 @@
         "car-purchase"
       ],
       "snapshot_hash": "b7880cf890fa9deaba44641825dc934299a665583962dde0970c206a76afa79e"
+    },
+    {
+      "id": "claude-20261202-goal-claims-v2-decisions",
+      "fingerprint": "ea6cf207e850477b227f2a33f9688846bd00b07119734c22c049960b3dfe1c21",
+      "date": "2026-12-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "c18d5a266ca28d4dbfbef3f1e5b83cd325ae92af217c5fa05c18b8be2cc72da2"
     }
   ]
 }

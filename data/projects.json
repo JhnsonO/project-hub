@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-01",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-02",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -4701,7 +4701,7 @@
       ],
       "next_step": "Verify the merged staff Cards controls against live data, run the first reviewed Tier Points save with matched Acuity sessions, and bring booking alias/duplicate review into the same player-management workflow before the January reset.",
       "watch": "PRs 205–209 are merged to ffa-media main and the canonical handover records them live, but this catch-up did not independently repeat Railway, Postgres, live Acuity-save or real-phone acceptance. October identity confirmations stay private; uncertain and duplicate players remain held. POTM ties remain joint winners until a tie-break is approved.",
-      "updated": "01 DEC",
+      "updated": "02 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -6526,6 +6526,43 @@
           "lane": "Player identity",
           "depends_on": [
             "cards-080"
+          ]
+        },
+        {
+          "id": "cards-085",
+          "name": "Agree goal-claim v2 rules and contributor Tier Points",
+          "status": "done",
+          "owner": null,
+          "note": "Agreed 2 Dec (design only): claims and scorer/assist suggestions need the FFA Player ID; Players page gets a compact Find my goals banner limited to the player’s own recent sessions; routes for not-listed players, missing goals and wrongly credited goals; staff reject reasons. Correct confirmed scorer/assist answers earn 1/8 point (max 1/2 per session played); 3 wrong in the last 10 means -1 point and a 30-day suggestion ban; false self-claims lose claiming rights.",
+          "last_touched": "2026-12-02",
+          "completed_on": "2026-12-02",
+          "lane": "Product",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/214",
+              "label": "Decisions recorded in current-state (PR open)"
+            }
+          ]
+        },
+        {
+          "id": "cards-086",
+          "name": "Build goal claims v2 with Player ID and contributor points",
+          "status": "todo",
+          "owner": null,
+          "note": "Backend first (Player ID on claims, reject reasons, strikes and bans, contributor credits from 4 Jan), then the Players page Find my goals flow, then staff Review changes. Open: false-claim ban length; whether anonymous backing stays.",
+          "last_touched": "2026-12-02",
+          "lane": "Product",
+          "depends_on": [
+            "cards-085"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/issues/215",
+              "label": "Build plan issue"
+            }
           ]
         }
       ]
