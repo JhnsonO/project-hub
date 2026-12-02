@@ -6570,7 +6570,7 @@
           "name": "Merge and deploy contributor points and strike enforcement",
           "status": "doing",
           "owner": "claude",
-          "note": "ffa-media PR #222 is open with checks green. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. It is built but not merged or live; controlled production and real-phone acceptance remain pending.",
+          "note": "ffa-media PR #222 was merged on 2 Dec. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. Controlled production and real-phone acceptance remain pending.",
           "last_touched": "2026-12-02",
           "lane": "Tier Points",
           "depends_on": [
@@ -6581,7 +6581,26 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/222",
-              "label": "Open contributor points and strikes PR"
+              "label": "Contributor points and strikes PR (merged)"
+            }
+          ]
+        },
+        {
+          "id": "cards-088",
+          "name": "Player ID sent/used ticks, card requests and who-scored asks",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Mocked up, then built in ffa-media PR #224 (checks green, not merged yet). Staff tick who has been sent their Player ID; an ID ticks itself as used the first time a booking or the website uses it. Returning players can request a card from the Players page (session count shown only when name and email both match); staff make a draft card from Cards > Requests. When two players claim one goal, staff send the session lead or a trusted helper a one-time link to say who scored; staff still approve. Next: merge, deploy, re-paste both website embeds, live check.",
+          "last_touched": "2026-12-02",
+          "lane": "Product",
+          "depends_on": [
+            "cards-086"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/224",
+              "label": "ID ticks, card requests, who-scored asks"
             }
           ]
         }
