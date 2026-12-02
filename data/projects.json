@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Part 1 merged and deployed 2 Dec (ffa-media PR #216): claims accept the player ID, Find my goals lookup, staff reject reasons and claim bans. Part 2 in PR #217 (open): Players page Find my goals banner and sheet, and Results claims sending the ID; then both embeds need re-pasting in Squarespace before the ID becomes required. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length; whether anonymous backing stays.",
+          "note": "Parts 1 and 2 are live (ffa-media PRs #216, #217, #218): claims need the FFA Player ID; the Players page has Find my goals; Results asks for the ID; staff give a reason when rejecting and false claims ban claiming. Break-it testing fixed shared-phone claims, other-team goals, stale IDs and small-screen layout. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length; whether anonymous backing stays.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6566,12 +6566,17 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/216",
-              "label": "Part 1 (merged)"
+              "label": "Part 1"
             },
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/217",
-              "label": "Part 2 (open)"
+              "label": "Part 2"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/218",
+              "label": "Fixes from break-it testing"
             }
           ]
         }
