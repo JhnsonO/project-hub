@@ -6551,7 +6551,7 @@
           "name": "Build goal claims v2 with Player ID and contributor points",
           "status": "doing",
           "owner": null,
-          "note": "Part 1 in ffa-media PR #216 (CI passed, not merged): claims accept the player ID, Find my goals lookup, staff reject reasons (not this player / false claim) and claim bans, not-on-sheet flag. Still to build: Players page Find my goals embed, Results embed sending the ID, strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length; whether anonymous backing stays.",
+          "note": "Part 1 merged and deployed 2 Dec (ffa-media PR #216): claims accept the player ID, Find my goals lookup, staff reject reasons and claim bans. Part 2 in PR #217 (open): Players page Find my goals banner and sheet, and Results claims sending the ID; then both embeds need re-pasting in Squarespace before the ID becomes required. Still to build: strikes and contributor points, missing-goal claims, Not mine. Open: false-claim ban length; whether anonymous backing stays.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -6566,7 +6566,12 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/216",
-              "label": "Part 1 PR (open)"
+              "label": "Part 1 (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/217",
+              "label": "Part 2 (open)"
             }
           ]
         }

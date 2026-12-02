@@ -1477,6 +1477,16 @@
         "cards"
       ],
       "snapshot_hash": "846492fb47fc70860a737515569fd2cbf5ccd4c42f28ff0a5cbc58b09d2569c4"
+    },
+    {
+      "id": "claude-20261202-claims-v2-part2",
+      "fingerprint": "1a3926d69d19b286dafe94f6550e437ce29f9bcc35549333879aad00c00811ad",
+      "date": "2026-12-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "0e5b3c1892e2b629c24a1ceb8d971197a163c66c19473e76d5f295a5bf1655de"
     }
   ]
 }
