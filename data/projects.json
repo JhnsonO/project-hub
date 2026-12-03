@@ -6590,7 +6590,7 @@
           "name": "Player ID sent/used ticks, card requests and who-scored asks",
           "status": "doing",
           "owner": "claude",
-          "note": "Live since 3 Dec (ffa-media PR #224, deployed; Players and Game results embeds re-pasted). Staff tick who has been sent their Player ID; an ID ticks itself as used the first time a booking or the website uses it. Returning players can request a card from the Players page (session count shown only when name and email both match); staff make a draft card from Cards > Requests. When two players claim one goal, staff send the session lead or a trusted helper a one-time link to say who scored; staff still approve. Checked live: the request form answers from the server and an invalid link shows its error. Not yet: a real request, a real two-claim ask, a real phone.",
+          "note": "Live since 3 Dec (ffa-media PR #224, deployed; Players and Game results embeds re-pasted). Staff tick who has been sent their Player ID; an ID ticks itself as used the first time a booking or the website uses it. Returning players can request a card from the Players page (session count shown only when name and email both match); staff make a draft card from Cards > Requests. When two players claim one goal, staff send the session lead or a trusted helper a one-time link to say who scored; staff still approve. Checked live: the request form answers from the server and an invalid link shows its error. Nine trusted helpers were added on 3 Dec and can be asked (ffa-media #225); each still needs their phone set-up link. Not yet: a real request, a real two-claim ask, a real phone.",
           "last_touched": "2026-12-03",
           "lane": "Product",
           "depends_on": [
@@ -6601,6 +6601,11 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/224",
               "label": "ID ticks, card requests, who-scored asks (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/225",
+              "label": "Ask helpers before phone set-up (merged)"
             }
           ]
         }
