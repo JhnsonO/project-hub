@@ -4676,7 +4676,7 @@
       "mono": "PC",
       "group": "FFA",
       "status": "One Player ID system live · contributor points live",
-      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen.",
+      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -6614,7 +6614,7 @@
           "name": "Simplify to one Player ID, two card stages, incomplete-team scorer picking",
           "status": "doing",
           "owner": "claude",
-          "note": "Live since 3 Dec (ffa-media PRs #228 and #229, deployed; both embeds re-pasted and checked against the repo). One key: the Player ID; the private card link is gone from messages and staff screens. Card stages are Draft and Published; admins can issue a new ID. The Results 'Who scored?' sheet offers everyone who booked when teams are incomplete, with an option to suggest teams that staff can apply. A saved ID shows 'Welcome back' with 'Not you?' on the Players page and 'Claiming as … · Not you?' on Results. Checked live: new code served on both pages, new endpoints respond. Not yet: a real incomplete-teams session, a real phone.",
+          "note": "Live since 3 Dec (ffa-media PRs #228 and #229, deployed; both embeds re-pasted and checked against the repo). One key: the Player ID; the private card link is gone from messages and staff screens. Card stages are Draft and Published; admins can issue a new ID. The Results 'Who scored?' sheet offers everyone who booked when teams are incomplete, with an option to suggest teams that staff can apply. A saved ID shows 'Welcome back' with 'Not you?' on the Players page and 'Claiming as … · Not you?' on Results. Checked live: new code served on both pages, new endpoints respond. Not yet: a real incomplete-teams session, a real phone. On 3 Dec evening (ffa-media #230) returning players got separate My card and My sessions buttons, plus a NEW tag and a 'New session' strip for sessions they haven't opened yet; no goal count is shown.",
           "last_touched": "2026-12-03",
           "lane": "Product",
           "depends_on": [
@@ -6630,6 +6630,11 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/229",
               "label": "Not you? (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/230",
+              "label": "My card, My sessions, NEW (merged)"
             }
           ]
         }
