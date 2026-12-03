@@ -1587,6 +1587,16 @@
         "cards"
       ],
       "snapshot_hash": "14e8d73e75190fd4be08e0d446b2daf712c24a5b1ddfa242afdf52d5f1ee24f1"
+    },
+    {
+      "id": "claude-20261203-registration-plan",
+      "fingerprint": "a85c18d4dade6c947bac9f020c1dfa3642763aab565f6abf8e2fb2c575e99f14",
+      "date": "2026-12-03",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "41a81a434a414cd501b11f0a1b009874e0a74af0bc02677a2c18c22983edc109"
     }
   ]
 }
