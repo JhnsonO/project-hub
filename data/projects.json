@@ -6637,6 +6637,87 @@
               "label": "My card, My sessions, NEW (merged)"
             }
           ]
+        },
+        {
+          "id": "cards-registration-reward-design",
+          "name": "Agree player registration and level-reward direction",
+          "status": "done",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-11-30",
+          "completed_on": "2026-11-30",
+          "depends_on": [],
+          "note": "Eight-character public Player ID agreed; players help report missing attendance; levels should unlock real prizes. Recorded from project-hub PR #178 on 3 Dec.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ]
+        },
+        {
+          "id": "cards-public-registration-build",
+          "name": "Implement permanent public player registration and lookup",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-03",
+          "completed_on": "2026-12-03",
+          "depends_on": [
+            "cards-registration-reward-design"
+          ],
+          "note": "Built as the permanent Player ID (ffa-media #213), read off the Acuity booking form, then simplified to the one key on 3 Dec (#228): players enter it on the Players page to see their card and sessions.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/213",
+              "label": "Permanent Player IDs (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/228",
+              "label": "Simplified Player ID system (merged)"
+            }
+          ]
+        },
+        {
+          "id": "cards-attendance-claims",
+          "name": "Extend Results review to missing attendance",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-03",
+          "depends_on": [
+            "cards-public-registration-build"
+          ],
+          "note": "Partly built: in My sessions, 'I played in a session that's not here' lets a player claim from a session they aren't listed on; staff check they played and add them. Bookings are now stored per session (#228). Not yet: a plain 'I was there' request without a goal, and replaying points after a correction.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/228",
+              "label": "Bookings stored per session (merged)"
+            }
+          ]
+        },
+        {
+          "id": "cards-level-prize-plan",
+          "name": "Cost and approve tier rewards and redemption rules",
+          "status": "todo",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-11-30",
+          "depends_on": [
+            "cards-registration-reward-design"
+          ],
+          "note": "Prize ladder is provisional; assess progression, eligibility, fulfilment and safe redemption before public promises.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "30 November registration and rewards design handover"
+            }
+          ]
         }
       ]
     },
