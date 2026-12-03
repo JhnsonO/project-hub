@@ -1557,6 +1557,16 @@
         "cards"
       ],
       "snapshot_hash": "54a14fb68b97a158b666c304af46b76ad1521ee9a472892d710fdcd78db9cda8"
+    },
+    {
+      "id": "claude-20261203-trusted-helpers",
+      "fingerprint": "803ad003d4e3fe6682645a767da84f33cc2e4b6590249e175d5a222257f5eed8",
+      "date": "2026-12-03",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "780919fb45741e54f50ea09f1f7a53b740d1d147d7bb030e1eff7f78bca5f3de"
     }
   ]
 }
