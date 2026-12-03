@@ -1577,6 +1577,16 @@
         "cards"
       ],
       "snapshot_hash": "48068cd0c39b8118a166a6ab6304db3ee64aa66ffe7d07b0c561e5d5016aea27"
+    },
+    {
+      "id": "claude-20261203-return-banner",
+      "fingerprint": "971f9531a49dc0e5ff569492191f15ff64328b7fe6efb10cd3e03ca433decf87",
+      "date": "2026-12-03",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "14e8d73e75190fd4be08e0d446b2daf712c24a5b1ddfa242afdf52d5f1ee24f1"
     }
   ]
 }
