@@ -1567,6 +1567,16 @@
         "cards"
       ],
       "snapshot_hash": "780919fb45741e54f50ea09f1f7a53b740d1d147d7bb030e1eff7f78bca5f3de"
+    },
+    {
+      "id": "claude-20261203-simplified-player-id-v2",
+      "fingerprint": "319f6d8a6e519fc3d8aa225cf7c6abc624cc7878cc5a491b27b61fbe86e0bbd8",
+      "date": "2026-12-03",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "48068cd0c39b8118a166a6ab6304db3ee64aa66ffe7d07b0c561e5d5016aea27"
     }
   ]
 }

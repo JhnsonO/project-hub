@@ -4675,8 +4675,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Goal claims v2 live · contributor points and strikes awaiting merge",
-      "summary": "The public Players directory and profiles are live. On 2 Dec, Player-ID guarded goal claims, scorer suggestions, confirmations and backing moved into one Results-page My goals workflow with goal clips and staff review. Contributor points and strike enforcement are built in ffa-media PR #222 with green checks, but that PR is still open and the feature is not live. Missing-goal claims, Not mine, live real-claim acceptance and real-phone checks remain open.",
+      "status": "One Player ID system live · contributor points live",
+      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -4699,8 +4699,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review and merge ffa-media PR #222, then re-paste the Results embed and verify contributor points and strike behaviour with a controlled live test before starting missing-goal claims and Not mine.",
-      "watch": "Goal claims v2 through PR #221 are recorded live, but no real claim was submitted in the verification. PR #222 is open, so contributor points and strike enforcement are not live. The false-claim ban length and several broader production acceptance checks remain unresolved.",
+      "next_step": "Watch the first session with incomplete teams on the live Results page, then do a real-phone pass of the Player ID box and the Who scored sheet.",
+      "watch": "The Add teams option has not yet been exercised on a real session; the only open recent session had full teams. No real card request or two-claim ask has been submitted yet.",
       "updated": "03 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
@@ -6570,7 +6570,7 @@
           "name": "Merge and deploy contributor points and strike enforcement",
           "status": "doing",
           "owner": "claude",
-          "note": "ffa-media PR #222 was merged on 2 Dec. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. Controlled production and real-phone acceptance remain pending.",
+          "note": "ffa-media PR #222 was merged and deployed on 3 Dec. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. Controlled production and real-phone acceptance remain pending.",
           "last_touched": "2026-12-03",
           "lane": "Tier Points",
           "depends_on": [
@@ -6606,6 +6606,30 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/225",
               "label": "Ask helpers before phone set-up (merged)"
+            }
+          ]
+        },
+        {
+          "id": "cards-089",
+          "name": "Simplify to one Player ID, two card stages, incomplete-team scorer picking",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Live since 3 Dec (ffa-media PRs #228 and #229, deployed; both embeds re-pasted and checked against the repo). One key: the Player ID; the private card link is gone from messages and staff screens. Card stages are Draft and Published; admins can issue a new ID. The Results 'Who scored?' sheet offers everyone who booked when teams are incomplete, with an option to suggest teams that staff can apply. A saved ID shows 'Welcome back' with 'Not you?' on the Players page and 'Claiming as … · Not you?' on Results. Checked live: new code served on both pages, new endpoints respond. Not yet: a real incomplete-teams session, a real phone.",
+          "last_touched": "2026-12-03",
+          "lane": "Product",
+          "depends_on": [
+            "cards-088"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/228",
+              "label": "Simplified Player ID system (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/229",
+              "label": "Not you? (merged)"
             }
           ]
         }
