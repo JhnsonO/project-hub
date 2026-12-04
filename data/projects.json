@@ -6767,6 +6767,30 @@
               "label": "4 Dec handover entry"
             }
           ]
+        },
+        {
+          "id": "cards-self-edit-nickname-photo",
+          "name": "Players add a nickname or photo to their card",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-04",
+          "depends_on": [
+            "cards-ready-counts-bookings"
+          ],
+          "note": "Players use their Player ID plus their booking email. Staff approve nicknames (shown in brackets after the first name) and photos; switching back to the logo is instant; one change of each per 30 days. Built and tested, CI green; waiting for merge, embed re-paste and a live photo check.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/241",
+              "label": "Edit my card PR (open)"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "4 Dec handover entry"
+            }
+          ]
         }
       ]
     },

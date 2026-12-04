@@ -1617,6 +1617,16 @@
         "cards"
       ],
       "snapshot_hash": "01824f43d8db1a639889ab661f955c1617163587a79ab1b7936035055ebb708b"
+    },
+    {
+      "id": "claude-20261204-cards-self-edit",
+      "fingerprint": "a3eae4b4a2d83de56e266b0562025c0f79800562ed53711d88f1729582be453c",
+      "date": "2026-12-04",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "405172ad9c2a433c7f2a8f75adde852ccf8341574c43adc494036f6d392a29f2"
     }
   ]
 }
