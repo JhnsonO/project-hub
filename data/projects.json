@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-03",
-  "updated_by": "claude",
+  "updated": "2026-12-04",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8194,6 +8194,190 @@
           "last_touched": "2026-11-30",
           "lane": "Capture",
           "depends_on": []
+        }
+      ]
+    },
+    {
+      "id": "ffa-tax",
+      "name": "FFA Tax & Accounts",
+      "mono": "TA",
+      "group": "FFA",
+      "status": "Discovery · legal and filing context open",
+      "summary": "A private financial reconstruction and bookkeeping project has started. The first phase is to confirm FFA’s legal and filing context, then map evidence sources before any reconciliation. No filing, tax calculation or accountant acceptance is claimed.",
+      "milestones": [
+        {
+          "name": "Confirm legal and filing context",
+          "status": "doing"
+        },
+        {
+          "name": "Map private evidence sources",
+          "status": "todo"
+        },
+        {
+          "name": "Reconcile historical records",
+          "status": "todo"
+        },
+        {
+          "name": "Establish monthly bookkeeping",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Confirm FFA’s legal structure, responsible entity, accounting periods, prior filings and accountant involvement before auditing evidence.",
+      "watch": "Keep transactions, bank details, tax identifiers, customer information, financial values and evidence out of the public hub. Personal-account purchases require private review and must not be assumed deductible.",
+      "updated": "04 DEC",
+      "target": null,
+      "target_asked_on": "2026-12-04",
+      "questions": [
+        {
+          "id": "ffa-tax-legal-structure",
+          "text": "What is FFA’s legal structure?",
+          "asked_on": "2026-12-04"
+        }
+      ],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit"
+      },
+      "tasks": [
+        {
+          "id": "ffa-tax-001",
+          "name": "Recognise and scope the continuing tax and accounts project",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Johnson identified the tax work as a substantial project and personal-email records as one likely evidence source. This scopes the work; no reconstruction or filing is claimed.",
+          "last_touched": "2026-12-03",
+          "start": "2026-12-03",
+          "end": "2026-12-03",
+          "completed_on": "2026-12-03",
+          "lane": "Discovery",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Johnson identified the project in conversation on 3 December 2026."
+        },
+        {
+          "id": "ffa-tax-002",
+          "name": "Confirm legal structure and filing context",
+          "status": "doing",
+          "owner": null,
+          "note": "Verify the responsible entity, accounting periods, prior filings, accountant involvement and exact obligations before reviewing financial evidence.",
+          "last_touched": "2026-12-04",
+          "lane": "Compliance context",
+          "depends_on": [
+            "ffa-tax-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tax-003",
+          "name": "Build a private evidence-source map",
+          "status": "todo",
+          "owner": null,
+          "note": "Inventory source categories and coverage privately across statements, receipts, booking and payment systems, suppliers, Xero and earlier reconciliation work.",
+          "last_touched": "2026-12-04",
+          "lane": "Evidence",
+          "depends_on": [
+            "ffa-tax-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tax-004",
+          "name": "Run a read-only historical evidence audit",
+          "status": "todo",
+          "owner": null,
+          "note": "Identify coverage and gaps without publishing financial details, contacts, tax identifiers or raw evidence.",
+          "last_touched": "2026-12-04",
+          "lane": "Evidence",
+          "depends_on": [
+            "ffa-tax-003"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tax-005",
+          "name": "Reconcile income and expenses",
+          "status": "todo",
+          "owner": null,
+          "note": "Match activity to source evidence, separate business and personal items and flag unsupported entries for review instead of guessing.",
+          "last_touched": "2026-12-04",
+          "lane": "Reconciliation",
+          "depends_on": [
+            "ffa-tax-004"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tax-006",
+          "name": "Prepare an accountant-ready evidence pack",
+          "status": "todo",
+          "owner": null,
+          "note": "Prepare period summaries, an evidence index, unresolved questions and an audit trail for professional review.",
+          "last_touched": "2026-12-04",
+          "lane": "Handover",
+          "depends_on": [
+            "ffa-tax-005"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tax-007",
+          "name": "Establish ongoing monthly bookkeeping controls",
+          "status": "todo",
+          "owner": null,
+          "note": "Choose the durable capture, coding, reconciliation, retention and review workflow after the reconstruction.",
+          "last_touched": "2026-12-04",
+          "lane": "Operations",
+          "depends_on": [
+            "ffa-tax-006"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
+              "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
         }
       ]
     }
