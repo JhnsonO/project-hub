@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-04",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -4701,7 +4701,7 @@
       ],
       "next_step": "Watch the first session with incomplete teams on the live Results page, then do a real-phone pass of the Player ID box and the Who scored sheet.",
       "watch": "The Add teams option has not yet been exercised on a real session; the only open recent session had full teams. No real card request or two-claim ask has been submitted yet.",
-      "updated": "03 DEC",
+      "updated": "04 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -6716,6 +6716,55 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "30 November registration and rewards design handover"
+            }
+          ]
+        },
+        {
+          "id": "cards-ready-counts-bookings",
+          "name": "Count Acuity bookings in the ready-for-a-card list",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-04",
+          "completed_on": "2026-12-04",
+          "depends_on": [
+            "cards-public-registration-build"
+          ],
+          "note": "A booking now counts as attendance when staff see who is ready for a card (it used to count only team sheets). Merging two player records now keeps their booked sessions (before, they were lost). Five regular players were carded and published with consent recorded.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/237",
+              "label": "Ready list counts bookings (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/239",
+              "label": "Merge keeps bookings (merged)"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "4 Dec handover entry"
+            }
+          ]
+        },
+        {
+          "id": "cards-confirm-booking-suggestions",
+          "name": "Confirm pending Acuity name suggestions",
+          "status": "todo",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-04",
+          "depends_on": [
+            "cards-ready-counts-bookings"
+          ],
+          "note": "About 300 sign-ups only have a name suggestion, so some regulars may still be undercounted until staff confirm them. A day with two sessions currently counts twice towards the five needed.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "4 Dec handover entry"
             }
           ]
         }
