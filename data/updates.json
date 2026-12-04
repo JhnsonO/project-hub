@@ -1607,6 +1607,16 @@
         "ffa-tax"
       ],
       "snapshot_hash": "f0ff627cf127085ab16e465f26bdd773845f65a3892220c2a5f0cbf703bf9eae"
+    },
+    {
+      "id": "claude-20261204-cards-bookings-count",
+      "fingerprint": "fe4e18921239fc77cc86ddd41b3280bc27c60e1ff167df717fd7f0cff4c935ef",
+      "date": "2026-12-04",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "01824f43d8db1a639889ab661f955c1617163587a79ab1b7936035055ebb708b"
     }
   ]
 }
