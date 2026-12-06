@@ -1627,6 +1627,16 @@
         "cards"
       ],
       "snapshot_hash": "405172ad9c2a433c7f2a8f75adde852ccf8341574c43adc494036f6d392a29f2"
+    },
+    {
+      "id": "claude-20261206-players-redesign-01",
+      "fingerprint": "f662b9f0ebafdc7d5dc501e257bc7ff34781fb1410fefb14e83f91336e7ae4e0",
+      "date": "2026-12-06",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "346b900e4173c004535c73a8d629ab7da27f10b7fd22db42416d717ca45724a9"
     }
   ]
 }
