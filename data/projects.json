@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-06",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -678,8 +678,8 @@
       "name": "FFA Media",
       "mono": "FM",
       "group": "FFA",
-      "status": "v2 live · tap-a-goal pop-up and picker live on the Game results page · Acuity sign-ups list and name menu merged and deployed (not yet tried on a real session)",
-      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking are built in ffa-media PR 196 but remain unmerged and undeployed.",
+      "status": "My day follows Acuity live · Day / Board / All and clock tools deployed · Acuity load fix in review",
+      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking were later superseded and shipped in PR #225; each helper still needs their setup link. On 6 Dec, the Sessions/My day rebuild was deployed: Acuity bookings now drive the day cards, unmatched footage can be placed, sessions can be added or moved, and the Day / Board / All header plus camera-clock tools are live. Production logs then exposed intermittent slow calendar loads; PR #272 contains the reviewed fix but remains open. Real Acuity output and real-phone acceptance remain open.",
       "milestones": [
         {
           "name": "Beta entry live",
@@ -692,11 +692,19 @@
         {
           "name": "Device + storage QA",
           "status": "todo"
+        },
+        {
+          "name": "My day follows Acuity bookings",
+          "status": "done"
+        },
+        {
+          "name": "Remove slow Acuity load fallback",
+          "status": "doing"
         }
       ],
-      "next_step": "Review ffa-media PR 196 for the trusted-helper label-and-rank feature; if approved, merge, deploy, run the add-only migration, re-paste the Results embed and complete a reversible live helper test. Ask Kris to check clip review on a real phone, then close issues 98 and 61. Staff should continue sorting older goals onto teams and work through media-074.",
-      "blocker": "Check #55 depends on key configuration; #54 still needs the current v2 suite. Signed-in acceptance is unverified.",
-      "updated": "25 NOV",
+      "next_step": "Review and merge ffa-media PR #272 if approved, then verify the new production log timings and the real Acuity day output. Run a real-phone session-day check before continuing with Set teams, Watch, Clips and Settings.",
+      "blocker": "Real Acuity calendar output and real-phone acceptance are still unverified. Intermittent slow calendar downloads can make My day fall back to the older layout until PR #272 is merged and checked live.",
+      "updated": "06 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2637,24 +2645,87 @@
         {
           "id": "media-trusted-helpers",
           "name": "Trusted helpers: label and rank recognised helpers' goal suggestions",
-          "status": "doing",
-          "owner": null,
+          "status": "done",
+          "owner": "claude",
           "depends_on": [
             "media-claims-local-e2e"
           ],
-          "note": "Johnson chose label-and-rank only: recognised helpers appear first with a private staff label, while every suggestion still requires staff approval and public backer totals are unchanged. Built and locally tested in ffa-media PR 196; not merged, deployed, migrated or checked on a real phone. Admins add or revoke helpers through one-time links.",
-          "last_touched": "2026-11-25",
+          "note": "Superseded and shipped in ffa-media PR #225. Nine trusted helpers can be asked who scored before phone setup; each still needs their one-time setup link.",
+          "last_touched": "2026-12-03",
           "lane": "Results page",
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/196",
-              "label": "Trusted helpers PR (open)"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/225",
+              "label": "Trusted helpers shipped (merged)"
+            }
+          ],
+          "completed_on": "2026-12-03"
+        },
+        {
+          "id": "media-sessions-follow-acuity",
+          "name": "Make My day follow Acuity bookings",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Sessions",
+          "last_touched": "2026-12-06",
+          "completed_on": "2026-12-06",
+          "depends_on": [],
+          "note": "PRs #269 and #270 are merged and deployed. My day uses Acuity bookings for day cards, placement and session/time controls, while retaining the old layout as a fallback. Real Acuity and real-phone acceptance remain separate.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/269",
+              "label": "Acuity sessions API and migration (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/270",
+              "label": "My day Acuity screen (merged)"
+            }
+          ]
+        },
+        {
+          "id": "media-sessions-header-clock",
+          "name": "Add Sessions header, YouTube check banner and clock tools",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Sessions",
+          "last_touched": "2026-12-06",
+          "completed_on": "2026-12-06",
+          "depends_on": [
+            "media-sessions-follow-acuity"
+          ],
+          "note": "PR #271 is merged and deployed: Day / Board / All switcher, Checking YouTube banner and full Fix camera clock sheet. Live day.js was read back; real phone remains untested.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/271",
+              "label": "Sessions header and clock tools (merged)"
+            }
+          ]
+        },
+        {
+          "id": "media-acuity-quick-load",
+          "name": "Stop My day waiting on slow Acuity downloads",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Sessions",
+          "last_touched": "2026-12-06",
+          "depends_on": [
+            "media-sessions-follow-acuity"
+          ],
+          "note": "Production logs showed roughly 20-second day requests followed by fallback. PR #272 is open with the reviewed quick-read/background-refresh fix; merge and live timing verification remain pending.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/272",
+              "label": "Acuity quick-load fix (open)"
             }
           ]
         }
       ],
-      "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers remain an open PR and must not be described as live.",
+      "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
       "target_asked_on": "2026-10-23",
       "questions": [
         {
@@ -7730,8 +7801,8 @@
       "name": "Car Purchase",
       "mono": "CP",
       "group": "Personal",
-      "status": "UK-wide 55 Sportback search active · no main-budget candidate verified",
-      "summary": "Johnson requires an original-generation Audi e-tron 55 Sportback and is flexible on colour and trim. On 1 Dec he formalised a nationwide, photo-first search: verify the Sportback body from side or rear-three-quarter photos and verify the 55 drivetrain from the specification, regardless of advert title. Warranty is a priority, higher mileage is acceptable within the private limit, and repaired write-offs may be considered only when the category is established. The earlier leads sold or became unavailable; no new candidate within the private main budget was verified, while several stretch leads remain unapproved.",
+      "status": "55 Sportback first choice · EQC 400 fallback · no main-budget candidate verified",
+      "summary": "Johnson requires an original-generation Audi e-tron 55 Sportback and is flexible on colour and trim. On 1 Dec he formalised a nationwide, photo-first search: verify the Sportback body from side or rear-three-quarter photos and verify the 55 drivetrain from the specification, regardless of advert title. Warranty is a priority, higher mileage is acceptable within the private limit, and repaired write-offs may be considered only when the category is established. The earlier leads sold or became unavailable; no new candidate within the private main budget was verified, while several stretch leads remain unapproved. A fresh 5 Dec search screened the main live marketplaces and still found no photo-and-spec-verified Sportback within the private main budget; the prior repaired-category lead had disappeared and warranty cover for the known motor/coolant risk remained unconfirmed. On 6 Dec Johnson kept the Audi as first choice, added the Mercedes EQC 400 as a serious fallback and deferred the BMW iX from the current search.",
       "milestones": [
         {
           "name": "Choose the vehicle target",
@@ -7750,9 +7821,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Refresh the UK-wide shortlist using the photo-plus-spec rule, remove sold or stale listings and verify warranty wording, history and battery evidence for the strongest surviving Sportback before arranging a viewing.",
-      "watch": "No candidate is approved. The 1 Dec search left Auto Trader nationwide coverage and MOTORS coverage incomplete, and coolant-leak motor warranty coverage was not verified. Budget, negotiation and finance details remain private.",
-      "updated": "01 DEC",
+      "next_step": "Refresh the surviving Audi Sportback leads, monitor suitable Mercedes EQC 400 alternatives and verify history, battery or usable-range evidence and warranty wording before arranging a viewing.",
+      "watch": "No candidate is approved. The 5 Dec scan still found no verified Sportback within the private main budget; the cheapest surviving cars remained stretch leads, and coolant-related motor warranty coverage was not verified. Budget and finance details remain private.",
+      "updated": "06 DEC",
       "target_asked_on": "2026-11-26",
       "questions": [
         {
@@ -7793,8 +7864,8 @@
           "name": "Build a fresh shortlist of live cars",
           "status": "doing",
           "owner": null,
-          "note": "Search UK-wide and count a lead only when photos confirm the Sportback roof/deck and the specification confirms the 55 drivetrain. The earlier leads sold; no new candidate within the private main budget was verified on 1 Dec. Several stretch leads remain unapproved.",
-          "last_touched": "2026-12-01",
+          "note": "Search UK-wide and count an Audi lead only when photos confirm the Sportback roof/deck and the specification confirms the 55 drivetrain. A fresh 5 Dec scan found no verified candidate within the private main budget. The EQC 400 is now monitored as a serious fallback; no car is approved.",
+          "last_touched": "2026-12-06",
           "lane": "Search",
           "depends_on": [
             "car-purchase-001"
@@ -7861,6 +7932,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1qQ7738ArLwK_Y61QwMzrLfgC-sgx2_R2PfAeUqTDoEo/edit",
               "label": "Personal Car Purchase board and handover"
+            }
+          ]
+        },
+        {
+          "id": "car-purchase-eqc-fallback",
+          "name": "Add Mercedes EQC 400 as the fallback target",
+          "status": "done",
+          "owner": "chatgpt",
+          "lane": "Decision",
+          "last_touched": "2026-12-06",
+          "completed_on": "2026-12-06",
+          "depends_on": [
+            "car-purchase-001"
+          ],
+          "note": "Johnson kept the Audi e-tron 55 Sportback as first choice and added the Mercedes EQC 400 as a serious fallback. BMW iX remains deferred from the current search.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1qQ7738ArLwK_Y61QwMzrLfgC-sgx2_R2PfAeUqTDoEo/edit",
+              "label": "6 Dec Car Purchase handover update"
             }
           ]
         }
