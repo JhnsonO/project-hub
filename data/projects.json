@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-06",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-07",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -678,8 +678,8 @@
       "name": "FFA Media",
       "mono": "FM",
       "group": "FFA",
-      "status": "My day follows Acuity live · Day / Board / All and clock tools deployed · Acuity load fix in review",
-      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking were later superseded and shipped in PR #225; each helper still needs their setup link. On 6 Dec, the Sessions/My day rebuild was deployed: Acuity bookings now drive the day cards, unmatched footage can be placed, sessions can be added or moved, and the Day / Board / All header plus camera-clock tools are live. Production logs then exposed intermittent slow calendar loads; PR #272 contains the reviewed fix but remains open. Real Acuity output and real-phone acceptance remain open.",
+      "status": "Acuity calendar loads fixed live · Set teams redesign live (bookings matched to players and cards)",
+      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking were later superseded and shipped in PR #225; each helper still needs their setup link. On 6 Dec, the Sessions/My day rebuild was deployed: Acuity bookings now drive the day cards, unmatched footage can be placed, sessions can be added or moved, and the Day / Board / All header plus camera-clock tools are live. Production logs then exposed intermittent slow calendar loads; PRs #272 to #274 fixed them (Acuity slows repeat downloads, so every read now shares one background download) and a live check on 7 Dec read the calendar in about 13 s once, then instantly. On 7 Dec the Set teams sheet was rebuilt from an approved mock-up (PR #278, with a temporary Pull from Acuity check in PR #277): it starts from the session's Acuity bookings matched by player ID, email or name, drops the old usual-players list, and a name's menu shows its sign-up details and lets staff match or rematch it, with players who have a card offered first. Real Acuity output in the new sheet and real-phone acceptance remain open.",
       "milestones": [
         {
           "name": "Beta entry live",
@@ -699,12 +699,16 @@
         },
         {
           "name": "Remove slow Acuity load fallback",
-          "status": "doing"
+          "status": "done"
+        },
+        {
+          "name": "Set teams from Acuity bookings",
+          "status": "done"
         }
       ],
-      "next_step": "Review and merge ffa-media PR #272 if approved, then verify the new production log timings and the real Acuity day output. Run a real-phone session-day check before continuing with Set teams, Watch, Clips and Settings.",
+      "next_step": "Check the new Set teams sheet on a real session with live Acuity bookings (desktop and phone), then decide whether Match summary and League names move or stay, and mock up Watch, Clips and Settings before building them.",
       "blocker": "Real Acuity calendar output and real-phone acceptance are still unverified. Intermittent slow calendar downloads can make My day fall back to the older layout until PR #272 is merged and checked live.",
-      "updated": "06 DEC",
+      "updated": "07 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2708,19 +2712,50 @@
         {
           "id": "media-acuity-quick-load",
           "name": "Stop My day waiting on slow Acuity downloads",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Sessions",
-          "last_touched": "2026-12-06",
+          "last_touched": "2026-12-07",
           "depends_on": [
             "media-sessions-follow-acuity"
           ],
-          "note": "Production logs showed roughly 20-second day requests followed by fallback. PR #272 is open with the reviewed quick-read/background-refresh fix; merge and live timing verification remain pending.",
+          "note": "PRs #272, #273 and #274 are merged and deployed. Acuity slows repeat downloads, so calendar reads now share one background download. A live check on 7 Dec read the calendar once in about 13 seconds and then instantly; My day switched from loading to the Acuity view in the browser.",
           "evidence": [
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/272",
-              "label": "Acuity quick-load fix (open)"
+              "label": "Quick-load fix (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/274",
+              "label": "Shared calendar download (merged)"
+            }
+          ],
+          "completed_on": "2026-12-07"
+        },
+        {
+          "id": "media-set-teams-redesign",
+          "name": "Rebuild Set teams around Acuity bookings and player matching",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Sessions",
+          "last_touched": "2026-12-07",
+          "completed_on": "2026-12-07",
+          "depends_on": [
+            "media-acuity-quick-load"
+          ],
+          "note": "Mock-up approved on 7 Dec, then PR #278 merged and deployed (PR #277 added a temporary Pull from Acuity check). Bookings are matched by player ID, email, then name; staff match or rematch from a name's menu with card holders first. Desktop and phone browser checks passed; a real session and real phone are still to be checked.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/278",
+              "label": "Set teams redesign (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/277",
+              "label": "Pull from Acuity check (merged)"
             }
           ]
         }

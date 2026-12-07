@@ -1648,6 +1648,16 @@
         "car-purchase"
       ],
       "snapshot_hash": "2c746c38517a915c55552e52b0b934d600332d0fe4349906f79355c36b025ab9"
+    },
+    {
+      "id": "claude-20261207-media-set-teams",
+      "fingerprint": "28e1f86eac660c956884e8bbca32114d8a04332785fd886b8c5e867d9ba3ecea",
+      "date": "2026-12-07",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "5ad55c4256ecf12c478e8d0a972f3e300db8312380742570b558a110a20d1a26"
     }
   ]
 }
