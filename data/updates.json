@@ -1658,6 +1658,16 @@
         "media"
       ],
       "snapshot_hash": "5ad55c4256ecf12c478e8d0a972f3e300db8312380742570b558a110a20d1a26"
+    },
+    {
+      "id": "chatgpt-20261207-daily-catchup-media-blocker-01",
+      "fingerprint": "e58e85875a01371ba1365086c92320d79929a6f49c1e3369939a0084d58ae841",
+      "date": "2026-12-07",
+      "editor": "chatgpt",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "aad0bdb31db04b1999ba2a4d6b8a40ec1081b3f344af6960af22b5152f0154f9"
     }
   ]
 }
