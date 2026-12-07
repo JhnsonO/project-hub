@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-07",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -707,7 +707,7 @@
         }
       ],
       "next_step": "Check the new Set teams sheet on a real session with live Acuity bookings (desktop and phone), then decide whether Match summary and League names move or stay, and mock up Watch, Clips and Settings before building them.",
-      "blocker": "Real Acuity calendar output and real-phone acceptance are still unverified. Intermittent slow calendar downloads can make My day fall back to the older layout until PR #272 is merged and checked live.",
+      "blocker": "The redesigned Set teams sheet still needs a real session with live Acuity bookings and a physical real-phone check. Kris’s four pipeline-review choices also remain open.",
       "updated": "07 DEC",
       "workspace": {
         "provider": "GitHub",
