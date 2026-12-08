@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-08",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8667,6 +8667,299 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1A3v4TqlVk1xfhaUPNxcedVSfEk2vQSURWNKzsqRpSus/edit",
               "label": "FFA Tax & Accounts board and handover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffa-booking",
+      "name": "FFA Booking",
+      "mono": "BK",
+      "group": "FFA",
+      "status": "Design review · weekly sessions first · build not started",
+      "summary": "FFA is designing its own booking system inside the existing FFA service and database. Weekly sessions come first and tournaments follow later. The approved direction includes one-tap member booking, Player ID booking for another person, card and membership payments, repeat bookings, reminders, waitlist control and a guarded Acuity switch-over. The design is not implemented or live.",
+      "milestones": [
+        {
+          "name": "Architecture and system design",
+          "status": "done"
+        },
+        {
+          "name": "Website and operations mockups",
+          "status": "done"
+        },
+        {
+          "name": "Review design and approve Phase 1",
+          "status": "doing"
+        },
+        {
+          "name": "Build foundations and staff workflow",
+          "status": "todo"
+        },
+        {
+          "name": "Build player booking and operations",
+          "status": "todo"
+        },
+        {
+          "name": "Parallel run and switch from Acuity",
+          "status": "todo"
+        },
+        {
+          "name": "Add tournament booking",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Review the latest booking, membership, extras, repeat/waitlist and reminder mockups; then approve or revise Phase 1 and answer the remaining provider, saved-card, membership-route and upgrade-pricing questions.",
+      "watch": "Build has not started. Acuity remains the switch-over fallback; weekly sessions come before tournaments. Keep customer details, payment data, saved-card information, private contacts and transaction evidence out of the public hub.",
+      "updated": "08 DEC",
+      "target": null,
+      "target_asked_on": "2026-12-08",
+      "questions": [
+        {
+          "id": "ffa-booking-message-provider",
+          "text": "Which email/SMS provider should FFA Booking use?",
+          "asked_on": "2026-12-08"
+        }
+      ],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit"
+      },
+      "tasks": [
+        {
+          "id": "ffa-booking-001",
+          "name": "Design architecture and switch-over plan",
+          "status": "done",
+          "owner": "claude",
+          "note": "System diagrams cover service boundaries, data model, booking and payment holds, waitlist, staff charges, APIs, background jobs and Acuity rollback. Booking stays in the existing service and database.",
+          "last_touched": "2026-12-08",
+          "completed_on": "2026-12-08",
+          "lane": "Design",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-002",
+          "name": "Design weekly-session website booking",
+          "status": "done",
+          "owner": "claude",
+          "note": "Mockups cover one-tap member booking, Player ID booking for another person, card and membership payment, spaces, extras, undo and full/no-session states across phone, tablet and desktop.",
+          "last_touched": "2026-12-08",
+          "completed_on": "2026-12-08",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-003",
+          "name": "Design membership prompts and upgrades",
+          "status": "done",
+          "owner": "claude",
+          "note": "Mockups cover low or exhausted credits, ending memberships, pay-per-session savings, plan comparison, upgrade confirmation and staff prompt controls. Upgrade pricing remains an open decision.",
+          "last_touched": "2026-12-08",
+          "completed_on": "2026-12-08",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-004",
+          "name": "Design extras, repeat booking, waitlist and reminders",
+          "status": "done",
+          "owner": "claude",
+          "note": "Mockups cover per-person extras, repeat ranges, skip/stop controls, configurable reminders, cancellation and staff waitlist removal/manual offers with an audit history.",
+          "last_touched": "2026-12-08",
+          "completed_on": "2026-12-08",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-005",
+          "name": "Review design set and approve Phase 1",
+          "status": "doing",
+          "owner": null,
+          "note": "Review the current screens and resolve the provider, saved-card default, Squarespace membership route and mid-month upgrade price before implementation starts.",
+          "last_touched": "2026-12-08",
+          "lane": "Decision",
+          "depends_on": [
+            "ffa-booking-001",
+            "ffa-booking-002",
+            "ffa-booking-003",
+            "ffa-booking-004"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-006",
+          "name": "Build Phase 1 foundations",
+          "status": "todo",
+          "owner": null,
+          "note": "Add booking tables and migrations, Stripe test mode, permissions and a safe Acuity import into new tables.",
+          "last_touched": "2026-12-08",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-005"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-007",
+          "name": "Build staff sessions and roster workflow",
+          "status": "todo",
+          "owner": null,
+          "note": "Build session types, weekly view, roster, staff book-in, check-in and booking details.",
+          "last_touched": "2026-12-08",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-006"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-008",
+          "name": "Build player website booking",
+          "status": "todo",
+          "owner": null,
+          "note": "Build signed-in member booking, guest and friend booking, payments, extras and repeat booking.",
+          "last_touched": "2026-12-08",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-007"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-009",
+          "name": "Build staff money actions, waitlist and reminders",
+          "status": "todo",
+          "owner": null,
+          "note": "Build charges, refunds, fines, payment links, waitlist controls, reminders and background jobs with audit history.",
+          "last_touched": "2026-12-08",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-008"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-010",
+          "name": "Integrate memberships and prompts",
+          "status": "todo",
+          "owner": null,
+          "note": "Connect membership credits, renewals, upgrades and prompts after the route from the existing shop is agreed.",
+          "last_touched": "2026-12-08",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-009"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-011",
+          "name": "Run in parallel and switch from Acuity",
+          "status": "todo",
+          "owner": null,
+          "note": "Verify bookings and payments alongside Acuity, retain rollback, publish the backup page and complete the staff runbook before switching.",
+          "last_touched": "2026-12-08",
+          "lane": "Release",
+          "depends_on": [
+            "ffa-booking-010"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-012",
+          "name": "Add tournament booking after weekly sessions stabilise",
+          "status": "todo",
+          "owner": null,
+          "note": "Tournament booking is deliberately later and must not block the weekly-session system.",
+          "last_touched": "2026-12-08",
+          "lane": "Later",
+          "depends_on": [
+            "ffa-booking-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
             }
           ]
         }
