@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-07",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-08",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -706,9 +706,9 @@
           "status": "done"
         }
       ],
-      "next_step": "Check the new Set teams sheet on a real session with live Acuity bookings (desktop and phone), then decide whether Match summary and League names move or stay, and mock up Watch, Clips and Settings before building them.",
+      "next_step": "Recheck Fri 4 Dec in Set teams now that hand-typed names join their bookings, confirm any duplicate player records to merge, then decide whether Match summary and League names move or stay, and mock up Watch, Clips and Settings before building them.",
       "blocker": "The redesigned Set teams sheet still needs a real session with live Acuity bookings and a physical real-phone check. Kris’s four pipeline-review choices also remain open.",
-      "updated": "07 DEC",
+      "updated": "08 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2740,12 +2740,12 @@
           "status": "done",
           "owner": "claude",
           "lane": "Sessions",
-          "last_touched": "2026-12-07",
+          "last_touched": "2026-12-08",
           "completed_on": "2026-12-07",
           "depends_on": [
             "media-acuity-quick-load"
           ],
-          "note": "Mock-up approved on 7 Dec, then PR #278 merged and deployed (PR #277 added a temporary Pull from Acuity check). Bookings are matched by player ID, email, then name; staff match or rematch from a name's menu with card holders first. Desktop and phone browser checks passed; a real session and real phone are still to be checked.",
+          "note": "Mock-up approved on 7 Dec, then PR #278 merged and deployed (PR #277 added a temporary Pull from Acuity check). Bookings are matched by player ID, email, then name; staff match or rematch from a name's menu with card holders first. Desktop and phone browser checks passed; a real session and real phone are still to be checked. On 8 Dec PR #279 fixed a live problem found on Fri 4 Dec: names typed onto teams by hand (for example a nickname) were shown again as the matched booking; the screen now treats them as the same person.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -2756,6 +2756,11 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/277",
               "label": "Pull from Acuity check (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/279",
+              "label": "Same-person fix (merged)"
             }
           ]
         }

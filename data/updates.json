@@ -1668,6 +1668,16 @@
         "media"
       ],
       "snapshot_hash": "aad0bdb31db04b1999ba2a4d6b8a40ec1081b3f344af6960af22b5152f0154f9"
+    },
+    {
+      "id": "claude-20261208-media-same-person",
+      "fingerprint": "7c281958ba3d93b9f98aa93fb00c83b4d9ef4f5d25e57181909999d607b2c94e",
+      "date": "2026-12-08",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "afe833ce5304589e2e7773c4c68fa8ec4e2144539f35ec8b97fbe2f4bda7ebc7"
     }
   ]
 }
