@@ -2796,9 +2796,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Finish the Monday League metadata gap and verify the first 06:50 check-in delivery.",
-      "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified; GitHub is manual-only for the check-in handoff.",
-      "updated": "22 OCT",
+      "next_step": "Set the GH_TOKEN on the Railway scan timer, then confirm a timer-started scan and a held-back video picked up by a follow-up scan.",
+      "blocker": "Railway scan timer needs Johnson's GitHub token before it can start scans. Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
+      "updated": "08 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1UJB8kzBW1kOBgKizUuaw8we2bPYUqhF6vmeVv6oLPco/edit"
@@ -3130,6 +3130,49 @@
               "label": "Conversation and source reconciliation"
             }
           ]
+        },
+        {
+          "id": "auto-017",
+          "name": "Make the GoPro scanner run reliably",
+          "status": "done",
+          "owner": null,
+          "note": "GitHub's hourly schedule actually ran about every 7.7 hours (median, 30 days) and videos still processing waited for the next run (one waited about 11 hours on 8 December). PR #80 moves the schedule off the top of the hour and adds a follow-up scan for held-back videos. Merged 8 December; live pickup of a held-back video is still to be observed (auto-018).",
+          "last_touched": "2026-12-08",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-08",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/80",
+              "label": "PR #80 scanner re-check"
+            }
+          ]
+        },
+        {
+          "id": "auto-018",
+          "name": "Start the scanner every 15 minutes from Railway",
+          "status": "blocked",
+          "owner": null,
+          "note": "Railway timer service created 8 December and its test run executed; it starts the scanner at :07/:22/:37/:52 with GitHub's schedule kept as backup. Needs a GitHub token added in Railway, then a confirmed timer-started scan.",
+          "last_touched": "2026-12-08",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "auto-017"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/80",
+              "label": "PR #80 scanner re-check"
+            }
+          ],
+          "blocked_reason": "Needs GitHub token added to the Railway timer"
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
