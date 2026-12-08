@@ -2796,8 +2796,8 @@
           "status": "todo"
         }
       ],
-      "next_step": "Set the GH_TOKEN on the Railway scan timer, then confirm a timer-started scan and a held-back video picked up by a follow-up scan.",
-      "blocker": "Railway scan timer needs Johnson's GitHub token before it can start scans. Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
+      "next_step": "Watch for the first held-back video picked up by a follow-up scan; renew the timer's GitHub token before 7 Dec 2027.",
+      "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
       "updated": "08 DEC",
       "workspace": {
         "provider": "Google",
@@ -3154,14 +3154,14 @@
         {
           "id": "auto-018",
           "name": "Start the scanner every 15 minutes from Railway",
-          "status": "blocked",
+          "status": "done",
           "owner": null,
-          "note": "Railway timer service created 8 December and its test run executed; it starts the scanner at :07/:22/:37/:52 with GitHub's schedule kept as backup. Needs a GitHub token added in Railway, then a confirmed timer-started scan.",
+          "note": "Railway timer starts the scanner at :07/:22/:37/:52, with GitHub's schedule kept as backup. Verified live 8 December: the 13:24 timer run started a scanner run that completed successfully. Its GitHub token expires 7 December 2027.",
           "last_touched": "2026-12-08",
           "lane": "Uploader",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-08",
           "depends_on": [
             "auto-017"
           ],
@@ -3171,8 +3171,7 @@
               "url": "https://github.com/JhnsonO/ffa-automations/pull/80",
               "label": "PR #80 scanner re-check"
             }
-          ],
-          "blocked_reason": "Needs GitHub token added to the Railway timer"
+          ]
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
