@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "updated_by": "chatgpt",
   "groups": [
     "FFA",
@@ -8678,7 +8678,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Design review · weekly sessions first · build not started",
-      "summary": "FFA is designing its own booking system inside the existing FFA service and database. Weekly sessions come first and tournaments follow later. The approved direction includes one-tap member booking, Player ID booking for another person, card and membership payments, repeat bookings, reminders, waitlist control and a guarded Acuity switch-over. The design is not implemented or live.",
+      "summary": "Reviewed the booking mockups against the existing booking, membership and player workflows. Weekly sessions remain the first delivery. The project is in design review.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8709,9 +8709,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Review the latest booking, membership, extras, repeat/waitlist and reminder mockups; then approve or revise Phase 1 and answer the remaining provider, saved-card, membership-route and upgrade-pricing questions.",
+      "next_step": "Resolve booking policy and player matching gaps, then approve or revise Phase 1.",
       "watch": "Build has not started. Acuity remains the switch-over fallback; weekly sessions come before tournaments. Keep customer details, payment data, saved-card information, private contacts and transaction evidence out of the public hub.",
-      "updated": "08 DEC",
+      "updated": "09 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
@@ -8813,8 +8813,8 @@
           "name": "Review design set and approve Phase 1",
           "status": "doing",
           "owner": null,
-          "note": "Review the current screens and resolve the provider, saved-card default, Squarespace membership route and mid-month upgrade price before implementation starts.",
-          "last_touched": "2026-12-08",
+          "note": "Current operations audit recorded. Reconcile booking cut-offs and player identity handling, then resolve messaging, saved cards, membership intake and upgrade pricing before Phase 1 approval.",
+          "last_touched": "2026-12-09",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-001",
