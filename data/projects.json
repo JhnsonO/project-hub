@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-09",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8678,7 +8678,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Design review · weekly sessions first · build not started",
-      "summary": "Reviewed the booking and staff mockups. The Acuity replacement must preserve staff control over session scheduling and edits. Weekly sessions remain the first delivery.",
+      "summary": "Revised the mockups after review: staff can add sessions, edit one date or future dates and see the effect on existing bookings before saving. The roster, pitch-side check-in and player session list were simplified. Weekly sessions remain the first delivery.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8709,7 +8709,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Review the revised session editor and booking screens before approving Phase 1.",
+      "next_step": "Johnson reviews the revised calendar, session editor, roster, check-in and player booking screens, then approves or revises Phase 1.",
       "watch": "Build has not started. Acuity remains the switch-over fallback; weekly sessions come before tournaments. Keep customer details, payment data, saved-card information, private contacts and transaction evidence out of the public hub.",
       "updated": "09 DEC",
       "target": null,
@@ -8813,7 +8813,7 @@
           "name": "Review design set and approve Phase 1",
           "status": "doing",
           "owner": null,
-          "note": "Confirm staff can create sessions, edit one date or future dates, and see the impact on existing bookings. Review the calendar, session editor and public booking flow before approval.",
+          "note": "Revised mockups now cover adding a session, editing one date or future dates with an impact review, resolving places below bookings, price changes, cancel versus pause, the roster, pitch-side check-in and the player list including moved or cancelled sessions. Awaiting Johnson's review; Acuity parity still needs a walkthrough of the live account with staff.",
           "last_touched": "2026-12-09",
           "lane": "Decision",
           "depends_on": [
