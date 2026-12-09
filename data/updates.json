@@ -1738,6 +1738,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "2661c4efbab51d04a4b5579566c297c33c82c750fac8e2c88d57f018442d038a"
+    },
+    {
+      "id": "claude-20261209-ffa-booking-reschedule-policy-01",
+      "fingerprint": "3f374d29e1beaf1dbc2dbcdd406a89f5c6efa7afc1063515018a5a596d753e4c",
+      "date": "2026-12-09",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "6fe9e8513100434f95d01b8f2ba92eb28c90324f7a3618954c000e6b9274ce9e"
     }
   ]
 }
