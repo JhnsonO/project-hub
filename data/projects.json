@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-09",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8707,6 +8707,10 @@
         {
           "name": "Add tournament booking",
           "status": "todo"
+        },
+        {
+          "name": "Prepare booking typography proposal and three mockup screens",
+          "status": "done"
         }
       ],
       "next_step": "Test the screens against Joy's current booking walkthrough, then approve Phase 1.",
