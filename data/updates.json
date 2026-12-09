@@ -1758,6 +1758,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "80bf0543caad02eafb798c576c87f2e45ed141304e3805dd30593c175c615294"
+    },
+    {
+      "id": "ffa-booking-type-20261209",
+      "fingerprint": "e98567587cc58c83ad6708656a612faec59a52f37784e04f2b143aad20de3ad1",
+      "date": "2026-12-09",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "2eff47aa29415d0fcc2d759decbd9b3c7a99acd124b0435fa70995227f117098"
     }
   ]
 }
