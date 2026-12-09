@@ -8678,7 +8678,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Design review · weekly sessions first · build not started",
-      "summary": "Mockups cleaned up: the remaining player pages and emails were rebuilt in the new website style and the old versions removed. Review fixes are in and the reschedule cancellation rule is decided. Weekly sessions remain the first delivery.",
+      "summary": "FFA Booking remains in design review. The player journey must be centralised on officialffa.co.uk while staff tools stay in FFA Media. Staff can customise sessions and booking questions. The first typography proposal was rejected; a quieter professional alternative and remaining reports/question mockups need review. Build has not started.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8711,9 +8711,17 @@
         {
           "name": "Prepare booking typography proposal and three mockup screens",
           "status": "done"
+        },
+        {
+          "name": "Finish remaining mockups and typography review",
+          "status": "doing"
+        },
+        {
+          "name": "Confirm officialffa customer account route",
+          "status": "todo"
         }
       ],
-      "next_step": "Test the screens against Joy's current booking walkthrough, then approve Phase 1.",
+      "next_step": "Review the quieter typography alternative, finish question/session customisation and reports mockups, decide the membership account route, then run Joy’s Acuity walkthrough before Phase 1 approval.",
       "watch": "Build has not started. Acuity remains the switch-over fallback; weekly sessions come before tournaments. Keep customer details, payment data, saved-card information, private contacts and transaction evidence out of the public hub.",
       "updated": "09 DEC",
       "target": null,
@@ -8723,6 +8731,11 @@
           "id": "ffa-booking-message-provider",
           "text": "Which email/SMS provider should FFA Booking use?",
           "asked_on": "2026-12-08"
+        },
+        {
+          "id": "ffa-booking-membership-account",
+          "text": "Should memberships move fully into the booking account?",
+          "asked_on": "2026-12-09"
         }
       ],
       "workspace": {
@@ -8817,14 +8830,17 @@
           "name": "Review design set and approve Phase 1",
           "status": "doing",
           "owner": null,
-          "note": "Revised mockups now cover adding a session, editing one date or future dates with an impact review, resolving places below bookings, price changes, cancel versus pause, the roster, pitch-side check-in and the player list including moved or cancelled sessions. Awaiting Johnson's review; Acuity parity still needs a walkthrough of the live account with staff.",
+          "note": "Review the quieter typography direction, remaining question/session and reports mockups, and the officialffa.co.uk player-account route. Joy’s real Acuity settings walkthrough is still required before Phase 1 approval.",
           "last_touched": "2026-12-09",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-001",
             "ffa-booking-002",
             "ffa-booking-003",
-            "ffa-booking-004"
+            "ffa-booking-004",
+            "ffa-booking-013",
+            "ffa-booking-014",
+            "ffa-booking-015"
           ],
           "evidence": [
             {
@@ -8958,6 +8974,63 @@
           "lane": "Later",
           "depends_on": [
             "ffa-booking-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-013",
+          "name": "Finish question, report and event customisation mockups",
+          "status": "doing",
+          "owner": null,
+          "note": "Confirmed scope: staff can edit built-in booking questions, add questions within session/event setup and fully customise sessions and events. Reports are still missing from the mockup set.",
+          "last_touched": "2026-12-09",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-014",
+          "name": "Finalise professional booking typography",
+          "status": "doing",
+          "owner": null,
+          "note": "The first ChatGPT typography direction was rejected as insufficiently professional. A quieter editorial alternative exists for review; it has not been adopted or republished to the main mockup set.",
+          "last_touched": "2026-12-09",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-015",
+          "name": "Confirm officialffa customer account and membership route",
+          "status": "todo",
+          "owner": null,
+          "note": "Player booking, login, booking management, payments, balances and Player ID must appear on officialffa.co.uk. Decide whether membership purchases also move fully into this booking account or the separate Squarespace shop remains.",
+          "last_touched": "2026-12-09",
+          "lane": "Decision",
+          "depends_on": [
+            "ffa-booking-002"
           ],
           "evidence": [
             {
