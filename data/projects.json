@@ -3888,8 +3888,8 @@
       "name": "AI Workflow & Shared Context",
       "mono": "AI",
       "group": "Personal",
-      "status": "Access audit in progress",
-      "summary": "Claude’s new account now has the shared bootstrap instructions and connected Google Drive/GitHub integrations. Its GitHub app is installed for JhnsonO, and the repository status says Claude Code cloud sessions can work in project-hub. Claude reported reading main; Claude-specific write access, private Markdown and mobile behavior remain unverified.",
+      "status": "Control centre architecture ready · implementation next",
+      "summary": "Private AI development control centre architecture and handover recorded. The existing read-only public hub remains unchanged; a separate operational workspace will support module ownership, evidence, handovers and review coordination. Existing shared-context work remains open.",
       "milestones": [
         {
           "name": "Shared rules + handover",
@@ -3902,10 +3902,18 @@
         {
           "name": "Test shared hub publication",
           "status": "done"
+        },
+        {
+          "name": "Control centre architecture and build brief",
+          "status": "done"
+        },
+        {
+          "name": "Control centre MVP and private pilot",
+          "status": "todo"
         }
       ],
-      "next_step": "Verify Claude’s normal web/mobile read/write access to a private Markdown source and its feature-branch/PR path; keep Home and Rules authoritative until those checks pass.",
-      "updated": "15 NOV",
+      "next_step": "Verify private workspace access and scaffold the fixture-mode control centre before integrating real engineering data.",
+      "updated": "09 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/4/views/2"
@@ -4493,10 +4501,164 @@
               "label": "Confirmed refactor scope and acceptance criteria"
             }
           ]
+        },
+        {
+          "id": "ai-028",
+          "name": "Define control centre architecture and build brief",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Architecture, privacy boundary, evidence model and acceptance criteria recorded and read back.",
+          "last_touched": "2026-12-09",
+          "completed_on": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-029",
+          "name": "Verify access and scaffold fixture-mode workspace",
+          "status": "todo",
+          "owner": null,
+          "note": "Check actual private workspace permissions and normal-chat build capability; no production deployment.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-028"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-030",
+          "name": "Implement registry and ownership contracts",
+          "status": "todo",
+          "owner": null,
+          "note": "Versioned records, claim and transfer semantics, validation and tests.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-031",
+          "name": "Build responsive control centre interface",
+          "status": "todo",
+          "owner": null,
+          "note": "Project and module views, decisions, copyable briefs and handovers; fixture mode first.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-032",
+          "name": "Implement read-only engineering evidence adapter",
+          "status": "todo",
+          "owner": null,
+          "note": "Current-head check evidence, freshness and overlap detection; no engineering writes.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-033",
+          "name": "Verify private access and guarded registry writes",
+          "status": "todo",
+          "owner": null,
+          "note": "Authentication, scope, conflict, audit and negative access tests.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-030",
+            "ai-031"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-034",
+          "name": "Validate cross-account pilot and independent reviews",
+          "status": "todo",
+          "owner": null,
+          "note": "Read-only engineering observation and real handoff acceptance; verify independently.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-031",
+            "ai-032",
+            "ai-033"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-035",
+          "name": "Verify private deployment and operational adoption",
+          "status": "todo",
+          "owner": null,
+          "note": "Owner-approved deployment, runbook and measured trial outcomes; public-safe summaries only.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-034"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
         }
       ],
       "target_asked_on": "2026-10-23",
-      "watch": "The repo status is not proof that this new Claude account can write or publish a PR. Private-source and mobile tests remain open."
+      "watch": "Implementation and deployment have not started. Private authentication, scoped access, cross-account handoff and integrated pilot acceptance require verification."
     },
     {
       "id": "merch",

@@ -1788,6 +1788,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c85ad1b45f29bdbd3c1d73c36bf4bc6012fbb34cf45acc706a118401b407f54c"
+    },
+    {
+      "id": "chatgpt-20261209-ai-control-centre-architecture-01",
+      "fingerprint": "943952bb4fc5ade9b414d8710c47d76f43c0345d8c946f0da30adcdc42c0cb5c",
+      "date": "2026-12-09",
+      "editor": "chatgpt",
+      "projects": [
+        "ai"
+      ],
+      "snapshot_hash": "d9a55cc04ba5d8aa9c033b470bdd7506f683db64e76f74565b6ebb8bcc04744d"
     }
   ]
 }
