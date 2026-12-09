@@ -8677,8 +8677,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Design review · weekly sessions first · build not started",
-      "summary": "FFA Booking remains in design review. The player journey must be centralised on officialffa.co.uk while staff tools stay in FFA Media. Staff can customise sessions and booking questions. The first typography proposal was rejected; a quieter professional alternative and remaining reports/question mockups need review. Build has not started.",
+      "status": "Parallel modular build underway · not live",
+      "summary": "Ten independently owned booking modules can develop in parallel using local contracts and test fakes. The existing controller coordinates integration, with independent QA, design and security roles defined. Accounts and Acuity bridge draft PRs are open; real integration and production acceptance remain outstanding.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8689,16 +8689,16 @@
           "status": "done"
         },
         {
-          "name": "Review design and approve Phase 1",
+          "name": "Review design and confirm acceptance criteria",
           "status": "doing"
         },
         {
           "name": "Build foundations and staff workflow",
-          "status": "todo"
+          "status": "doing"
         },
         {
           "name": "Build player booking and operations",
-          "status": "todo"
+          "status": "doing"
         },
         {
           "name": "Parallel run and switch from Acuity",
@@ -8719,10 +8719,18 @@
         {
           "name": "Confirm officialffa customer account route",
           "status": "todo"
+        },
+        {
+          "name": "Define parallel module and specialist instructions",
+          "status": "done"
+        },
+        {
+          "name": "Coordinate independent reviews and integration",
+          "status": "todo"
         }
       ],
-      "next_step": "Review the quieter typography alternative, finish question/session customisation and reports mockups, decide the membership account route, then run Joy’s Acuity walkthrough before Phase 1 approval.",
-      "watch": "Build has not started. Acuity remains the switch-over fallback; weekly sessions come before tournaments. Keep customer details, payment data, saved-card information, private contacts and transaction evidence out of the public hub.",
+      "next_step": "Controller adopts the new operating instructions, coordinates active module PRs and starts specialist reviews while module work continues. Complete design and operational acceptance before cutover.",
+      "watch": "No live deployment or cutover approved. Contracts, migration order, Postgres integration, payment and identity safety, provider decisions and Acuity parity require verification.",
       "updated": "09 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -8827,10 +8835,10 @@
         },
         {
           "id": "ffa-booking-005",
-          "name": "Review design set and approve Phase 1",
+          "name": "Review design set and confirm acceptance criteria",
           "status": "doing",
           "owner": null,
-          "note": "Review the quieter typography direction, remaining question/session and reports mockups, and the officialffa.co.uk player-account route. Joy’s real Acuity settings walkthrough is still required before Phase 1 approval.",
+          "note": "Design review continues in parallel with development; Joy’s Acuity walkthrough and approved UI remain acceptance gates, not blanket development blockers.",
           "last_touched": "2026-12-09",
           "lane": "Decision",
           "depends_on": [
@@ -8852,14 +8860,14 @@
         },
         {
           "id": "ffa-booking-006",
-          "name": "Build Phase 1 foundations",
-          "status": "todo",
-          "owner": null,
-          "note": "Add booking tables and migrations, Stripe test mode, permissions and a safe Acuity import into new tables. Model recurring session types and scheduled dates separately so staff can edit sessions safely.",
-          "last_touched": "2026-12-08",
+          "name": "Build shared booking foundations (M0)",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Foundation work has started per canonical tracker; other modules may build against fakes without waiting for M0. Real database integration remains required.",
+          "last_touched": "2026-12-09",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-005"
+            "ffa-booking-001"
           ],
           "evidence": [
             {
@@ -8872,13 +8880,13 @@
         {
           "id": "ffa-booking-007",
           "name": "Build staff sessions and roster workflow",
-          "status": "todo",
-          "owner": null,
-          "note": "Build session types, weekly view, roster, staff book-in, check-in and booking details.",
-          "last_touched": "2026-12-08",
+          "status": "doing",
+          "owner": "claude",
+          "note": "M2 staff module discovery recorded; independent development may proceed. Real foundation integration is required for acceptance.",
+          "last_touched": "2026-12-09",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-006"
+            "ffa-booking-001"
           ],
           "evidence": [
             {
@@ -8891,32 +8899,37 @@
         {
           "id": "ffa-booking-008",
           "name": "Build player website booking",
-          "status": "todo",
-          "owner": null,
-          "note": "Build signed-in member booking, guest and friend booking, payments, extras and repeat booking.",
-          "last_touched": "2026-12-08",
+          "status": "doing",
+          "owner": "claude",
+          "note": "M1 accounts draft PR #284 is open. Player embed and other module work may proceed in parallel. Not merged, integrated or deployed.",
+          "last_touched": "2026-12-09",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-007"
+            "ffa-booking-002"
           ],
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/284",
+              "label": "Accounts draft PR"
             }
           ]
         },
         {
           "id": "ffa-booking-009",
           "name": "Build staff money actions, waitlist and reminders",
-          "status": "todo",
-          "owner": null,
-          "note": "Build charges, refunds, fines, payment links, waitlist controls, reminders and background jobs with audit history.",
-          "last_touched": "2026-12-08",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Payments and messaging discovery recorded. Module-local contracts and fakes support independent development; sandbox and cross-module acceptance remain outstanding.",
+          "last_touched": "2026-12-09",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-008"
+            "ffa-booking-004"
           ],
           "evidence": [
             {
@@ -8931,11 +8944,11 @@
           "name": "Integrate memberships and prompts",
           "status": "todo",
           "owner": null,
-          "note": "Connect membership credits, renewals, upgrades and prompts after the route from the existing shop is agreed.",
-          "last_touched": "2026-12-08",
+          "note": "Membership development may proceed independently against interfaces; actual credit/payment integration and approved product decisions remain acceptance requirements.",
+          "last_touched": "2026-12-09",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-009"
+            "ffa-booking-003"
           ],
           "evidence": [
             {
@@ -8950,17 +8963,28 @@
           "name": "Run in parallel and switch from Acuity",
           "status": "todo",
           "owner": null,
-          "note": "Verify bookings and payments alongside Acuity, retain rollback, publish the backup page and complete the staff runbook before switching.",
-          "last_touched": "2026-12-08",
+          "note": "Verify real integrated modules, Acuity parity, payments, rollback, backup page and staff runbook before cutover. Acuity bridge draft PR #285 open; not deployed.",
+          "last_touched": "2026-12-09",
           "lane": "Release",
           "depends_on": [
-            "ffa-booking-010"
+            "ffa-booking-005",
+            "ffa-booking-006",
+            "ffa-booking-007",
+            "ffa-booking-008",
+            "ffa-booking-009",
+            "ffa-booking-010",
+            "ffa-booking-017"
           ],
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/285",
+              "label": "Acuity bridge draft PR"
             }
           ]
         },
@@ -9024,9 +9048,9 @@
         {
           "id": "ffa-booking-015",
           "name": "Confirm officialffa customer account and membership route",
-          "status": "todo",
+          "status": "doing",
           "owner": null,
-          "note": "Player booking, login, booking management, payments, balances and Player ID must appear on officialffa.co.uk. Decide whether membership purchases also move fully into this booking account or the separate Squarespace shop remains.",
+          "note": "One FFA Media-owned customer login on officialffa.co.uk and guest checkout for the shop at cutover are recorded decisions; implementation and remaining membership details need verification.",
           "last_touched": "2026-12-09",
           "lane": "Decision",
           "depends_on": [
@@ -9037,6 +9061,45 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-016",
+          "name": "Define non-blocking module and specialist operating rules",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Approved instructions recorded and read back; existing controller coordinates integration and specialist QA, design and security roles.",
+          "last_touched": "2026-12-09",
+          "completed_on": "2026-12-09",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "Parallel build operating instructions"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-017",
+          "name": "Coordinate integration and independent acceptance reviews",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Controller adopts the new role instructions; run QA, design and security reviews in parallel, resolve contracts and migration conflicts, verify real integration before cutover.",
+          "last_touched": "2026-12-09",
+          "lane": "Release",
+          "depends_on": [
+            "ffa-booking-016"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "Parallel build operating instructions"
             }
           ]
         }
