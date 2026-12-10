@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-10",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8839,8 +8839,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Parallel modular build underway · not live",
-      "summary": "Ten independently owned booking modules can develop in parallel using local contracts and test fakes. The existing controller coordinates integration, with independent QA, design and security roles defined. Accounts and Acuity bridge draft PRs are open; real integration and production acceptance remain outstanding.",
+      "status": "Module remediation and integration underway · not live",
+      "summary": "All ten booking modules have draft implementations. Six have continued across AI providers, and the latest shared execution brief gives each established role its next tasks. Independent review and full-system acceptance remain in progress.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8888,20 +8888,15 @@
         },
         {
           "name": "Coordinate independent reviews and integration",
-          "status": "todo"
+          "status": "doing"
         }
       ],
-      "next_step": "Controller adopts the new operating instructions, coordinates active module PRs and starts specialist reviews while module work continues. Complete design and operational acceptance before cutover.",
-      "watch": "No live deployment or cutover approved. Contracts, migration order, Postgres integration, payment and identity safety, provider decisions and Acuity parity require verification.",
+      "next_step": "All existing roles read the shared execution brief, address outstanding module work and rerun independent tests. Controller coordinates integration, serial merges and operational acceptance.",
+      "watch": "No booking module merged or activated at the latest audit. Full-system acceptance, database concurrency, provider sandbox, real-device checks and operational parity remain outstanding.",
       "updated": "10 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
-        {
-          "id": "ffa-booking-message-provider",
-          "text": "Which email/SMS provider should FFA Booking use?",
-          "asked_on": "2026-12-08"
-        },
         {
           "id": "ffa-booking-membership-account",
           "text": "Should memberships move fully into the booking account?",
@@ -9030,8 +9025,8 @@
           "name": "Build shared booking foundations (M0)",
           "status": "doing",
           "owner": "claude",
-          "note": "Foundation work has started per canonical tracker; other modules may build against fakes without waiting for M0. Real database integration remains required.",
-          "last_touched": "2026-12-09",
+          "note": "Foundation draft CI passed; controller coordinates shared contracts, migration and integration checks.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9049,8 +9044,8 @@
           "name": "Build staff sessions and roster workflow",
           "status": "doing",
           "owner": "claude",
-          "note": "M2 staff module discovery recorded; independent development may proceed. Real foundation integration is required for acceptance.",
-          "last_touched": "2026-12-09",
+          "note": "Staff draft CI passed; stacked branch reconciliation and operational integration remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9067,9 +9062,9 @@
           "id": "ffa-booking-008",
           "name": "Build player website booking",
           "status": "doing",
-          "owner": "claude",
-          "note": "M1 accounts draft PR #284 is open. Player embed and other module work may proceed in parallel. Not merged, integrated or deployed.",
-          "last_touched": "2026-12-09",
+          "owner": "chatgpt",
+          "note": "Account and player booking drafts advanced; browser verification and integrated acceptance remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-002"
@@ -9091,9 +9086,9 @@
           "id": "ffa-booking-009",
           "name": "Build staff money actions, waitlist and reminders",
           "status": "doing",
-          "owner": "claude",
-          "note": "Payments and messaging discovery recorded. Module-local contracts and fakes support independent development; sandbox and cross-module acceptance remain outstanding.",
-          "last_touched": "2026-12-09",
+          "owner": "chatgpt",
+          "note": "Payment, waitlist and messaging drafts exist; scheduled jobs and provider integration remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-004"
@@ -9109,10 +9104,10 @@
         {
           "id": "ffa-booking-010",
           "name": "Integrate memberships and prompts",
-          "status": "todo",
-          "owner": null,
-          "note": "Membership development may proceed independently against interfaces; actual credit/payment integration and approved product decisions remain acceptance requirements.",
-          "last_touched": "2026-12-09",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "Membership module implemented and module CI passed; payment and credit integration remains.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-003"
@@ -9259,10 +9254,10 @@
         {
           "id": "ffa-booking-017",
           "name": "Coordinate integration and independent acceptance reviews",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
-          "note": "Controller adopts the new role instructions; run QA, design and security reviews in parallel, resolve contracts and migration conflicts, verify real integration before cutover.",
-          "last_touched": "2026-12-09",
+          "note": "Controller and independent specialists have a shared role-based execution brief. Initial reviews delivered; repeat integrated tests against latest heads.",
+          "last_touched": "2026-12-10",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-016"
@@ -9316,9 +9311,9 @@
         {
           "id": "ffa-booking-020",
           "name": "Fix and re-test review follow-ups before launch",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
-          "note": "Module owners fix; the security role re-tests before merge or launch.",
+          "note": "Module-local remediation advanced; independent composed re-testing and outstanding fixes remain.",
           "last_touched": "2026-12-10",
           "lane": "Verify",
           "depends_on": [
@@ -9342,6 +9337,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-022",
+          "name": "Consolidate current role-based execution instructions",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "One canonical dispatch brief and pointers in both earlier handovers verified. Existing owners and release gates preserved.",
+          "last_touched": "2026-12-10",
+          "completed_on": "2026-12-10",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-016"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "Universal execution brief"
             }
           ]
         }
