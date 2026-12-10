@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-10",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8839,8 +8839,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Parallel modular build underway · not live",
-      "summary": "Ten independently owned booking modules can develop in parallel using local contracts and test fakes. The existing controller coordinates integration, with independent QA, design and security roles defined. Accounts and Acuity bridge draft PRs are open; real integration and production acceptance remain outstanding.",
+      "status": "10 module drafts green · combined QA/security run · not merged or live",
+      "summary": "All ten M0–M9 module pull requests are open and unmerged, with green current-head module CI. Round 3 QA composed the current heads on SQLite and PostgreSQL 16; Security reported no open Critical or High findings. Medium scheduling, migration and production-composition work remains. M0 is the first conditional serial merge; nothing is activated or live.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8888,28 +8888,31 @@
         },
         {
           "name": "Coordinate independent reviews and integration",
-          "status": "todo"
+          "status": "doing"
+        },
+        {
+          "name": "Ten module drafts with green current-head CI",
+          "status": "done"
+        },
+        {
+          "name": "Complete serial integration and release acceptance",
+          "status": "doing"
         }
       ],
-      "next_step": "Controller adopts the new operating instructions, coordinates active module PRs and starts specialist reviews while module work continues. Complete design and operational acceptance before cutover.",
-      "watch": "No live deployment or cutover approved. Contracts, migration order, Postgres integration, payment and identity safety, provider decisions and Acuity parity require verification.",
+      "next_step": "Finish M0 hold-expiry scheduling, re-verify and merge M0 if green under Johnson’s approval; fix M1 migration test XM1-02, then continue the serial integration queue with composition, scheduler and QA/security re-tests.",
+      "watch": "No booking feature is live. All module PRs are unmerged and switched off. M0 may merge only after its scheduler fix and green re-verification; production composition, migration order, real providers, real devices and Acuity cutover remain gated.",
       "updated": "10 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
         {
-          "id": "ffa-booking-message-provider",
-          "text": "Which email/SMS provider should FFA Booking use?",
-          "asked_on": "2026-12-08"
-        },
-        {
-          "id": "ffa-booking-membership-account",
-          "text": "Should memberships move fully into the booking account?",
-          "asked_on": "2026-12-09"
-        },
-        {
           "id": "ffa-booking-typography",
           "text": "Booking font: A Poppins, B Poppins+Source Sans, or C Libre Franklin?",
+          "asked_on": "2026-12-10"
+        },
+        {
+          "id": "ffa-booking-membership-prices",
+          "text": "Are £14/£27/£42 the final membership prices?",
           "asked_on": "2026-12-10"
         }
       ],
@@ -9005,7 +9008,7 @@
           "name": "Review design set and confirm acceptance criteria",
           "status": "doing",
           "owner": null,
-          "note": "First design review of the player booking and staff session drafts is posted on their pull requests, run locally with test data. Owners to fix; real-device checks and Joy’s Acuity walkthrough remain.",
+          "note": "Design Round 3 reviewed M1, M2 and M6. Owner fixes advanced, but typography, real-device/Safari checks, Joy’s Acuity walkthrough and final independent re-review remain.",
           "last_touched": "2026-12-10",
           "lane": "Decision",
           "depends_on": [
@@ -9030,8 +9033,8 @@
           "name": "Build shared booking foundations (M0)",
           "status": "doing",
           "owner": "claude",
-          "note": "Foundation work has started per canonical tracker; other modules may build against fakes without waiting for M0. Real database integration remains required.",
-          "last_touched": "2026-12-09",
+          "note": "M0 PR #283 is green on SQLite and PostgreSQL 16. Johnson approved it as the first serial merge only after hold-expiry scheduling is fixed, CI is green and the controller re-verifies it. Unmerged and switched off.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9049,8 +9052,8 @@
           "name": "Build staff sessions and roster workflow",
           "status": "doing",
           "owner": "claude",
-          "note": "M2 staff module discovery recorded; independent development may proceed. Real foundation integration is required for acceptance.",
-          "last_touched": "2026-12-09",
+          "note": "M2 PR #288 is green and ready for independent review with staff sessions, impact review, roster, check-in and extras stock. Controller composition and serial migration remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9065,11 +9068,11 @@
         },
         {
           "id": "ffa-booking-008",
-          "name": "Build player website booking",
+          "name": "Build player website booking (M6)",
           "status": "doing",
-          "owner": "claude",
-          "note": "M1 accounts draft PR #284 is open. Player embed and other module work may proceed in parallel. Not merged, integrated or deployed.",
-          "last_touched": "2026-12-09",
+          "owner": "chatgpt",
+          "note": "M6 PR #296 has green owner CI and composed test evidence for booking, recovery and credit lifecycle. Independent acceptance, real provider/device checks and controller wiring remain. Unmerged and off.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-002"
@@ -9089,11 +9092,11 @@
         },
         {
           "id": "ffa-booking-009",
-          "name": "Build staff money actions, waitlist and reminders",
+          "name": "Build payments, messaging, waitlist and repeats",
           "status": "doing",
-          "owner": "claude",
-          "note": "Payments and messaging discovery recorded. Module-local contracts and fakes support independent development; sandbox and cross-module acceptance remain outstanding.",
-          "last_touched": "2026-12-09",
+          "owner": null,
+          "note": "M3 #286, M4 #294 and M7 #290 have green current-head module CI and are ready for independent review. Real callbacks, scheduler registration and provider acceptance remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-004"
@@ -9109,10 +9112,10 @@
         {
           "id": "ffa-booking-010",
           "name": "Integrate memberships and prompts",
-          "status": "todo",
-          "owner": null,
-          "note": "Membership development may proceed independently against interfaces; actual credit/payment integration and approved product decisions remain acceptance requirements.",
-          "last_touched": "2026-12-09",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "M8 PR #292 is green with PostgreSQL contention and composed credit lifecycle evidence. Prices remain provisional; controller hooks, serial migration and independent review remain.",
+          "last_touched": "2026-12-10",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-003"
@@ -9128,10 +9131,10 @@
         {
           "id": "ffa-booking-011",
           "name": "Run in parallel and switch from Acuity",
-          "status": "todo",
-          "owner": null,
-          "note": "Verify real integrated modules, Acuity parity, payments, rollback, backup page and staff runbook before cutover. Acuity bridge draft PR #285 open; not deployed.",
-          "last_touched": "2026-12-09",
+          "status": "doing",
+          "owner": "claude",
+          "note": "M5 PR #285 is a green, read-only Acuity bridge draft with retention and mirror safeguards. No live webhook or cutover; scheduler, staging UID verification and controller integration remain.",
+          "last_touched": "2026-12-10",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-005",
@@ -9176,11 +9179,11 @@
         },
         {
           "id": "ffa-booking-013",
-          "name": "Finish question, report and event customisation mockups",
+          "name": "Build questions and forms (M9)",
           "status": "doing",
-          "owner": null,
-          "note": "Confirmed scope: staff can edit built-in booking questions, add questions within session/event setup and fully customise sessions and events. Reports are still missing from the mockup set.",
-          "last_touched": "2026-12-09",
+          "owner": "chatgpt",
+          "note": "M9 PR #293 is green with consent, medical-access and retention safeguards. Controller mounting, scheduler composition, Joy’s real wording and independent re-test remain.",
+          "last_touched": "2026-12-10",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-002"
@@ -9198,7 +9201,7 @@
           "name": "Finalise professional booking typography",
           "status": "doing",
           "owner": "claude",
-          "note": "Three typography options with a side-by-side specimen are ready for a decision. None has been adopted.",
+          "note": "Three typography options remain available; none has been adopted. Design re-review and real-device checks remain.",
           "last_touched": "2026-12-10",
           "lane": "Design",
           "depends_on": [
@@ -9222,8 +9225,8 @@
           "name": "Confirm officialffa customer account and membership route",
           "status": "doing",
           "owner": null,
-          "note": "One FFA Media-owned customer login on officialffa.co.uk and guest checkout for the shop at cutover are recorded decisions; implementation and remaining membership details need verification.",
-          "last_touched": "2026-12-09",
+          "note": "One FFA Media-owned customer login on officialffa.co.uk and guest shop checkout at cutover are recorded. M1/M6 implementation is active; final membership and live-login acceptance remain.",
+          "last_touched": "2026-12-10",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-002"
@@ -9259,10 +9262,10 @@
         {
           "id": "ffa-booking-017",
           "name": "Coordinate integration and independent acceptance reviews",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
-          "note": "Controller adopts the new role instructions; run QA, design and security reviews in parallel, resolve contracts and migration conflicts, verify real integration before cutover.",
-          "last_touched": "2026-12-09",
+          "note": "Round 3 QA composed all ten current heads on SQLite and PostgreSQL 16; Security found no open Critical or High issues. Medium scheduler, migration and composition work remains, with re-tests after head changes.",
+          "last_touched": "2026-12-10",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-016"
@@ -9316,9 +9319,9 @@
         {
           "id": "ffa-booking-020",
           "name": "Fix and re-test review follow-ups before launch",
-          "status": "todo",
-          "owner": "claude",
-          "note": "Module owners fix; the security role re-tests before merge or launch.",
+          "status": "doing",
+          "owner": null,
+          "note": "Owner fixes and current-head QA/security passes closed the earlier high-risk findings. Open work includes M0 hold-expiry scheduling, M1 migration test XM1-02, controller composition SEC-22 and scheduler registration SEC-23.",
           "last_touched": "2026-12-10",
           "lane": "Verify",
           "depends_on": [
@@ -9330,12 +9333,57 @@
           "name": "Independent cross-module tests of draft modules",
           "status": "done",
           "owner": "claude",
-          "note": "Combined local build tested with stand-ins for outside services. Open follow-ups sit with module owners and need re-testing. Not an acceptance sign-off.",
+          "note": "Round 3 recomposed all ten current heads on SQLite and PostgreSQL 16 with external-service stand-ins. Core booking, payment, credit and race cases passed; medium follow-ups and production acceptance remain.",
           "last_touched": "2026-12-10",
           "completed_on": "2026-12-10",
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-016"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-022",
+          "name": "Build customer accounts and authentication (M1)",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "M1 PR #284 has green current-head CI and fixes for the real Chrome login flow. XM1-02 migration-test compatibility, independent re-review, controller wiring and live email/device acceptance remain.",
+          "last_touched": "2026-12-10",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-006"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-023",
+          "name": "Complete controller composition and scheduler wiring",
+          "status": "doing",
+          "owner": null,
+          "note": "Wire production module ports and hold hooks, register expiry/purge/waitlist/payment jobs, chain migrations and set trusted proxy handling before any switch-on. Security tracks this as SEC-22 and SEC-23.",
+          "last_touched": "2026-12-10",
+          "lane": "Integration",
+          "depends_on": [
+            "ffa-booking-006",
+            "ffa-booking-007",
+            "ffa-booking-008",
+            "ffa-booking-009",
+            "ffa-booking-010",
+            "ffa-booking-011",
+            "ffa-booking-013",
+            "ffa-booking-022"
           ],
           "evidence": [
             {
