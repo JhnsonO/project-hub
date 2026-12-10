@@ -9294,6 +9294,36 @@
               "label": "Design system draft PR"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-019",
+          "name": "Independent security review of draft modules",
+          "status": "done",
+          "owner": "claude",
+          "note": "Code review and local test-only checks of the draft modules. Follow-ups are tracked privately.",
+          "last_touched": "2026-12-10",
+          "completed_on": "2026-12-10",
+          "lane": "Verify",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-020",
+          "name": "Fix and re-test review follow-ups before launch",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Module owners fix; the security role re-tests before merge or launch.",
+          "last_touched": "2026-12-10",
+          "lane": "Verify",
+          "depends_on": [
+            "ffa-booking-019"
+          ]
         }
       ]
     }
