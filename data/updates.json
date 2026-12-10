@@ -1818,6 +1818,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "bb8cae54922f154e663eb54bfe3d46be92d84c6da902aee6cf781cae9fe121a0"
+    },
+    {
+      "id": "claude-20261210-ffa-booking-qa-01",
+      "fingerprint": "fc53fd38fd245708fa3e9241367ea858c267ae6dbe3fef8ffbcfad1802b6fb12",
+      "date": "2026-12-10",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3cbca1016685015cfb09cdebfd33a223b7b6990ba9161254f9a59fadee20f5f9"
     }
   ]
 }
