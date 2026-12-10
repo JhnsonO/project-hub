@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-09",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-10",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8893,7 +8893,7 @@
       ],
       "next_step": "Controller adopts the new operating instructions, coordinates active module PRs and starts specialist reviews while module work continues. Complete design and operational acceptance before cutover.",
       "watch": "No live deployment or cutover approved. Contracts, migration order, Postgres integration, payment and identity safety, provider decisions and Acuity parity require verification.",
-      "updated": "09 DEC",
+      "updated": "10 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
@@ -8906,6 +8906,11 @@
           "id": "ffa-booking-membership-account",
           "text": "Should memberships move fully into the booking account?",
           "asked_on": "2026-12-09"
+        },
+        {
+          "id": "ffa-booking-typography",
+          "text": "Booking font: A Poppins, B Poppins+Source Sans, or C Libre Franklin?",
+          "asked_on": "2026-12-10"
         }
       ],
       "workspace": {
@@ -9000,8 +9005,8 @@
           "name": "Review design set and confirm acceptance criteria",
           "status": "doing",
           "owner": null,
-          "note": "Design review continues in parallel with development; Joy’s Acuity walkthrough and approved UI remain acceptance gates, not blanket development blockers.",
-          "last_touched": "2026-12-09",
+          "note": "First design review of the player booking and staff session drafts is posted on their pull requests, run locally with test data. Owners to fix; real-device checks and Joy’s Acuity walkthrough remain.",
+          "last_touched": "2026-12-10",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-001",
@@ -9192,9 +9197,9 @@
           "id": "ffa-booking-014",
           "name": "Finalise professional booking typography",
           "status": "doing",
-          "owner": null,
-          "note": "The first ChatGPT typography direction was rejected as insufficiently professional. A quieter editorial alternative exists for review; it has not been adopted or republished to the main mockup set.",
-          "last_touched": "2026-12-09",
+          "owner": "claude",
+          "note": "Three typography options with a side-by-side specimen are ready for a decision. None has been adopted.",
+          "last_touched": "2026-12-10",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-002"
@@ -9204,6 +9209,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/297",
+              "label": "Design system draft PR"
             }
           ]
         },
@@ -9262,6 +9272,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "Parallel build operating instructions"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-018",
+          "name": "Write booking design specs and review first screens",
+          "status": "done",
+          "owner": "claude",
+          "note": "Shared UI rules, screen inventory and state specs for six modules are in a draft pull request. Not merged; findings are not yet fixed.",
+          "last_touched": "2026-12-10",
+          "completed_on": "2026-12-10",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-016"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/297",
+              "label": "Design system draft PR"
             }
           ]
         }

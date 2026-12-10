@@ -1798,6 +1798,16 @@
         "ai"
       ],
       "snapshot_hash": "d9a55cc04ba5d8aa9c033b470bdd7506f683db64e76f74565b6ebb8bcc04744d"
+    },
+    {
+      "id": "claude-20261210-ffa-booking-design-01",
+      "fingerprint": "ff0a8d2bd9a2015cf2ebcf4142a6d0160ec58385cb8d85c98ab603092daa8f06",
+      "date": "2026-12-10",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3ac5e7955f1eca9b25feb136168f8bebbf24efd607cd6febd95d5bdc3856cf76"
     }
   ]
 }
