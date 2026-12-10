@@ -1808,6 +1808,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "3ac5e7955f1eca9b25feb136168f8bebbf24efd607cd6febd95d5bdc3856cf76"
+    },
+    {
+      "id": "claude-20261210-ffa-booking-review-01",
+      "fingerprint": "266e3d33404337958f1ac114410143d42963cbb1862e3f4cc2971b93f014a6b6",
+      "date": "2026-12-10",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "bb8cae54922f154e663eb54bfe3d46be92d84c6da902aee6cf781cae9fe121a0"
     }
   ]
 }
