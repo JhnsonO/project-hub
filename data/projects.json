@@ -9324,6 +9324,26 @@
           "depends_on": [
             "ffa-booking-019"
           ]
+        },
+        {
+          "id": "ffa-booking-021",
+          "name": "Independent cross-module tests of draft modules",
+          "status": "done",
+          "owner": "claude",
+          "note": "Combined local build tested with stand-ins for outside services. Open follow-ups sit with module owners and need re-testing. Not an acceptance sign-off.",
+          "last_touched": "2026-12-10",
+          "completed_on": "2026-12-10",
+          "lane": "Verify",
+          "depends_on": [
+            "ffa-booking-016"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
