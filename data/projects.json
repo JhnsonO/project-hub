@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "updated_by": "chatgpt",
   "groups": [
     "FFA",
@@ -678,8 +678,8 @@
       "name": "FFA Media",
       "mono": "FM",
       "group": "FFA",
-      "status": "Acuity calendar loads fixed live · Set teams redesign live (bookings matched to players and cards)",
-      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking were later superseded and shipped in PR #225; each helper still needs their setup link. On 6 Dec, the Sessions/My day rebuild was deployed: Acuity bookings now drive the day cards, unmatched footage can be placed, sessions can be added or moved, and the Day / Board / All header plus camera-clock tools are live. Production logs then exposed intermittent slow calendar loads; PRs #272 to #274 fixed them (Acuity slows repeat downloads, so every read now shares one background download) and a live check on 7 Dec read the calendar in about 13 s once, then instantly. On 7 Dec the Set teams sheet was rebuilt from an approved mock-up (PR #278, with a temporary Pull from Acuity check in PR #277): it starts from the session's Acuity bookings matched by player ID, email or name, drops the old usual-players list, and a name's menu shows its sign-up details and lets staff match or rematch it, with players who have a card offered first. Real Acuity output in the new sheet and real-phone acceptance remain open.",
+      "status": "Historical move applied · sessions tabs redesign awaiting approval",
+      "summary": "v2 cutover (20 Oct) and native clips are recorded. The Monday Night League website feed is live with goal clips, a Goals tab and main/POV angles, and the clip player now has share, download and like (4 Nov), and from 4 Nov finished sessions are sent to the Match Log sheet from the app. API, real-device and deferred configuration checks stay open. On 7 Nov the game results page design (all sessions, list and calendar, mockup only) was agreed and a code check recorded; non-league sessions may optionally record teams and bibs. It will be a new page on the Squarespace site, fed by a public results feed. On 8 Nov the feed was built and merged, switched on, and the Game results page went live on the Squarespace site (not in the navigation yet): native title blocks plus one embed for the filters, list and calendar, checked at desktop, tablet and phone widths. Goals from the last 14 days in league games now open a clip player with share, download and like, as on the Monday League page. On 11 Nov normal sessions gained optional teams, bibs and goals (is_league flag) and league goals now reach the Match Log sheet automatically, with a Delete goal button. On 12 Nov multi-team days (2 to 5 teams, games logged afterwards from footage, one day table per session) were built and went live; goal claims with upvotes (players claim, others back, staff approve in the app) also went live the same day. On 12 Nov the player foundation began: player records and spelling aliases (step 1 of 3) are built, merged and migrated on production; step 2 (player ids on teams, goals and claims) is built and in review. Also on 12 Nov the Watch screen load error and the team, bib and goal buttons on normal sessions were fixed and checked in a real browser (phone not yet confirmed). Acuity sign-ups: the Acuity API is not on the current plan, so the app reads Acuity's calendar sync link instead; for Monday 9 Nov it found 28 people. Nothing from it is saved yet. On 13 Nov the website claim sheet was reworked: it asks the team first when unknown, handles own goals, has a quiet \"Wrong scorer?\" link and keyboard/scroll fixes (PRs 130-132); goals without a cut clip now show the match's YouTube frame and goal time and play the full match from the goal (PR 133). All live on the Game results page; no real claim tested on production yet; not checked on a real phone. On 14 Nov the tap-a-goal redesign (PRs 135 and 136) was merged: one pop-up for every goal (clip or match footage) with share, download, like and a More goals list, then a two-step player picker with public confirm votes, Undo and own goals. It is live on the Game results page. On 15 Nov a live audit found display problems and PR 141 fixed them (merged, embed re-pasted, live page checked at phone and desktop width): goals not yet sorted into teams show a goal count instead of 0–0, an empty multi-team day hides its table, the pop-up names teams by bib colour like the list, and two headings that were unreadable on dark are now white. Other audit items are still open. No real phone test yet. On 17 Nov Kris's clip-review requests went live (PRs 156 to 160): Keep and Bin, star ratings, rename, Ready to upload and Posted tabs, bigger Both-cameras Watch view. Review Both-cameras mode is also live (PR 161). March to August videos are back (cut-off moved to 1 March, rejected stay rejected) and no separate Ready to post step is needed. Not tested on a real phone. Later on 17 Nov Kris's reject list from 14 Oct was applied (18 sessions rejected, 53 sessions kept) and clips of rejected sessions now sit under Binned, so To review fell from 731 to 377. On 25 Nov the anonymous Results suggestion flow was verified locally and with a reversible live production suggestion: pending credit appeared publicly and in staff Review without changing the goal, then was withdrawn. Existing code limits, staff approval and the seven-day window were confirmed. Trusted-helper labelling and staff-first ranking were later superseded and shipped in PR #225; each helper still needs their setup link. On 6 Dec, the Sessions/My day rebuild was deployed: Acuity bookings now drive the day cards, unmatched footage can be placed, sessions can be added or moved, and the Day / Board / All header plus camera-clock tools are live. Production logs then exposed intermittent slow calendar loads; PRs #272 to #274 fixed them (Acuity slows repeat downloads, so every read now shares one background download) and a live check on 7 Dec read the calendar in about 13 s once, then instantly. On 7 Dec the Set teams sheet was rebuilt from an approved mock-up (PR #278, with a temporary Pull from Acuity check in PR #277): it starts from the session's Acuity bookings matched by player ID, email or name, drops the old usual-players list, and a name's menu shows its sign-up details and lets staff match or rematch it, with players who have a card offered first. Real Acuity output in the new sheet and real-phone acceptance remain open. On 11 Dec a guarded historical move was approved, deployed and applied after a live dry run; selected sessions moved to Ready to upload or Watch & log without deleting footage, and a repeat dry run found no remaining move. A five-stage Sessions-tab and empty-session workflow is built and screenshot-reviewed on a branch, but has no PR or live deployment yet.",
       "milestones": [
         {
           "name": "Beta entry live",
@@ -704,11 +704,19 @@
         {
           "name": "Set teams from Acuity bookings",
           "status": "done"
+        },
+        {
+          "name": "Apply guarded March–November move",
+          "status": "done"
+        },
+        {
+          "name": "Approve five-stage Sessions tabs",
+          "status": "doing"
         }
       ],
-      "next_step": "Recheck Fri 4 Dec in Set teams now that hand-typed names join their bookings, confirm any duplicate player records to merge, then decide whether Match summary and League names move or stay, and mock up Watch, Clips and Settings before building them.",
-      "blocker": "The redesigned Set teams sheet still needs a real session with live Acuity bookings and a physical real-phone check. Kris’s four pipeline-review choices also remain open.",
-      "updated": "08 DEC",
+      "next_step": "Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
+      "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
+      "updated": "11 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2763,6 +2771,48 @@
               "label": "Same-person fix (merged)"
             }
           ]
+        },
+        {
+          "id": "media-history-move-dec11",
+          "name": "Apply the guarded March–November session move",
+          "status": "done",
+          "owner": "claude",
+          "note": "PR #280 merged and deployed. Johnson approved the reviewed live plan; selected sessions moved to Ready to upload or Watch & log, nothing was deleted, and a fresh dry run found no remaining move. The separate decision on auto-binned sessions remains open.",
+          "last_touched": "2026-12-11",
+          "lane": "Clip review",
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "completed_on": "2026-12-11",
+          "depends_on": [
+            "media-009"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/commit/9a51784fc0267488dc17714751f7f6e846bcaa0e",
+              "label": "Guarded historical move merge"
+            }
+          ]
+        },
+        {
+          "id": "media-sessions-tabs-dec11",
+          "name": "Replace Active with five stage-specific Sessions tabs",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Built and pushed on feature/sessions-tabs-dec11 with responsive stage tabs, stage-aware defaults, search counts and empty-session controls. Automated tests and 34 screenshot states are recorded; no PR, merge or live deployment yet.",
+          "last_touched": "2026-12-11",
+          "lane": "Sessions",
+          "completed_on": null,
+          "depends_on": [
+            "media-sessions-follow-acuity"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "11 December Sessions tabs handover"
+            }
+          ]
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
@@ -4665,15 +4715,19 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "In progress · final quantities block supplier handoff",
-      "summary": "The supplier is waiting for the final selection. The protected batch is consolidated, but remaining quantities, sizes, fit mapping, branding, artwork, pricing and delivery details must be resolved before submission.",
+      "status": "Air-freight supplier pack prepared · image review open",
+      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff.",
       "milestones": [
         {
           "name": "Order records established",
           "status": "done"
         },
         {
-          "name": "Final scope and artwork",
+          "name": "Air-freight supplier pack",
+          "status": "done"
+        },
+        {
+          "name": "Image and final specification review",
           "status": "doing"
         },
         {
@@ -4681,9 +4735,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Reconcile and read back the remaining quantities, sizes, fit mapping, branding and artwork, then submit the approved batch for a supplier quote.",
-      "watch": "The supplier is ready for the final quantities, but the batch has not been submitted and production is not approved.",
-      "updated": "29 NOV",
+      "next_step": "Replace or approve the blurred visual-pack images, read back the final air-freight specifications and quantities, then submit the approved pack for supplier quote and confirmation.",
+      "watch": "The freight split and supplier pack are prepared, but supplier submission, quote approval, payment, production and fulfilment are not verified. Customer and order details remain in the protected source.",
+      "updated": "11 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -4734,8 +4788,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "The supplier is waiting for final quantities. The protected register confirms unresolved product quantities and sizes remain; all specifications must be reconciled and read back before handoff.",
-          "last_touched": "2026-11-29",
+          "note": "The shipment was split between air and truck freight. The air-freight pack now exists; blurred images and final specifications still need review before supplier handoff.",
+          "last_touched": "2026-12-11",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -4863,6 +4917,30 @@
           ],
           "date_basis": "observed",
           "date_note": "The new protected spreadsheet tabs and handover were saved and read back on 28 November 2026."
+        },
+        {
+          "id": "merch-air-freight-pack",
+          "name": "Prepare the air-freight supplier order and visual pack",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Both supplier PDFs were verified in saved-file metadata on 11 December. This confirms the pack exists, not that it was submitted, approved or produced; some images remain blurred.",
+          "last_touched": "2026-12-11",
+          "lane": "Restock",
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "completed_on": "2026-12-11",
+          "depends_on": [
+            "merch-consolidated-batch"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "11 December merch air-freight handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Library metadata verified both PDFs were created on 11 December 2026."
         }
       ],
       "target_asked_on": "2026-10-29"
@@ -8839,8 +8917,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "10 module drafts green · combined QA/security run · not merged or live",
-      "summary": "All ten M0–M9 module pull requests are open and unmerged, with green current-head module CI. Round 3 QA composed the current heads on SQLite and PostgreSQL 16; Security reported no open Critical or High findings. Medium scheduling, migration and production-composition work remains. M0 is the first conditional serial merge; nothing is activated or live.",
+      "status": "M0–M9 merged · test site running · production off",
+      "summary": "All ten booking modules are merged into FFA Media. Controller wiring, scheduler and security fixes are in main, and the player booking page is running on the test site with email login, account controls, card checkout, waitlist leaving and repeat-booking controls. Production remains off: worker/webhook setup, remaining screens and real payment, device and Acuity acceptance are still open.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8856,7 +8934,7 @@
         },
         {
           "name": "Build foundations and staff workflow",
-          "status": "doing"
+          "status": "done"
         },
         {
           "name": "Build player booking and operations",
@@ -8888,7 +8966,7 @@
         },
         {
           "name": "Coordinate independent reviews and integration",
-          "status": "doing"
+          "status": "done"
         },
         {
           "name": "Ten module drafts with green current-head CI",
@@ -8897,11 +8975,15 @@
         {
           "name": "Complete serial integration and release acceptance",
           "status": "doing"
+        },
+        {
+          "name": "Run player booking on the test site",
+          "status": "doing"
         }
       ],
-      "next_step": "Finish M0 hold-expiry scheduling, re-verify and merge M0 if green under Johnson’s approval; fix M1 migration test XM1-02, then continue the serial integration queue with composition, scheduler and QA/security re-tests.",
-      "watch": "No booking feature is live. All module PRs are unmerged and switched off. M0 may merge only after its scheduler fix and green re-verification; production composition, migration order, real providers, real devices and Acuity cutover remain gated.",
-      "updated": "10 DEC",
+      "next_step": "Finish the terms re-agree, staff Account and Reports screens and the narrow-phone tab fix; then add the test worker and Stripe webhook and run real test-mode card, 3DS, decline, refund, device and Acuity acceptance.",
+      "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
+      "updated": "11 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
@@ -9008,8 +9090,8 @@
           "name": "Review design set and confirm acceptance criteria",
           "status": "doing",
           "owner": null,
-          "note": "Design Round 3 reviewed M1, M2 and M6. Owner fixes advanced, but typography, real-device/Safari checks, Joy’s Acuity walkthrough and final independent re-review remain.",
-          "last_touched": "2026-12-10",
+          "note": "Phase 1 moved into a guarded modular build after architecture, mock-up and cross-module review. Typography, remaining screens, real-device checks and full release acceptance remain open.",
+          "last_touched": "2026-12-11",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-001",
@@ -9031,10 +9113,10 @@
         {
           "id": "ffa-booking-006",
           "name": "Build shared booking foundations (M0)",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "M0 PR #283 is green on SQLite and PostgreSQL 16. Johnson approved it as the first serial merge only after hold-expiry scheduling is fixed, CI is green and the controller re-verifies it. Unmerged and switched off.",
-          "last_touched": "2026-12-10",
+          "note": "M0 foundations and the remaining M1–M9 modules are merged with serial migrations, Postgres coverage, controller wiring and scheduler jobs. Features stay switched off in production.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9044,16 +9126,22 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/commit/40551accc5c87300dbd5ae2003fed5d0a3ef0a06",
+              "label": "Final M6 module merge on main"
             }
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-007",
           "name": "Build staff sessions and roster workflow",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "M2 PR #288 is green and ready for independent review with staff sessions, impact review, roster, check-in and extras stock. Controller composition and serial migration remain.",
-          "last_touched": "2026-12-10",
+          "note": "Staff sessions, roster and check-in foundations are merged with the controller composition. Remaining staff Account links and Reports are tracked under later test-site UI work.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-001"
@@ -9064,15 +9152,16 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-008",
           "name": "Build player website booking (M6)",
           "status": "doing",
-          "owner": "chatgpt",
-          "note": "M6 PR #296 has green owner CI and composed test evidence for booking, recovery and credit lifecycle. Independent acceptance, real provider/device checks and controller wiring remain. Unmerged and off.",
-          "last_touched": "2026-12-10",
+          "owner": "claude",
+          "note": "The /book test page is running with email login, account controls, card checkout, leave-waitlist and repeat controls. Terms re-agree, narrow-phone tabs and full test-mode payment/device acceptance remain open.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-002"
@@ -9087,6 +9176,11 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/284",
               "label": "Accounts draft PR"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/commit/d23de1d1001346e5eb8708b59971dde13271eb7d",
+              "label": "Latest repeat-booking UI fix on main"
             }
           ]
         },
@@ -9094,9 +9188,9 @@
           "id": "ffa-booking-009",
           "name": "Build payments, messaging, waitlist and repeats",
           "status": "doing",
-          "owner": null,
-          "note": "M3 #286, M4 #294 and M7 #290 have green current-head module CI and are ready for independent review. Real callbacks, scheduler registration and provider acceptance remain.",
-          "last_touched": "2026-12-10",
+          "owner": "claude",
+          "note": "Money, waitlist, reminders and worker hooks are merged, and player waitlist/repeat controls are on the test page. Staff Reports plus the test worker/webhook and end-to-end acceptance remain open.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-004"
@@ -9113,9 +9207,9 @@
           "id": "ffa-booking-010",
           "name": "Integrate memberships and prompts",
           "status": "doing",
-          "owner": "chatgpt",
-          "note": "M8 PR #292 is green with PostgreSQL contention and composed credit lifecycle evidence. Prices remain provisional; controller hooks, serial migration and independent review remain.",
-          "last_touched": "2026-12-10",
+          "owner": "claude",
+          "note": "Membership-credit and prompt foundations are merged but production configuration, final membership pricing and real acceptance remain open.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-003"
@@ -9133,8 +9227,8 @@
           "name": "Run in parallel and switch from Acuity",
           "status": "doing",
           "owner": "claude",
-          "note": "M5 PR #285 is a green, read-only Acuity bridge draft with retention and mirror safeguards. No live webhook or cutover; scheduler, staging UID verification and controller integration remain.",
-          "last_touched": "2026-12-10",
+          "note": "The guarded /book page runs on the test project and returns 200. Finish test worker/webhook and payment, phone and Acuity acceptance before any production parallel run or switch.",
+          "last_touched": "2026-12-11",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-005",
