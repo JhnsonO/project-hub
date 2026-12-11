@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 103699)
-Total output lines: 9493
-
 {
   "schema_version": 2,
   "updated": "2026-12-11",
@@ -4569,7 +4566,391 @@ Total output lines: 9493
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
-              "label": "Control centre architecture and roadma…3699 tokens truncated…· setup pending",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-029",
+          "name": "Verify access and scaffold fixture-mode workspace",
+          "status": "todo",
+          "owner": null,
+          "note": "Check actual private workspace permissions and normal-chat build capability; no production deployment.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-028"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-030",
+          "name": "Implement registry and ownership contracts",
+          "status": "todo",
+          "owner": null,
+          "note": "Versioned records, claim and transfer semantics, validation and tests.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-031",
+          "name": "Build responsive control centre interface",
+          "status": "todo",
+          "owner": null,
+          "note": "Project and module views, decisions, copyable briefs and handovers; fixture mode first.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-032",
+          "name": "Implement read-only engineering evidence adapter",
+          "status": "todo",
+          "owner": null,
+          "note": "Current-head check evidence, freshness and overlap detection; no engineering writes.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-029"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-033",
+          "name": "Verify private access and guarded registry writes",
+          "status": "todo",
+          "owner": null,
+          "note": "Authentication, scope, conflict, audit and negative access tests.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-030",
+            "ai-031"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-034",
+          "name": "Validate cross-account pilot and independent reviews",
+          "status": "todo",
+          "owner": null,
+          "note": "Read-only engineering observation and real handoff acceptance; verify independently.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-031",
+            "ai-032",
+            "ai-033"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        },
+        {
+          "id": "ai-035",
+          "name": "Verify private deployment and operational adoption",
+          "status": "todo",
+          "owner": null,
+          "note": "Owner-approved deployment, runbook and measured trial outcomes; public-safe summaries only.",
+          "last_touched": "2026-12-09",
+          "lane": "Control centre",
+          "depends_on": [
+            "ai-034"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Control centre architecture and roadmap"
+            }
+          ]
+        }
+      ],
+      "target_asked_on": "2026-10-23",
+      "watch": "Implementation and deployment have not started. Private authentication, scoped access, cross-account handoff and integrated pilot acceptance require verification."
+    },
+    {
+      "id": "merch",
+      "name": "FFA Merch & Rewards",
+      "mono": "FM",
+      "group": "FFA",
+      "status": "Air-freight supplier pack prepared · image review open",
+      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff.",
+      "milestones": [
+        {
+          "name": "Order records established",
+          "status": "done"
+        },
+        {
+          "name": "Air-freight supplier pack",
+          "status": "done"
+        },
+        {
+          "name": "Image and final specification review",
+          "status": "doing"
+        },
+        {
+          "name": "Production approval",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Replace or approve the blurred visual-pack images, read back the final air-freight specifications and quantities, then submit the approved pack for supplier quote and confirmation.",
+      "watch": "The freight split and supplier pack are prepared, but supplier submission, quote approval, payment, production and fulfilment are not verified. Customer and order details remain in the protected source.",
+      "updated": "11 DEC",
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
+      },
+      "tasks": [
+        {
+          "id": "merch-register",
+          "name": "Establish live order and supplier-draft spreadsheets",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Native records created on 28 October; existence and draft-only status independently verified on 29 October. Order details remain in the protected source.",
+          "last_touched": "2026-10-29",
+          "lane": "Restock",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-10-28",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-r01",
+          "name": "Verify historical source against the current register",
+          "status": "todo",
+          "owner": "chatgpt",
+          "note": "The current tracker link is recovered; historical order/source reconciliation is still open.",
+          "last_touched": "2026-10-29",
+          "lane": "Restock",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-r02",
+          "name": "Confirm final draft items and production details",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "The shipment was split between air and truck freight. The air-freight pack now exists; blurred images and final specifications still need review before supplier handoff.",
+          "last_touched": "2026-12-11",
+          "lane": "Restock",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "merch-register",
+            "merch-r01"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-r03",
+          "name": "Verify final approval and purchase before production",
+          "status": "todo",
+          "owner": "chatgpt",
+          "note": "No placed supplier order, production or fulfilment is verified.",
+          "last_touched": "2026-10-29",
+          "lane": "Restock",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "merch-r02"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-club-d02",
+          "name": "Check corrected 500 Club artwork against the garment",
+          "status": "todo",
+          "owner": "chatgpt",
+          "note": "Retain the accepted larger-insignia direction; corrected artwork still needs comparison with the source garment.",
+          "last_touched": "2026-10-29",
+          "lane": "500 Club",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-club-d03",
+          "name": "Confirm final reward garment and artwork",
+          "status": "todo",
+          "owner": "chatgpt",
+          "note": "Final specification and production approval remain open.",
+          "last_touched": "2026-10-29",
+          "lane": "500 Club",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "merch-club-d02"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch project index and verification"
+            }
+          ]
+        },
+        {
+          "id": "merch-supplier-assets",
+          "name": "Create the supplier product photo pack and guide",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "A reusable supplier photo ZIP and product guide were created and their file identities were read back. This verifies the artifacts, not supplier acceptance or production approval.",
+          "last_touched": "2026-11-27",
+          "lane": "Restock",
+          "start": "2026-11-27",
+          "end": "2026-11-27",
+          "completed_on": "2026-11-27",
+          "depends_on": [
+            "merch-register"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "Merch board and 27 November handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Library metadata verified both supplier assets were created on 27 November 2026."
+        },
+        {
+          "id": "merch-consolidated-batch",
+          "name": "Consolidate order specifications and mockup references",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "The protected master now includes consolidated orders, current mockup references and a dated decision handover. This verifies the working batch, not supplier submission or production approval.",
+          "last_touched": "2026-11-28",
+          "lane": "Restock",
+          "start": "2026-11-28",
+          "end": "2026-11-28",
+          "completed_on": "2026-11-28",
+          "depends_on": [
+            "merch-supplier-assets"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "28 November consolidated batch handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "The new protected spreadsheet tabs and handover were saved and read back on 28 November 2026."
+        },
+        {
+          "id": "merch-air-freight-pack",
+          "name": "Prepare the air-freight supplier order and visual pack",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Both supplier PDFs were verified in saved-file metadata on 11 December. This confirms the pack exists, not that it was submitted, approved or produced; some images remain blurred.",
+          "last_touched": "2026-12-11",
+          "lane": "Restock",
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "completed_on": "2026-12-11",
+          "depends_on": [
+            "merch-consolidated-batch"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "11 December merch air-freight handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Library metadata verified both PDFs were created on 11 December 2026."
+        }
+      ],
+      "target_asked_on": "2026-10-29"
+    },
+    {
+      "id": "linkedin",
+      "name": "FFA LinkedIn Presence",
+      "mono": "LI",
+      "group": "FFA",
+      "status": "Planning · setup pending",
       "summary": "Building FFA's LinkedIn presence, starting in Leicester, with possible expansion to other cities later. The current page state and launch work still need verification.",
       "milestones": [
         {
