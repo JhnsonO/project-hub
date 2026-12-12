@@ -1880,6 +1880,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b4a2ee1b9853c680c16a37cc9cbaa6f199f14fa4309ee518cdc6b98b7c84a724"
+    },
+    {
+      "id": "claude-20261212-booking-ux-spec-01",
+      "fingerprint": "3eb16edeff36e204264fe993a41b9c8b2042b28485f2b4b8ab4baf1a7039d44e",
+      "date": "2026-12-12",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "54479249a8c340b88d7ca63f1660e068ba8081fe2903365f219109a1fef25810"
     }
   ]
 }

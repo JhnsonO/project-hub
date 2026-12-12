@@ -8981,7 +8981,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Compare the audit fixes with the design artboards, add the test worker and Stripe webhook, then run real test-mode card, 3DS, decline, refund, device and Acuity acceptance (including a card buyer of a resold place).",
+      "next_step": "Build the approved screens on the test site, starting with two-tap booking and in-page payment. Account credit still cannot be spent at checkout; worker, webhook and real test-mode acceptance remain.",
       "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
       "updated": "12 DEC",
       "target": null,
@@ -8990,11 +8990,6 @@
         {
           "id": "ffa-booking-typography",
           "text": "Booking font: A Poppins, B Poppins+Source Sans, or C Libre Franklin?",
-          "asked_on": "2026-12-10"
-        },
-        {
-          "id": "ffa-booking-membership-prices",
-          "text": "Are £14/£27/£42 the final membership prices?",
           "asked_on": "2026-12-10"
         }
       ],
@@ -9518,6 +9513,83 @@
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-024"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-026",
+          "name": "Mock up seamless booking, lift choices and membership top-up",
+          "status": "done",
+          "owner": "claude",
+          "note": "Screens drawn for phone, tablet and desktop and approved for build on 12 Dec. Design only, nothing built.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-025"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-12"
+        },
+        {
+          "id": "ffa-booking-027",
+          "name": "Build two-tap booking and in-page payment",
+          "status": "todo",
+          "owner": "claude",
+          "note": "No pay pop-up or separate confirmation page; wallet options where available.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-026"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-028",
+          "name": "Build saved lift choice and saved friend details",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Lift choice saved per player and applied to bookings; saved details used for friends without showing them.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-027"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-029",
+          "name": "Build out-of-sessions notice and top-up prompt",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Banner, booking prompt and one email when membership sessions run out.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-028"
           ],
           "evidence": [
             {
