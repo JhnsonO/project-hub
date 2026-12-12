@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-12",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8917,8 +8917,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test-site QA · two-tap payment merged · production off",
-      "summary": "All ten booking modules are merged into FFA Media. The test site covers email login, account controls, payments, waitlist, repeats, moves and late drop-out resale. An approved seamless-booking redesign is now in delivery: two-tap booking and in-row payment are merged; saved lift choices and saved Player ID details are in an unmerged pull request; out-of-sessions top-up remains next. Production remains off.",
+      "status": "Test site updated · phone testing next · production off",
+      "summary": "All ten booking modules are merged into FFA Media. The seamless-booking redesign is now on the test site: two-tap booking, in-row payment, saved lift choices, saved Player ID details and an out-of-sessions top-up. Production remains off.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8981,8 +8981,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review and merge the saved-lifts/Player-ID PR, verify two-tap booking and in-row payment on the test site, then build the out-of-sessions top-up flow. Resolve account-credit spending, wallet-domain setup, worker/webhook and final device/Acuity acceptance before go-live.",
-      "watch": "Production remains off. Part A is merged but real Stripe Elements, wallets, the deployed test site and real phones were not re-verified after that merge. Part B is unmerged because GitHub Actions cannot start under the current billing limit; local SQLite, PostgreSQL and browser suites passed.",
+      "next_step": "Phone test the new booking flow, set up the test worker and Stripe test webhook so test payments can be confirmed, then settle account-credit spending, terms wording, wallet-domain setup and Acuity acceptance.",
+      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site.",
       "updated": "12 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9574,9 +9574,9 @@
         {
           "id": "ffa-booking-028",
           "name": "Build saved lift choice and saved Player ID details",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "PR #362 is open and unmerged. It saves No/Driving/Need/Ask per player, applies the choice to future bookings and uses saved Player ID details without exposing or overwriting them. Local SQLite, PostgreSQL, migration and browser suites passed; Actions could not start because of the repository billing limit.",
+          "note": "Merged and on the test site. No/Driving/Need/Ask is saved per player and saved Player ID details are applied without being shown or overwritten. Lift edits on repeat and waitlist places were fixed in review.",
           "last_touched": "2026-12-12",
           "lane": "Build",
           "depends_on": [
@@ -9586,16 +9586,17 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/362",
-              "label": "Saved lifts and Player ID details (open)"
+              "label": "Saved lifts and Player ID details"
             }
-          ]
+          ],
+          "completed_on": "2026-12-12"
         },
         {
           "id": "ffa-booking-029",
           "name": "Build out-of-sessions notice and top-up prompt",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
-          "note": "Next approved build: banner, booking prompt, immediate same/lower-plan restart at zero sessions and one out-of-sessions email per period.",
+          "note": "Merged and on the test site: run-out banner, booking prompt, restart at zero sessions and one email per period. A follow-up stops a refused payment reading as paid. Test-card purchase on the test site is not yet verified.",
           "last_touched": "2026-12-12",
           "lane": "Build",
           "depends_on": [
@@ -9603,11 +9604,17 @@
           ],
           "evidence": [
             {
-              "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
-              "label": "FFA Booking board, roadmap and handover"
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/363",
+              "label": "Out-of-sessions top-up"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/365",
+              "label": "Refused payment fix"
             }
-          ]
+          ],
+          "completed_on": "2026-12-12"
         }
       ]
     }
