@@ -8981,7 +8981,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Finish the live two-account resale check (second account books the listed place; first sees it resold), then add the test worker and Stripe webhook and run real test-mode card, 3DS, decline, refund, device and Acuity acceptance.",
+      "next_step": "Add the test worker and Stripe webhook, then run real test-mode card, 3DS, decline, refund, device and Acuity acceptance (including a card buyer of a resold place).",
       "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
       "updated": "12 DEC",
       "target": null,
@@ -9490,9 +9490,9 @@
         {
           "id": "ffa-booking-024",
           "name": "Build late drop-out resale",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Approved 12 Dec. API, UI and test-seed PRs #353-#355 merged after local SQLite and Postgres 16 checks. On the test site: listing, take back, late move and the phone/tablet/desktop sheets were checked; the second-account purchase and resold status remain to be checked live.",
+          "note": "Approved 12 Dec. PRs #353-#356 merged after local SQLite and Postgres 16 checks. Checked live on the test site with two test members: a place put up inside 8 hours was taken by the second account and showed as resold with the membership session returned. A card-paid buyer is covered by automated tests only.",
           "last_touched": "2026-12-12",
           "lane": "Build",
           "depends_on": [
@@ -9504,7 +9504,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-12"
         }
       ]
     }
