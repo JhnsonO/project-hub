@@ -1850,6 +1850,16 @@
         "media"
       ],
       "snapshot_hash": "fd8fac30c440ee221d3d1ecb4ee60365ab9287a24bf2e5860042d9a253df4361"
+    },
+    {
+      "id": "claude-20261212-booking-late-resale-01",
+      "fingerprint": "28e3477ccdeeee46cd5766e6fcc8f9b13d0e0ec96f54dbd1817c6365efcfc458",
+      "date": "2026-12-12",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e7f2bdcc40508b9e7c93c5e1562cfd46922b843556cf73c53fcfa5bc8d4135ad"
     }
   ]
 }

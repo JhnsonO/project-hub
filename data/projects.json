@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-11",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-12",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8918,7 +8918,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "M0–M9 merged · test site running · production off",
-      "summary": "All ten booking modules are merged into FFA Media. Controller wiring, scheduler and security fixes are in main, and the player booking page is running on the test site with email login, account controls, card checkout, waitlist leaving and repeat-booking controls. Production remains off: worker/webhook setup, remaining screens and real payment, device and Acuity acceptance are still open.",
+      "summary": "All ten booking modules are merged into FFA Media and the player booking page runs on the test site with email login, account controls, card checkout, waitlist and repeat controls, booking moves and late drop-out resale (a place put up inside 8 hours goes to the waitlist first, and a resold place returns account credit or a membership session). Production remains off: worker/webhook setup and real payment, device and Acuity acceptance are still open.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8981,9 +8981,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Finish the terms re-agree, staff Account and Reports screens and the narrow-phone tab fix; then add the test worker and Stripe webhook and run real test-mode card, 3DS, decline, refund, device and Acuity acceptance.",
+      "next_step": "Finish the live two-account resale check (second account books the listed place; first sees it resold), then add the test worker and Stripe webhook and run real test-mode card, 3DS, decline, refund, device and Acuity acceptance.",
       "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
-      "updated": "11 DEC",
+      "updated": "12 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
@@ -9478,6 +9478,25 @@
             "ffa-booking-011",
             "ffa-booking-013",
             "ffa-booking-022"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-024",
+          "name": "Build late drop-out resale",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Approved 12 Dec. API, UI and test-seed PRs #353-#355 merged after local SQLite and Postgres 16 checks. On the test site: listing, take back, late move and the phone/tablet/desktop sheets were checked; the second-account purchase and resold status remain to be checked live.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-023"
           ],
           "evidence": [
             {
