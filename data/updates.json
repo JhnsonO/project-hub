@@ -1900,6 +1900,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "545fd3a31c07a07c3c84177185cba1f500591e85ac14b7cc3a44b90fe69b6ba9"
+    },
+    {
+      "id": "claude-20261212-booking-controller-fixes-01",
+      "fingerprint": "bcc64cb4cbc6f1a537a4d77129094950c62980344de2b4dfbf6e323e5a74d143",
+      "date": "2026-12-12",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "65c1a4dc14fe22abe1b93b05b0417ca25b3da52d664adb0832e95487793915a4"
     }
   ]
 }
