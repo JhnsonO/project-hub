@@ -8981,7 +8981,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Add the test worker and Stripe webhook, then run real test-mode card, 3DS, decline, refund, device and Acuity acceptance (including a card buyer of a resold place).",
+      "next_step": "Compare the audit fixes with the design artboards, add the test worker and Stripe webhook, then run real test-mode card, 3DS, decline, refund, device and Acuity acceptance (including a card buyer of a resold place).",
       "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
       "updated": "12 DEC",
       "target": null,
@@ -9506,6 +9506,26 @@
             }
           ],
           "completed_on": "2026-12-12"
+        },
+        {
+          "id": "ffa-booking-025",
+          "name": "Fix test-site audit findings and re-audit",
+          "status": "done",
+          "owner": "claude",
+          "note": "PRs #357-#359 merged after local SQLite and Postgres 16 checks: move sheet rows show venue and places left with the first open session pre-selected, repeat card uses 12-hour times and outlined buttons, stop-repeat checkbox inline, Membership styled as a tab, and login now returns to the test site's own booking page. The test seed no longer stacks same-time sessions. Re-checked live on the test site at phone, tablet and desktop widths; comparison against the design artboards and the repeat-setup sheet are still to do.",
+          "last_touched": "2026-12-12",
+          "completed_on": "2026-12-12",
+          "lane": "Verify",
+          "depends_on": [
+            "ffa-booking-024"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
