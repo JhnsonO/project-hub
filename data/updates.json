@@ -1870,6 +1870,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b20d32f4f43eea4b098e569ca0ae4f0786ff0b16a1faf11390f99b45e8f39d8c"
+    },
+    {
+      "id": "claude-20261212-booking-audit-fixes-01",
+      "fingerprint": "63c598be96c9cf636f40b6e6521f21b305e8478250e6749dda273e31e06d7390",
+      "date": "2026-12-12",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "b4a2ee1b9853c680c16a37cc9cbaa6f199f14fa4309ee518cdc6b98b7c84a724"
     }
   ]
 }
