@@ -8981,23 +8981,12 @@
           "status": "doing"
         }
       ],
-      "next_step": "Phone test the new booking flow, set up the test worker and Stripe test webhook so test payments can be confirmed, then settle account-credit spending, terms wording, wallet-domain setup and Acuity acceptance.",
-      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site.",
+      "next_step": "Phone test the new booking flow; set up the test worker and Stripe test webhook; mock up account-credit spending with the approved font and darker form borders for approval; then terms wording, wallet-domain setup and Acuity acceptance.",
+      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site. A late drop-out credit issue (SEC-24) and three review findings were fixed and merged on 12 Dec.",
       "updated": "12 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
-      "questions": [
-        {
-          "id": "ffa-booking-typography",
-          "text": "Booking font: A Poppins, B Poppins+Source Sans, or C Libre Franklin?",
-          "asked_on": "2026-12-10"
-        },
-        {
-          "id": "ffa-booking-account-credit-spend",
-          "text": "Should account credit automatically pay for future bookings?",
-          "asked_on": "2026-12-12"
-        }
-      ],
+      "questions": [],
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit"
@@ -9296,8 +9285,8 @@
           "name": "Finalise professional booking typography",
           "status": "doing",
           "owner": "claude",
-          "note": "Three typography options remain available; none has been adopted. Design re-review and real-device checks remain.",
-          "last_touched": "2026-12-10",
+          "note": "Option A chosen on 12 Dec. It will be applied with darker input and checkbox borders after the mock-ups are approved; real-device checks remain.",
+          "last_touched": "2026-12-12",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-002"
@@ -9615,6 +9604,50 @@
             }
           ],
           "completed_on": "2026-12-12"
+        },
+        {
+          "id": "ffa-booking-030",
+          "name": "Fix resale credit issue and review findings",
+          "status": "done",
+          "owner": "claude",
+          "note": "Merged 12 Dec after local SQLite, PostgreSQL and browser checks: late drop-out and cheaper-move credit now use what was actually paid after refunds; saved lifts no longer guess when staff reword the options; refunded membership payments and empty plan lists show the right message.",
+          "last_touched": "2026-12-12",
+          "completed_on": "2026-12-12",
+          "lane": "Verify",
+          "depends_on": [
+            "ffa-booking-029"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/364",
+              "label": "Resale credit fix"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/366",
+              "label": "Review fixes"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-031",
+          "name": "Mock up account-credit spending, chosen font and darker borders",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Decided 12 Dec: account credit can pay for a later booking, font option A, darker input and checkbox borders. Mock-ups for approval before building.",
+          "last_touched": "2026-12-12",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-030"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
