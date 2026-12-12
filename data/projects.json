@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-12",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8917,8 +8917,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "M0–M9 merged · test site running · production off",
-      "summary": "All ten booking modules are merged into FFA Media and the player booking page runs on the test site with email login, account controls, card checkout, waitlist and repeat controls, booking moves and late drop-out resale (a place put up inside 8 hours goes to the waitlist first, and a resold place returns account credit or a membership session). Production remains off: worker/webhook setup and real payment, device and Acuity acceptance are still open.",
+      "status": "Test-site QA · two-tap payment merged · production off",
+      "summary": "All ten booking modules are merged into FFA Media. The test site covers email login, account controls, payments, waitlist, repeats, moves and late drop-out resale. An approved seamless-booking redesign is now in delivery: two-tap booking and in-row payment are merged; saved lift choices and saved Player ID details are in an unmerged pull request; out-of-sessions top-up remains next. Production remains off.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -8981,8 +8981,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Compare the audit fixes with the design artboards, add the test worker and Stripe webhook, then run real test-mode card, 3DS, decline, refund, device and Acuity acceptance (including a card buyer of a resold place).",
-      "watch": "The booking system is available only on the test project. No production setting, live payment key, Acuity change or customer-message switch has been made; merged code and test-site checks do not equal production acceptance.",
+      "next_step": "Review and merge the saved-lifts/Player-ID PR, verify two-tap booking and in-row payment on the test site, then build the out-of-sessions top-up flow. Resolve account-credit spending, wallet-domain setup, worker/webhook and final device/Acuity acceptance before go-live.",
+      "watch": "Production remains off. Part A is merged but real Stripe Elements, wallets, the deployed test site and real phones were not re-verified after that merge. Part B is unmerged because GitHub Actions cannot start under the current billing limit; local SQLite, PostgreSQL and browser suites passed.",
       "updated": "12 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -8993,9 +8993,9 @@
           "asked_on": "2026-12-10"
         },
         {
-          "id": "ffa-booking-membership-prices",
-          "text": "Are £14/£27/£42 the final membership prices?",
-          "asked_on": "2026-12-10"
+          "id": "ffa-booking-account-credit-spend",
+          "text": "Should account credit automatically pay for future bookings?",
+          "asked_on": "2026-12-12"
         }
       ],
       "workspace": {
@@ -9274,10 +9274,10 @@
         {
           "id": "ffa-booking-013",
           "name": "Build questions and forms (M9)",
-          "status": "doing",
+          "status": "done",
           "owner": "chatgpt",
-          "note": "M9 PR #293 is green with consent, medical-access and retention safeguards. Controller mounting, scheduler composition, Joy’s real wording and independent re-test remain.",
-          "last_touched": "2026-12-10",
+          "note": "M9 questions/forms are merged with consent, medical-access and retention safeguards. The test-site first-booking questions flow has been exercised; Joy wording and production acceptance remain separate.",
+          "last_touched": "2026-12-12",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-002"
@@ -9288,7 +9288,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-014",
@@ -9413,14 +9414,15 @@
         {
           "id": "ffa-booking-020",
           "name": "Fix and re-test review follow-ups before launch",
-          "status": "doing",
-          "owner": null,
-          "note": "Owner fixes and current-head QA/security passes closed the earlier high-risk findings. Open work includes M0 hold-expiry scheduling, M1 migration test XM1-02, controller composition SEC-22 and scheduler registration SEC-23.",
-          "last_touched": "2026-12-10",
+          "status": "done",
+          "owner": "claude",
+          "note": "The earlier module review follow-ups, controller composition and scheduler/security findings were fixed and re-tested on merged main. Later test-site and UX findings are tracked in newer tasks.",
+          "last_touched": "2026-12-11",
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-019"
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-021",
@@ -9445,10 +9447,10 @@
         {
           "id": "ffa-booking-022",
           "name": "Build customer accounts and authentication (M1)",
-          "status": "doing",
+          "status": "done",
           "owner": "chatgpt",
-          "note": "M1 PR #284 has green current-head CI and fixes for the real Chrome login flow. XM1-02 migration-test compatibility, independent re-review, controller wiring and live email/device acceptance remain.",
-          "last_touched": "2026-12-10",
+          "note": "Customer accounts, email-link login and rolling sessions are merged and exercised on the test project. Production email and device acceptance remain part of release testing.",
+          "last_touched": "2026-12-11",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-006"
@@ -9459,15 +9461,16 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-023",
           "name": "Complete controller composition and scheduler wiring",
-          "status": "doing",
-          "owner": null,
-          "note": "Wire production module ports and hold hooks, register expiry/purge/waitlist/payment jobs, chain migrations and set trusted proxy handling before any switch-on. Security tracks this as SEC-22 and SEC-23.",
-          "last_touched": "2026-12-10",
+          "status": "done",
+          "owner": "claude",
+          "note": "Controller ports, hold hooks and scheduled jobs are wired on merged main with security re-test evidence. Worker/webhook deployment and production switch-on remain separate release tasks.",
+          "last_touched": "2026-12-11",
           "lane": "Integration",
           "depends_on": [
             "ffa-booking-006",
@@ -9485,7 +9488,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-11"
         },
         {
           "id": "ffa-booking-024",
@@ -9518,6 +9522,84 @@
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-024"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-026",
+          "name": "Mock up seamless booking, lift choices and membership top-up",
+          "status": "done",
+          "owner": "claude",
+          "note": "Twenty-four phone, tablet and desktop boards were approved on 12 Dec for two-tap booking, saved lift preferences and out-of-sessions top-up.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-025"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-12"
+        },
+        {
+          "id": "ffa-booking-027",
+          "name": "Build two-tap booking and in-page payment",
+          "status": "done",
+          "owner": "claude",
+          "note": "PR #361 merged: Book changes to Pay or Confirm in the same row, with saved-card/wallet choices, a double-tap guard and inline success banner. Local SQLite, PostgreSQL and browser suites passed; deployed test-site and real-device checks remain open.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-026"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/361",
+              "label": "Two-tap in-row payment (merged)"
+            }
+          ],
+          "completed_on": "2026-12-12"
+        },
+        {
+          "id": "ffa-booking-028",
+          "name": "Build saved lift choice and saved Player ID details",
+          "status": "doing",
+          "owner": "claude",
+          "note": "PR #362 is open and unmerged. It saves No/Driving/Need/Ask per player, applies the choice to future bookings and uses saved Player ID details without exposing or overwriting them. Local SQLite, PostgreSQL, migration and browser suites passed; Actions could not start because of the repository billing limit.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-027"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/362",
+              "label": "Saved lifts and Player ID details (open)"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-029",
+          "name": "Build out-of-sessions notice and top-up prompt",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Next approved build: banner, booking prompt, immediate same/lower-plan restart at zero sessions and one out-of-sessions email per period.",
+          "last_touched": "2026-12-12",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-028"
           ],
           "evidence": [
             {
