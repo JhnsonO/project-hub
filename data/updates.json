@@ -1890,6 +1890,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e3b0aa838c3cb99677436bb1105e75a21375b9a46bbf03f34c715eddb623b40a"
+    },
+    {
+      "id": "claude-20261212-ffa-booking-bc-live",
+      "fingerprint": "b8c5f2c58f8c2de6c81c1583dea36de0fe4b82526c7b42c5837ef70b191e5171",
+      "date": "2026-12-12",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "545fd3a31c07a07c3c84177185cba1f500591e85ac14b7cc3a44b90fe69b6ba9"
     }
   ]
 }
