@@ -1990,6 +1990,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1549969bdeb988ff380d2e8a5110cd7bf90bf9f2d1712838b184ff0d043affd1"
+    },
+    {
+      "id": "ffa-booking-test-embed-verified-20261213",
+      "fingerprint": "98e247b3ab2468031f905fcef57cc891cad30172b02db0dd5d05ad9caa145b92",
+      "date": "2026-12-13",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "76b7cc7dcf228f093bfb2fd6a267c6c434173c7a4be0bbaa05457b0f743d3ccf"
     }
   ]
 }
