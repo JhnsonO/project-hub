@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-13",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "One-page booking built on the test site · friend and error mock-ups awaiting approval · production off",
-      "summary": "All ten booking modules are merged and on the test site. The one-page booking layout is now built: booking happens inside the session row with position, playing level, car pool with a paid lift, and pay. Production remains off.",
+      "status": "Paid lift refund built and awaiting a test release · design approvals open",
+      "summary": "The one-page booking layout is merged. The paid lift refund is prepared in a separate change for player and FFA cancellations and early lift removal.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Re-paste the website embed, try a paid booking on the website test page and a real phone; approve the friend and error mock-ups; decide the lift refund rule.",
-      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Real phones, a paid test on the website page, real card payments and wallets are not yet verified.",
+      "next_step": "Confirm a staging-only release for the lift refund. Redraw and approve the remaining booking mock-ups.",
+      "watch": "The test release, physical-phone check and paid booking on the website test page are still pending.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9747,7 +9747,7 @@
           "name": "Approve mock-ups for booking a friend and for missing-answer and error states",
           "status": "todo",
           "owner": "claude",
-          "note": "Mock-ups for phone, tablet and desktop are on the design canvas. Nothing is built until approved. Waiting on Johnson's decision.",
+          "note": "The friend and error screens are awaiting an updated mock-up and approval. Missing answers should be marked together.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [
@@ -9764,13 +9764,33 @@
         {
           "id": "ffa-booking-035",
           "name": "Decide the refund rule for the paid lift",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
-          "note": "A lift costs 3.50. No refund rule is built yet; moving a booking with a paid lift is blocked. Waiting on Johnson's decision.",
+          "note": "The paid lift is refunded when FFA cancels, when the player cancels in time, or when they remove the lift before the cutoff.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-033"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-036",
+          "name": "Release the paid lift refund to the test site",
+          "status": "blocked",
+          "owner": "chatgpt",
+          "note": "The refund change is under review. A staging-only release path is needed before it can be merged.",
+          "last_touched": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-035"
           ],
           "evidence": [
             {
