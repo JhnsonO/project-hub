@@ -2050,6 +2050,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "0c6215f33a14a2005578a41ad12e94fea1eb8d9945128b2d1cb3126a71d5a6ef"
+    },
+    {
+      "id": "chatgpt-20261213-booking-drafts-01",
+      "fingerprint": "a8058a604285959c4df1b272e53acebad3eaf1d759a8200d57b4498b01d22af4",
+      "date": "2026-12-13",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "0c08e8050dc7ad3b5f689c162a8947263fe7e14d7b8c46aadf2302705ce0ad28"
     }
   ]
 }
