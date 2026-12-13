@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Booking page click-through tested · fixes to choose",
-      "summary": "A click-through test of the booking test page found faults in sign-in, lifts, waitlist and membership navigation that need fixing before launch.",
+      "status": "Click-through faults fixed on test site · owner check next",
+      "summary": "Faults found in the booking page click-through test are fixed on the test site. A few screens still need mock-ups and approval, and phone and payment checks are pending.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Choose which tested faults to fix first, then mock up any screen changes.",
-      "watch": "Booking faults from the 13 Dec test are still open; phone payment check also pending.",
+      "next_step": "Try the test page, then decide how lifts and friend bookings should work.",
+      "watch": "Real phone, email link and payment checks are still pending; not on the live site.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9842,14 +9842,32 @@
         {
           "id": "ffa-booking-039",
           "name": "Fix faults found in the booking click-through test",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
-          "note": "Findings are listed in the handover.",
+          "note": "Fixed and retested on a private copy with fake payments, then put on the test site. Not on the live site.",
           "last_touched": "2026-12-13",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-038"
           ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-040",
+          "name": "Mock up and approve the remaining booking screens",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Friend questions, paying outside the session list, and booking a friend.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [],
           "evidence": [
             {
               "provider": "Google",
