@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Booking page click-through tested · fixes to choose",
-      "summary": "A click-through test of the booking test page found faults in sign-in, lifts, waitlist and membership navigation that need fixing before launch.",
+      "status": "Account screens mocked up · awaiting review",
+      "summary": "Sign-in, bookings, membership and account screens are mocked up for review. Faults found in the booking page test are being fixed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Choose which tested faults to fix first, then mock up any screen changes.",
+      "next_step": "Review the account screen mock-ups while the tested booking faults are fixed.",
       "watch": "Booking faults from the 13 Dec test are still open; phone payment check also pending.",
       "updated": "13 DEC",
       "target": null,
@@ -9849,6 +9849,42 @@
           "lane": "Build",
           "depends_on": [
             "ffa-booking-038"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-040",
+          "name": "Mock up sign-in, bookings, membership and account screens",
+          "status": "done",
+          "owner": "claude",
+          "note": "Phone, tablet and desktop screens with their pop-up windows. Mock-ups only; no code changed.",
+          "last_touched": "2026-12-13",
+          "completed_on": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-041",
+          "name": "Review the account screen mock-ups",
+          "status": "todo",
+          "note": "Approve or change screens before any build.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-040"
           ],
           "evidence": [
             {
