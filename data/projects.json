@@ -9881,7 +9881,7 @@
           "name": "Mock up the player profile pages and link them to results",
           "status": "done",
           "owner": "claude",
-          "note": "My profile leads with card and last result, then a week streak and one stats chart. Booking actions are being redone in the agreed style, opening inside the card, then next game and membership. Mock-ups only; no code changed.",
+          "note": "Account pages now follow the agreed booking designs: everything opens in place with no pop-ups, and booking answers are remembered after the first time. Mock-ups on the canvas await approval; no app code changed.",
           "last_touched": "2026-12-13",
           "completed_on": "2026-12-13",
           "lane": "Design",
