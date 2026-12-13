@@ -1920,6 +1920,16 @@
         "media"
       ],
       "snapshot_hash": "f87947bd31a92ad215a7800c03a7cd870ef73e9890271b490f434ce7ec3735cd"
+    },
+    {
+      "id": "claude-20261213-media-worker-cause-01",
+      "fingerprint": "989926b1bfd91e5362870ea871ad26390f69db09429223cec3c057d5ac339042",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "620a1da4c7d686c15d64b74baa869f0d7a3d4a5ab1ae2da2cc1d62a3962af672"
     }
   ]
 }
