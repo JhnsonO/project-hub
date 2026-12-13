@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Mock up membership auto-renew and the remaining booking screens for approval.",
+      "next_step": "Review the new mock-ups for auto-renew, booking a friend and paying inside the page.",
       "watch": "Real phone, email link and payment checks are still pending; not on the live site.",
       "updated": "13 DEC",
       "target": null,
@@ -9862,9 +9862,9 @@
         {
           "id": "ffa-booking-040",
           "name": "Mock up and approve the remaining booking screens",
-          "status": "todo",
-          "owner": "chatgpt",
-          "note": "Membership auto-renew the player can turn on or off, friend questions, paying inside the page, and booking a friend. Handed over to ChatGPT for first drafts.",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Mock-ups drawn and waiting for approval. The build goes to ChatGPT afterwards.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [],
