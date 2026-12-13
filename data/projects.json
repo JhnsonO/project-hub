@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-13",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Paid lift refund on the booking test page · phone payment check pending",
-      "summary": "The one-page booking layout is merged. The public booking test page loads the latest staging embed automatically and was checked against the test backend.",
+      "status": "Booking polish and lift refund on the test page · phone check pending",
+      "summary": "The one-page booking layout is merged. The booking test page now also has the lift refund and a polish pass, checked with automated tests at phone, tablet and desktop sizes.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9791,6 +9791,26 @@
           "lane": "Build",
           "depends_on": [
             "ffa-booking-035"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-037",
+          "name": "Polish the booking page on the test site",
+          "status": "done",
+          "owner": "claude",
+          "note": "Six approved fixes are on the test site: a position step that fits the screen, larger tabs, consistent price and lift wording, clearer messages and Booked buttons. Not yet tried on a physical phone.",
+          "last_touched": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-036"
           ],
           "evidence": [
             {
