@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-13",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the drafts and retest the three flows on the test site with a phone and Stripe test mode.",
+      "next_step": "Review the account page mock-ups. Then retest the three draft flows on the test site with a phone and Stripe test mode.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
       "updated": "13 DEC",
       "target": null,
@@ -9916,6 +9916,45 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "id": "ffa-booking-046",
+          "name": "Mock up booking sign-in, guest booking and account updates",
+          "status": "done",
+          "completed_on": "2026-12-13",
+          "depends_on": [
+            "ffa-booking-040"
+          ],
+          "note": "Mock-ups now show a stay-signed-in choice, booking without signing in, a booking confirmation and sessions left as a bar. Nothing built or live."
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "id": "ffa-booking-047",
+          "name": "Review the booking account mock-ups",
+          "status": "todo",
+          "depends_on": [
+            "ffa-booking-046"
+          ],
+          "note": "Approve or change the screens before any account page is built."
         }
       ]
     }
