@@ -1930,6 +1930,16 @@
         "media"
       ],
       "snapshot_hash": "620a1da4c7d686c15d64b74baa869f0d7a3d4a5ab1ae2da2cc1d62a3962af672"
+    },
+    {
+      "id": "claude-20261213-booking-email-live-01",
+      "fingerprint": "dd6363235677da3576794bcd83a3d902f7e4d8ee5a1cf64770a9e780f13e28b8",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e93062a050f9148f9377b9b7d8601e7a2f4575a79a92eb0f9456c6081a29241f"
     }
   ]
 }

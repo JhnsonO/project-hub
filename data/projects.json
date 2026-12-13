@@ -8947,8 +8947,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test site updated · phone testing next · production off",
-      "summary": "All ten booking modules are merged into FFA Media. The seamless-booking redesign is now on the test site: two-tap booking, in-row payment, saved lift choices, saved Player ID details and an out-of-sessions top-up. Production remains off.",
+      "status": "Test site emails working · one-page booking layout awaiting approval · production off",
+      "summary": "All ten booking modules are merged into FFA Media and on the test site. Booking emails now send from the FFA bookings address and arrive in an inbox, with a new black-and-white look matched to the website. Production remains off.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9011,9 +9011,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Phone test the new booking flow; set up the test worker and Stripe test webhook; mock up account-credit spending with the approved font and darker form borders for approval; then terms wording, wallet-domain setup and Acuity acceptance.",
-      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site. A late drop-out credit issue (SEC-24) and three review findings were fixed and merged on 12 Dec.",
-      "updated": "12 DEC",
+      "next_step": "Approve the one-page booking layout, then build it and phone test; mock up account-credit spending with the approved font and darker borders; then terms wording, wallet-domain setup and Acuity acceptance.",
+      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site. Railway moved to the Pro plan so email can be sent.",
+      "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -9670,6 +9670,55 @@
           "lane": "Design",
           "depends_on": [
             "ffa-booking-030"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-032",
+          "name": "Switch on test-site email and new email look",
+          "status": "done",
+          "owner": "claude",
+          "note": "13 Dec: booking email sends through Google Workspace from the bookings address; a real login email arrived. All 24 booking emails now share a black-and-white look with the FFA logo, matched to the website and approved by Johnson. Railway Pro was needed because lower plans block outbound email. A fallback Gmail API sender is built and parked, not merged.",
+          "last_touched": "2026-12-13",
+          "completed_on": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-030"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/370",
+              "label": "Email look"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/369",
+              "label": "Workspace email sender"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-033",
+          "name": "Approve and build the one-page booking layout",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Johnson wants booking to happen inside the session row with as few taps as possible. Mock-ups are on the design canvas awaiting approval before building.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-032"
           ],
           "evidence": [
             {
