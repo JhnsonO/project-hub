@@ -2040,6 +2040,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "332d3de34d25104167ccf9e4528cfff00d8711c47665ccb69520ff627e2e8f86"
+    },
+    {
+      "id": "claude-20261213-booking-account-mockups-03",
+      "fingerprint": "a07682e2737a63a89de41607980409257418b3dee2bdde864592f1ce52740cbc",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3c6090310dc17ec741244c26e9b9eb8d32753c5a53c1eb01069b63dca0e74add"
     }
   ]
 }
