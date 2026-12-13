@@ -9863,7 +9863,7 @@
           "name": "Mock up sign-in, bookings, membership and account screens",
           "status": "done",
           "owner": "claude",
-          "note": "Phone, tablet and desktop screens, matched to the results and players pages with links between them. Mock-ups only; no code changed.",
+          "note": "Own card leads a single My profile area. Phone, tablet and desktop screens, matched to the results and players pages. Mock-ups only; no code changed.",
           "last_touched": "2026-12-13",
           "completed_on": "2026-12-13",
           "lane": "Design",
