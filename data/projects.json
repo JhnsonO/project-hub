@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Paid lift refund built and awaiting a test release · design approvals open",
-      "summary": "The one-page booking layout is merged. The paid lift refund is prepared in a separate change for player and FFA cancellations and early lift removal.",
+      "status": "Paid lift refund on the test backend · website test pending",
+      "summary": "The one-page booking layout is merged. Paid lift refunds are deployed to the booking test backend for eligible cancellations and early lift removal.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Confirm a staging-only release for the lift refund. Redraw and approve the remaining booking mock-ups.",
-      "watch": "The test release, physical-phone check and paid booking on the website test page are still pending.",
+      "next_step": "Refresh the embed on the unlinked booking test page and verify a test-mode paid booking and lift refund.",
+      "watch": "The updated Squarespace embed and an end-to-end test on a physical phone are pending.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9784,9 +9784,9 @@
         {
           "id": "ffa-booking-036",
           "name": "Release the paid lift refund to the test site",
-          "status": "blocked",
+          "status": "done",
           "owner": "chatgpt",
-          "note": "The refund change is under review. A staging-only release path is needed before it can be merged.",
+          "note": "The test web service and refund worker are active on the verified refund build. Website and physical-phone acceptance are still pending.",
           "last_touched": "2026-12-13",
           "lane": "Build",
           "depends_on": [
@@ -9798,7 +9798,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-13"
         }
       ]
     }
