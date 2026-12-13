@@ -1950,6 +1950,16 @@
         "media"
       ],
       "snapshot_hash": "5ec24bc20922ce5b964f878aad4b8cbe30f261d7e0e04f264fdb33667df2cacd"
+    },
+    {
+      "id": "claude-20261213-media-worker-released-01",
+      "fingerprint": "f7448fab81203f9d2c5d556ad1918d8d90e00a10bdb218f92fbe5548a7f56427",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "f763c0b590330dfbcddbca9559f188740bb11a15d679976966232c9c71c4a594"
     }
   ]
 }
