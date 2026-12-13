@@ -8951,7 +8951,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Approved booking updates in draft pull requests",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal have been built as separate drafts. Local tests used simulated payments and email.",
+      "summary": "In-page checkout, group booking and optional membership renewal are combined on one integration draft. Card-retry, saved-card and renewal-email faults found in review are fixed; local tests used simulated payments and email.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Settle the design decisions from the audit, then tidy the account mock-ups into one master set for approval before more building.",
+      "next_step": "Recheck the integration draft independently, prove saved-card payment in Stripe test mode, then release one build to the test site. Settle the remaining audit decisions.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
       "updated": "13 DEC",
       "target": null,
@@ -10030,6 +10030,26 @@
             "ffa-booking-048"
           ],
           "note": "Choose one master set of designs and resolve the differences, then add the missing screens before building."
+        },
+        {
+          "id": "ffa-booking-050",
+          "name": "Fix card-retry, saved-card and renewal-email faults on the integration draft",
+          "status": "done",
+          "owner": "claude",
+          "note": "Changing card after a decline no longer fails, saved-card payment sends the return address Stripe requires, and a failed renewal now emails the player. Passed local tests with simulated payments; real Stripe test-mode and phone checks are still to do.",
+          "last_touched": "2026-12-13",
+          "completed_on": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-044"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
