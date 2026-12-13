@@ -1970,6 +1970,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d54a3a52efb081db7ac4fdc07b5cdeff368c090f0d04824154c4b390e4ff050e"
+    },
+    {
+      "id": "ffa-booking-lift-refund-20261213",
+      "fingerprint": "54e07148783210dd419dea9fe77531f39b606e0e6aa7562adb5d7c878e5ff3cd",
+      "date": "2026-12-13",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "c7a5be2ca50c3670e2a3f4941b7610c4c038b5b0e8124543cffc00c66bf18275"
     }
   ]
 }
