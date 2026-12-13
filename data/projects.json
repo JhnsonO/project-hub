@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Booking polish and lift refund on the test page · phone check pending",
-      "summary": "The one-page booking layout is merged. The booking test page now also has the lift refund and a polish pass, checked with automated tests at phone, tablet and desktop sizes.",
+      "status": "Booking page click-through tested · fixes to choose",
+      "summary": "A click-through test of the booking test page found faults in sign-in, lifts, waitlist and membership navigation that need fixing before launch.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Verify a test-mode paid booking and lift refund on a physical phone.",
-      "watch": "A Stripe test-mode paid booking and lift refund on a physical phone is still pending.",
+      "next_step": "Choose which tested faults to fix first, then mock up any screen changes.",
+      "watch": "Booking faults from the 13 Dec test are still open; phone payment check also pending.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9820,6 +9820,43 @@
             }
           ],
           "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-038",
+          "name": "Click-through test of the booking page",
+          "status": "done",
+          "owner": "claude",
+          "note": "Main player flows tried on a private copy with fake payments, plus a limited check of the test website page. No code changed. Real wallets, real card entry, timed jobs and staff screens not covered.",
+          "last_touched": "2026-12-13",
+          "completed_on": "2026-12-13",
+          "lane": "Verify",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-039",
+          "name": "Fix faults found in the booking click-through test",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Findings are listed in the handover.",
+          "last_touched": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-038"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
