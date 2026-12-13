@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the account page mock-ups. Then retest the three draft flows on the test site with a phone and Stripe test mode.",
+      "next_step": "Settle the design decisions from the audit, then tidy the account mock-ups into one master set for approval before more building.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
       "updated": "13 DEC",
       "target": null,
@@ -9991,6 +9991,45 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "id": "ffa-booking-048",
+          "name": "Mock up guest booking with a code and audit the designs before build",
+          "status": "done",
+          "completed_on": "2026-12-13",
+          "depends_on": [
+            "ffa-booking-046"
+          ],
+          "note": "Guest code screens drawn for phone, tablet and desktop. Screen designs checked for gaps, contradictions and missing page links. Nothing built or live."
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "id": "ffa-booking-049",
+          "name": "Settle the design decisions raised by the audit",
+          "status": "todo",
+          "depends_on": [
+            "ffa-booking-048"
+          ],
+          "note": "Choose one master set of designs and resolve the differences, then add the missing screens before building."
         }
       ]
     }
