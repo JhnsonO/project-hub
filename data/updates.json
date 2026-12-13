@@ -2070,6 +2070,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "2f7afe66bf06e356b8cbbaa3a594847afe1e2def547e28c7b0362ed81a4e0c6c"
+    },
+    {
+      "id": "claude-20261213-booking-profile-carryover-15",
+      "fingerprint": "a19fd5eacf7c655cb1903fbdb661ed5cce448d45e364a4ed6b65289004edbc48",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "c97fbaf0505bebe355413211d55dc3256ee8810d06c82bb12262dea06b8954ab"
     }
   ]
 }
