@@ -2022,54 +2022,34 @@
       "snapshot_hash": "c17afc1f7075d30a5cf6d81f8030dfab3e33317465a34aeb10bf0db709fe5460"
     },
     {
-      "id": "claude-20261213-booking-account-mockups-01",
-      "fingerprint": "77b14064fd70dbea7f5880e3d722338892ca93b869a389b3be7ab426596a164f",
+      "id": "ffa-booking-faultfix-20261213",
+      "fingerprint": "80fde00fa1d97f07db3c59259eba5060800bf58ba80ba9023e0028a64c3dce7f",
       "date": "2026-12-13",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "083bd820be1ddecc6b92448011915615f14d85f04fa07607feff9eef5305a92d"
+      "snapshot_hash": "236e1da4da5345cfdc7f55067e2d23e6d6c0650707148d825d4267ad0c600105"
     },
     {
-      "id": "claude-20261213-booking-account-mockups-02",
-      "fingerprint": "3870a4db191f5e3670573d3d7327dac5975a0e5e4e707195ad535ead0d40a54d",
+      "id": "ffa-booking-handover-20261213",
+      "fingerprint": "eeaef8e1f689e382bdbcf4c9f2f87521e4fde5720e57e6db1684a6c0157032fb",
       "date": "2026-12-13",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "332d3de34d25104167ccf9e4528cfff00d8711c47665ccb69520ff627e2e8f86"
+      "snapshot_hash": "e86999df3cb95316cd5962b9772c6cb0dfee45b4d30ca8df0fd8a0444242404c"
     },
     {
-      "id": "claude-20261213-booking-account-mockups-03",
-      "fingerprint": "a07682e2737a63a89de41607980409257418b3dee2bdde864592f1ce52740cbc",
+      "id": "claude-20261213-booking-profile-mockups-06",
+      "fingerprint": "80702277b4a64eede060a78aea15807c9532b230c24956e9d06b1af57ba351da",
       "date": "2026-12-13",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "3c6090310dc17ec741244c26e9b9eb8d32753c5a53c1eb01069b63dca0e74add"
-    },
-    {
-      "id": "claude-20261213-booking-account-mockups-04",
-      "fingerprint": "7f8cdd054e7090ba8bd7329a4bdc1e17a799791f04c9c386c609ca3eb84e7f59",
-      "date": "2026-12-13",
-      "editor": "claude",
-      "projects": [
-        "ffa-booking"
-      ],
-      "snapshot_hash": "b23efad22864bb0651f76ea31fd7ef522630f3ed8899d9dd738a2f4428aacd3e"
-    },
-    {
-      "id": "claude-20261213-booking-account-mockups-05",
-      "fingerprint": "47b617ee6942c50910922ad47c6b08795257677f3a59da4218943c9a58f4ac68",
-      "date": "2026-12-13",
-      "editor": "claude",
-      "projects": [
-        "ffa-booking"
-      ],
-      "snapshot_hash": "35e754fb94104328a08102f463889eb29470ae338ed0cac76498f0269119b0bc"
+      "snapshot_hash": "c95fe912f1d61d63f783765a0f85b609133160659ca1cb4aa34b943b0a097544"
     }
   ]
 }

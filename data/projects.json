@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Account screens mocked up · awaiting review",
-      "summary": "Sign-in, bookings, membership and account screens are mocked up for review. Faults found in the booking page test are being fixed.",
+      "status": "Click-through faults fixed on test site · owner check next",
+      "summary": "Faults found in the booking page click-through test are fixed on the test site. A few screens still need mock-ups and approval, and phone and payment checks are pending.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the account screen mock-ups while the tested booking faults are fixed.",
-      "watch": "Booking faults from the 13 Dec test are still open; phone payment check also pending.",
+      "next_step": "Mock up membership auto-renew and the remaining booking screens for approval.",
+      "watch": "Real phone, email link and payment checks are still pending; not on the live site.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9842,9 +9842,9 @@
         {
           "id": "ffa-booking-039",
           "name": "Fix faults found in the booking click-through test",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
-          "note": "Findings are listed in the handover.",
+          "note": "Fixed and retested on a private copy with fake payments, then put on the test site. Not on the live site.",
           "last_touched": "2026-12-13",
           "lane": "Build",
           "depends_on": [
@@ -9856,14 +9856,32 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-13"
         },
         {
           "id": "ffa-booking-040",
-          "name": "Mock up sign-in, bookings, membership and account screens",
+          "name": "Mock up and approve the remaining booking screens",
+          "status": "todo",
+          "owner": "chatgpt",
+          "note": "Membership auto-renew the player can turn on or off, friend questions, paying inside the page, and booking a friend. Handed over to ChatGPT for first drafts.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-041",
+          "name": "Mock up the player profile pages and link them to results",
           "status": "done",
           "owner": "claude",
-          "note": "Single My profile area with your card first; sessions you played are marked on results, with an Only my sessions switch. Mock-ups only; no code changed.",
+          "note": "My profile leads with the player card; bookings, membership and settings screens; sessions you played are marked on results, with an Only my sessions switch. Mock-ups only; no code changed.",
           "last_touched": "2026-12-13",
           "completed_on": "2026-12-13",
           "lane": "Design",
@@ -9877,14 +9895,14 @@
           ]
         },
         {
-          "id": "ffa-booking-041",
-          "name": "Review the account screen mock-ups",
+          "id": "ffa-booking-042",
+          "name": "Review the player profile mock-ups",
           "status": "todo",
           "note": "Approve or change screens before any build.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [
-            "ffa-booking-040"
+            "ffa-booking-041"
           ],
           "evidence": [
             {
@@ -9895,14 +9913,14 @@
           ]
         },
         {
-          "id": "ffa-booking-042",
+          "id": "ffa-booking-043",
           "name": "Link new bookings to match team sheets and player cards",
           "status": "todo",
           "note": "Needed before the old booking system is switched off. Test only until approved.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [
-            "ffa-booking-041"
+            "ffa-booking-042"
           ],
           "evidence": [
             {
