@@ -2030,6 +2030,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "236e1da4da5345cfdc7f55067e2d23e6d6c0650707148d825d4267ad0c600105"
+    },
+    {
+      "id": "ffa-booking-handover-20261213",
+      "fingerprint": "eeaef8e1f689e382bdbcf4c9f2f87521e4fde5720e57e6db1684a6c0157032fb",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e86999df3cb95316cd5962b9772c6cb0dfee45b4d30ca8df0fd8a0444242404c"
     }
   ]
 }

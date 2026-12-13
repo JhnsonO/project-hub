@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Try the test page, then decide how lifts and friend bookings should work.",
+      "next_step": "Mock up membership auto-renew and the remaining booking screens for approval.",
       "watch": "Real phone, email link and payment checks are still pending; not on the live site.",
       "updated": "13 DEC",
       "target": null,
@@ -9863,8 +9863,8 @@
           "id": "ffa-booking-040",
           "name": "Mock up and approve the remaining booking screens",
           "status": "todo",
-          "owner": "claude",
-          "note": "Friend questions, paying outside the session list, and booking a friend.",
+          "owner": "chatgpt",
+          "note": "Membership auto-renew the player can turn on or off, friend questions, paying inside the page, and booking a friend. Handed over to ChatGPT for first drafts.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [],
