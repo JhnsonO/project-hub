@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -716,7 +716,7 @@
       ],
       "next_step": "Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "11 DEC",
+      "updated": "13 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2813,6 +2813,36 @@
               "label": "11 December Sessions tabs handover"
             }
           ]
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Operations",
+          "depends_on": [],
+          "id": "media-hosting-audit-dec13",
+          "name": "Audit the hosting services",
+          "status": "done",
+          "note": "Read-only review of every hosting service and what it does. Found the video worker is the main thing to make more efficient. Nothing was changed.",
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "completed_on": "2026-12-13",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "Private handover entry"
+            }
+          ]
+        },
+        {
+          "owner": "claude",
+          "last_touched": "2026-12-13",
+          "lane": "Operations",
+          "depends_on": [],
+          "id": "media-worker-efficiency",
+          "name": "Make the video worker more efficient",
+          "status": "todo",
+          "note": "Measure first, then change on a branch. Johnson approves before release."
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
