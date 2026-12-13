@@ -1940,6 +1940,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e93062a050f9148f9377b9b7d8601e7a2f4575a79a92eb0f9456c6081a29241f"
+    },
+    {
+      "id": "claude-20261213-media-worker-fix-review-01",
+      "fingerprint": "d67c37fb1b374260cdb1c77820a8b8e590550796b465b8d13ac613c25de1e046",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "5ec24bc20922ce5b964f878aad4b8cbe30f261d7e0e04f264fdb33667df2cacd"
     }
   ]
 }
