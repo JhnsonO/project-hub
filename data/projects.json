@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Paid lift refund on the test backend · website test pending",
-      "summary": "The one-page booking layout is merged. Paid lift refunds are deployed to the booking test backend for eligible cancellations and early lift removal.",
+      "status": "Paid lift refund on the booking test page · phone payment check pending",
+      "summary": "The one-page booking layout is merged. The public booking test page loads the latest staging embed automatically and was checked against the test backend.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Refresh the embed on the unlinked booking test page and verify a test-mode paid booking and lift refund.",
-      "watch": "The updated Squarespace embed and an end-to-end test on a physical phone are pending.",
+      "next_step": "Verify a test-mode paid booking and lift refund on a physical phone.",
+      "watch": "A Stripe test-mode paid booking and lift refund on a physical phone is still pending.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9786,7 +9786,7 @@
           "name": "Release the paid lift refund to the test site",
           "status": "done",
           "owner": "chatgpt",
-          "note": "The test web service and refund worker are active on the verified refund build. Website and physical-phone acceptance are still pending.",
+          "note": "The test web service and refund worker are active, and the public website test page automatically loads the verified refund embed. A paid phone test is still pending.",
           "last_touched": "2026-12-13",
           "lane": "Build",
           "depends_on": [
