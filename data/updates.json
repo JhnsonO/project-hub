@@ -2042,14 +2042,24 @@
       "snapshot_hash": "e86999df3cb95316cd5962b9772c6cb0dfee45b4d30ca8df0fd8a0444242404c"
     },
     {
-      "id": "claude-20261213-booking-profile-mockups-06",
-      "fingerprint": "80702277b4a64eede060a78aea15807c9532b230c24956e9d06b1af57ba351da",
+      "id": "ffa-booking-mockups-20261213",
+      "fingerprint": "22f2a6e5fe4feae15b5e222cba73c53a58ecb4fb3448d132042f5af5a042e5f6",
       "date": "2026-12-13",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "c95fe912f1d61d63f783765a0f85b609133160659ca1cb4aa34b943b0a097544"
+      "snapshot_hash": "0c6215f33a14a2005578a41ad12e94fea1eb8d9945128b2d1cb3126a71d5a6ef"
+    },
+    {
+      "id": "claude-20261213-booking-profile-mockups-07",
+      "fingerprint": "beb68a5cf8629cee3b064e6c134756382a3a6bb28f695d0fb051a587c98b3d95",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "056c984d12eb9d522942cb04a0d7574e20eb66d4646a0b982d27a223e3436846"
     }
   ]
 }
