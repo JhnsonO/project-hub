@@ -9863,7 +9863,7 @@
           "name": "Mock up sign-in, bookings, membership and account screens",
           "status": "done",
           "owner": "claude",
-          "note": "Phone, tablet and desktop screens with their pop-up windows. Mock-ups only; no code changed.",
+          "note": "Phone, tablet and desktop screens, centred, including player card and match results. Mock-ups only; no code changed.",
           "last_touched": "2026-12-13",
           "completed_on": "2026-12-13",
           "lane": "Design",
@@ -9885,6 +9885,24 @@
           "lane": "Design",
           "depends_on": [
             "ffa-booking-040"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-042",
+          "name": "Link new bookings to match team sheets and player cards",
+          "status": "todo",
+          "note": "Needed before the old booking system is switched off. Test only until approved.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-041"
           ],
           "evidence": [
             {
