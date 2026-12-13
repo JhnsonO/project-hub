@@ -2080,6 +2080,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c97fbaf0505bebe355413211d55dc3256ee8810d06c82bb12262dea06b8954ab"
+    },
+    {
+      "id": "claude-20261213-booking-audit-guest-code-15",
+      "fingerprint": "cac9336a8aa2838aabe802ba0062c05bbfbeaca0cac8d3134da8936a527ccdc6",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "2de676a61da2c4f03ded1c87444aa48177ad434f4aab145250d4bce8012222be"
     }
   ]
 }
