@@ -1960,6 +1960,16 @@
         "media"
       ],
       "snapshot_hash": "f763c0b590330dfbcddbca9559f188740bb11a15d679976966232c9c71c4a594"
+    },
+    {
+      "id": "claude-20261213-booking-layout-e-01",
+      "fingerprint": "779cf0c20c39ad9bd1b96104edddcb7b6155d6924c0bd6612d8cf93b4775c797",
+      "date": "2026-12-13",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d54a3a52efb081db7ac4fdc07b5cdeff368c090f0d04824154c4b390e4ff050e"
     }
   ]
 }

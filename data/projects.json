@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test site emails working · one-page booking layout awaiting approval · production off",
-      "summary": "All ten booking modules are merged into FFA Media and on the test site. Booking emails now send from the FFA bookings address and arrive in an inbox, with a new black-and-white look matched to the website. Production remains off.",
+      "status": "One-page booking built on the test site · friend and error mock-ups awaiting approval · production off",
+      "summary": "All ten booking modules are merged and on the test site. The one-page booking layout is now built: booking happens inside the session row with position, playing level, car pool with a paid lift, and pay. Production remains off.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Approve the one-page booking layout, then build it and phone test; mock up account-credit spending with the approved font and darker borders; then terms wording, wallet-domain setup and Acuity acceptance.",
-      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Card payments, membership purchase, wallets and real phones are not yet verified on the test site. Railway moved to the Pro plan so email can be sent.",
+      "next_step": "Re-paste the website embed, try a paid booking on the website test page and a real phone; approve the friend and error mock-ups; decide the lift refund rule.",
+      "watch": "Production remains off. Automated checks passed locally; GitHub Actions is blocked by billing. Real phones, a paid test on the website page, real card payments and wallets are not yet verified.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9714,14 +9714,63 @@
         },
         {
           "id": "ffa-booking-033",
-          "name": "Approve and build the one-page booking layout",
+          "name": "Build the one-page booking layout",
+          "status": "done",
+          "owner": "claude",
+          "note": "13 Dec: Johnson approved layout E and it is built and merged. Booking opens in the session row: Player ID, position and playing level, extras, Pay, then Booked. Checked locally on phone, tablet and desktop sizes and on Postgres. Not yet tried on a real phone or with a paid test on the website page.",
+          "last_touched": "2026-12-13",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-032"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/372",
+              "label": "Layout E build"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/373",
+              "label": "Typed answers fix"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-034",
+          "name": "Approve mock-ups for booking a friend and for missing-answer and error states",
           "status": "todo",
           "owner": "claude",
-          "note": "Johnson wants booking to happen inside the session row with as few taps as possible. Mock-ups are on the design canvas awaiting approval before building.",
+          "note": "Mock-ups for phone, tablet and desktop are on the design canvas. Nothing is built until approved. Waiting on Johnson's decision.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [
-            "ffa-booking-032"
+            "ffa-booking-033"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-035",
+          "name": "Decide the refund rule for the paid lift",
+          "status": "todo",
+          "owner": "claude",
+          "note": "A lift costs 3.50. No refund rule is built yet; moving a booking with a paid lift is blocked. Waiting on Johnson's decision.",
+          "last_touched": "2026-12-13",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-033"
           ],
           "evidence": [
             {
