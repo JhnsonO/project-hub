@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-13",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Click-through faults fixed on test site · owner check next",
-      "summary": "Faults found in the booking page click-through test are fixed on the test site. A few screens still need mock-ups and approval, and phone and payment checks are pending.",
+      "status": "Mock-ups approved · in-page payment draft started",
+      "summary": "Click-through fixes are on the test site. Johnson approved the remaining payment, friend and auto-renew mock-ups; in-page payment is partially implemented in an untested draft. Friend booking and auto-renew builds remain outstanding.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the new mock-ups for auto-renew, booking a friend and paying inside the page.",
-      "watch": "Real phone, email link and payment checks are still pending; not on the live site.",
+      "next_step": "Finish and test in-page payment, then build friend booking and auto-renew in separate drafts.",
+      "watch": "Required regression, PostgreSQL and three-size browser checks have not run for the new draft. No new deployment; real phone and payment acceptance remain pending.",
       "updated": "13 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9862,9 +9862,9 @@
         {
           "id": "ffa-booking-040",
           "name": "Mock up and approve the remaining booking screens",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Mock-ups drawn and waiting for approval. The build goes to ChatGPT afterwards.",
+          "note": "Johnson approved the 32 Dec 13 payment, friend and auto-renew boards without changes; build order C, B, A.",
           "last_touched": "2026-12-13",
           "lane": "Design",
           "depends_on": [],
@@ -9874,7 +9874,70 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-13"
+        },
+        {
+          "id": "ffa-booking-041",
+          "name": "Build in-page payment (C1–C11)",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "Partial draft implements inline card payment for existing bookings and waitlist offers. Saved-card choice, expiry and remaining visual states are outstanding; required tests have not run.",
+          "depends_on": [
+            "ffa-booking-040"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/378",
+              "label": "Partial in-page payment draft"
+            }
+          ],
+          "last_touched": "2026-12-13",
+          "lane": "Build"
+        },
+        {
+          "id": "ffa-booking-042",
+          "name": "Build friend booking (B1–B9)",
+          "status": "todo",
+          "owner": null,
+          "note": "Approved mock-ups; not started.",
+          "depends_on": [
+            "ffa-booking-041"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "last_touched": "2026-12-13",
+          "lane": "Build"
+        },
+        {
+          "id": "ffa-booking-043",
+          "name": "Build membership auto-renew (A1–A12)",
+          "status": "todo",
+          "owner": null,
+          "note": "Approved mock-ups; not started. Includes renewal payments, email states and migration.",
+          "depends_on": [
+            "ffa-booking-042"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "last_touched": "2026-12-13",
+          "lane": "Build"
         }
       ]
     }
