@@ -8951,7 +8951,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Combined booking draft passes recheck and Stripe test-card payment",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck passed all local tests, and a saved-card test payment worked on the test site. Some approved decisions are not yet in the code.",
+      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck passed all local tests. On the test site, saved-card payment, a declined card, the extra bank check and a cancellation refund all worked. Some approved decisions are not yet in the code.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Decide whether pop-up removal, guest booking and the car pool refund must be built before go-live, then run the remaining payment checks (3D Secure, decline, refund) and a phone check.",
-      "watch": "The test site runs the draft with fake email. Refunds, 3D Secure on a saved card, scheduled renewal, phones and real email delivery are still untested.",
+      "next_step": "Decide whether pop-up removal, guest booking and the car pool refund must be built before go-live; confirm the lift refund really pays back; then run phone and email checks.",
+      "watch": "The test site runs the draft with fake email. The 3.50 lift refund is queued but not yet shown paid back. Scheduled renewal, phones and real email delivery are untested.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10089,7 +10089,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Test card paid and saved; a second booking paid in one tap with the saved card. No 3D Secure, decline or refund runs yet. Test mode only.",
+          "note": "Test mode only. Paid and saved a card, paid in one tap, a decline, the extra bank check (also on a saved card) and a cancellation refund all worked. The 3.50 lift refund is queued but not yet shown paid back.",
           "completed_on": "2026-12-14"
         }
       ]
