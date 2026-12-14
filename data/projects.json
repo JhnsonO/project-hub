@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Draft screens built through the membership board; one test-fix draft open; independent review next",
-      "summary": "The booking screens are being built as stacked drafts: no pop-ups, guest booking, sign-in, pay and waitlist, and membership and account. A recheck found a few out-of-date tests on the last two drafts; a new draft fixes them and makes the lift refund work both ways, by staff button and automatically at the lift cutoff. Everything is on fake payments only; nothing is merged or deployed.",
+      "status": "Chat controller and feedback loop established; baseline review gates the next builds",
+      "summary": "A shared control room now routes the booking builders, reviewer and controller through status updates and numbered corrections. Staff slices are planned in parallel; customer slices are sequenced to limit conflicts in the shared booking page. No code or release was made in this coordination task; the existing drafts remain unmerged.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Independent review of the open drafts, then build My bookings, the staff screens, and profile and results on top of them.",
+      "next_step": "Chat C to review drafts #388–#393 and report GO/HOLD; then launch staff slices B/E/F in parallel and customer slices A→G→D sequentially.",
       "watch": "Neither draft is merged or live. The live background timer must be on or lift refunds never pay out. Phones and real email delivery are untested.",
       "updated": "14 DEC",
       "target": null,
@@ -10114,12 +10114,14 @@
         },
         {
           "id": "ffa-booking-054",
-          "name": "Build slice 1: player booking and payment",
-          "status": "doing",
+          "name": "Complete guest and sign-in gaps (slice 1 continuation)",
+          "status": "todo",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-053"
+            "ffa-booking-053",
+            "ffa-booking-055",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10139,7 +10141,7 @@
               "label": "Sign in and guest draft PR"
             }
           ],
-          "note": "The Sign in and guest board has a tested draft for email and Player ID sign-in, resend and guest mobile entry. Optional account creation, guest booking management by email and final guest form layout are still open."
+          "note": "Draft #389 establishes email/Player ID sign-in and guest mobile entry. Remaining guest confirmation, optional account creation and receipt-scoped management are assigned to G after My bookings because both edit the shared booking embed."
         },
         {
           "id": "ffa-booking-055",
@@ -10148,7 +10150,8 @@
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-054"
+            "ffa-booking-062",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10158,7 +10161,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Includes refunding the 3.50 lift if no driver is found, once the rule is confirmed."
+          "note": "13 screens are packaged. Start after the independent baseline review; this is customer lane position 1 and owns the shared My bookings region. The Controller issues the base SHA and coordinates the draft stack."
         },
         {
           "id": "ffa-booking-056",
@@ -10186,7 +10189,8 @@
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-056"
+            "ffa-booking-062",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10196,7 +10200,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Week view, session types and leads are not built yet."
+          "note": "12 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 5 and 6, limited to slice4-owned files."
         },
         {
           "id": "ffa-booking-058",
@@ -10205,7 +10209,8 @@
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-057"
+            "ffa-booking-062",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10215,7 +10220,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Most roster actions have no screen in the app yet; some already have back-end routes."
+          "note": "18 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 4 and 6, limited to slice5-owned files."
         },
         {
           "id": "ffa-booking-059",
@@ -10224,7 +10229,8 @@
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-058"
+            "ffa-booking-062",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10234,7 +10240,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "The two discount-code screens conflict with the decision to give discounts to accounts, so they wait for Johnson."
+          "note": "14 current screens are packaged; superseded discount-code screens are excluded. Build after the baseline review gate from #393; coordinate any migration through the Controller."
         },
         {
           "id": "ffa-booking-060",
@@ -10243,7 +10249,9 @@
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
-            "ffa-booking-059"
+            "ffa-booking-054",
+            "ffa-booking-055",
+            "ffa-booking-061"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10253,7 +10261,45 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Player card and results pages are existing pages that need a side-by-side check."
+          "note": "The complete package has 31 screens across three sizes. D is customer lane position 3 after A and G; reconcile its target files with existing FFA Media pages and PR #381 before building. Three card-art assets remain missing."
+        },
+        {
+          "id": "ffa-booking-061",
+          "name": "Set up shared chat dispatch and correction loop",
+          "status": "done",
+          "owner": null,
+          "note": "A shared control room has Status, Queue and Read Me tabs; all slice packs carry reporting, correction-ID and sequencing rules. Customer slices A→G→D are serialized around the shared embed; staff slices B/E/F can run in parallel after the baseline review. The complete D pack is designated and the older partial archive is marked superseded.",
+          "last_touched": "2026-12-14",
+          "lane": "Coordination",
+          "depends_on": [
+            "ffa-booking-053"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / coordination handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-062",
+          "name": "Independently review the baseline drafts before dispatch",
+          "status": "todo",
+          "owner": null,
+          "note": "Chat C reviews #388–#393 and reports GO/HOLD, exact test evidence and blockers through the shared Controller queue. Builders do not edit product code until GO.",
+          "last_touched": "2026-12-14",
+          "lane": "Review gate",
+          "depends_on": [
+            "ffa-booking-061"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / review assignment"
+            }
+          ]
         }
       ]
     }
