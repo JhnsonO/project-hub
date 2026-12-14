@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Combined booking draft passes recheck and Stripe test-card payment",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck passed all local tests. On the test site, saved-card payment, a declined card, the extra bank check and a cancellation refund and the lift refund all worked. Some approved decisions are not yet in the code.",
+      "status": "Building the master screen set in slices; first slice started as a draft",
+      "summary": "The combined booking draft passed its recheck and Stripe test-card payments. The master screen set (167 screens) is now being built in seven slices, one draft each. Slice 1 part A is a draft: the booking page no longer uses pop-ups, tested on fake payments. Guest booking, Player ID sign-in and the lift refund when no driver is found wait on three answers.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Decide whether pop-up removal, guest booking and the car pool refund must be built before go-live; make sure the live background timer is switched on; then run phone and email checks.",
+      "next_step": "Johnson answers three questions (guest account rule, Player ID sign-in, when a driver counts as found); reviewer checks the draft; then the rest of slice 1 and slices 2 to 7.",
       "watch": "The test site runs the draft with fake email. The background timer must be on in the live site or lift refunds never pay out. Scheduled renewal, phones and real email delivery are untested.",
       "updated": "14 DEC",
       "target": null,
@@ -10091,6 +10091,164 @@
           ],
           "note": "Test mode only. Paid and saved a card, paid in one tap, a decline, the extra bank check (also on a saved card) and a cancellation refund all worked. The 3.50 lift refund paid back once the background timer was on.",
           "completed_on": "2026-12-14"
+        },
+        {
+          "id": "ffa-booking-053",
+          "name": "Compare the master screens with the booking code",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-052"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Every screen is marked built, differs or missing, with a build order of seven slices. Customer screens still need a side-by-side look in each slice.",
+          "completed_on": "2026-12-14"
+        },
+        {
+          "id": "ffa-booking-054",
+          "name": "Build slice 1: player booking and payment",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-053"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/383",
+              "label": "Slice 1 part A draft PR"
+            }
+          ],
+          "note": "Part A is a draft with pop-ups removed from the booking page; tests and phone, tablet and desktop checks pass on fake payments. Guest booking, Player ID sign-in and the lift refund wait on answers."
+        },
+        {
+          "id": "ffa-booking-055",
+          "name": "Build slice 2: my bookings",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-054"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Includes refunding the 3.50 lift if no driver is found, once the rule is confirmed."
+        },
+        {
+          "id": "ffa-booking-056",
+          "name": "Build slice 3: membership and account",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-055"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Account credit spending needs a mock-up first."
+        },
+        {
+          "id": "ffa-booking-057",
+          "name": "Build slice 4: staff sessions",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-056"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Week view, session types and leads are not built yet."
+        },
+        {
+          "id": "ffa-booking-058",
+          "name": "Build slice 5: staff bookings",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-057"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Most roster actions have no screen in the app yet; some already have back-end routes."
+        },
+        {
+          "id": "ffa-booking-059",
+          "name": "Build slice 6: staff admin",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-058"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "The two discount-code screens conflict with the decision to give discounts to accounts, so they wait for Johnson."
+        },
+        {
+          "id": "ffa-booking-060",
+          "name": "Build slice 7: profile and results",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-059"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Player card and results pages are existing pages that need a side-by-side check."
         }
       ]
     }
