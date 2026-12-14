@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Chat controller and feedback loop established; baseline review gates the next builds",
-      "summary": "A shared control room now routes the booking builders, reviewer and controller through status updates and numbered corrections. Staff slices are planned in parallel; customer slices are sequenced to limit conflicts in the shared booking page. No code or release was made in this coordination task; the existing drafts remain unmerged.",
+      "status": "Customer lane released; My bookings draft ready for review; staff lane held",
+      "summary": "The controller and independent reviewer cleared the customer sequence A→G→D on the reviewed #392/#393 baseline. Slice 2 My bookings is built in draft #395 and awaits independent review. Staff draft #394 exists but B/E/F remain held until #393 gains a router-level staff permission floor and the held draft is rebased. Nothing is merged or live.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,12 +9014,18 @@
           "status": "doing"
         }
       ],
-      "next_step": "Chat C to review drafts #388–#393 and report GO/HOLD; then launch staff slices B/E/F in parallel and customer slices A→G→D sequentially.",
-      "watch": "Neither draft is merged or live. The live background timer must be on or lift refunds never pay out. Phones and real email delivery are untested.",
+      "next_step": "Chat C independently reviews draft #395; fix and re-review the #393 staff permission gate, then rebase/review #394 and release staff slices E/F. Johnson confirms the automatic lift-refund cutoff.",
+      "watch": "Nothing from this build wave is merged or live. Draft #395 still needs independent PostgreSQL and browser review; staff work is held on the route-permission gate. Real Stripe, physical-phone and pixel-level board checks remain.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
-      "questions": [],
+      "questions": [
+        {
+          "id": "lift-refund-cutoff",
+          "text": "Use the paid-lift cancel cutoff for automatic no-driver refunds?",
+          "asked_on": "2026-12-14"
+        }
+      ],
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit"
@@ -10121,7 +10127,8 @@
           "depends_on": [
             "ffa-booking-053",
             "ffa-booking-055",
-            "ffa-booking-061"
+            "ffa-booking-061",
+            "ffa-booking-063"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10146,7 +10153,7 @@
         {
           "id": "ffa-booking-055",
           "name": "Build slice 2: my bookings",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10157,11 +10164,17 @@
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/395",
+              "label": "Slice 2 My bookings draft PR"
             }
           ],
-          "note": "13 screens are packaged. Start after the independent baseline review; this is customer lane position 1 and owns the shared My bookings region. The Controller issues the base SHA and coordinates the draft stack."
+          "note": "Slice 2 My bookings is built in draft PR #395 from the reviewed #392 base. Local Ruff, PostgreSQL 16, SQLite and six browser robot suites passed. It is a build handoff only and still needs Chat C's independent review; real Stripe, real-phone and pixel-level board checks were not run.",
+          "completed_on": "2026-12-14"
         },
         {
           "id": "ffa-booking-056",
@@ -10185,32 +10198,40 @@
         {
           "id": "ffa-booking-057",
           "name": "Build slice 4: staff sessions",
-          "status": "todo",
+          "status": "blocked",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-062",
-            "ffa-booking-061"
+            "ffa-booking-061",
+            "ffa-booking-064"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/394",
+              "label": "Staff Sessions draft PR"
             }
           ],
-          "note": "12 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 5 and 6, limited to slice4-owned files."
+          "note": "Draft PR #394 built the staff Sessions slice partly, but it was created before the gate and remains held. After the #393 permission fix, it must rebase, run PostgreSQL and receive independent review before acceptance.",
+          "blocked_reason": "Held until #393 has a router-level staff permission floor"
         },
         {
           "id": "ffa-booking-058",
           "name": "Build slice 5: staff bookings",
-          "status": "todo",
+          "status": "blocked",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-062",
-            "ffa-booking-061"
+            "ffa-booking-061",
+            "ffa-booking-064"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10220,17 +10241,19 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "18 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 4 and 6, limited to slice5-owned files."
+          "note": "18 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 4 and 6, limited to slice5-owned files.",
+          "blocked_reason": "Held until #393 has a router-level staff permission floor"
         },
         {
           "id": "ffa-booking-059",
           "name": "Build slice 6: staff admin",
-          "status": "todo",
+          "status": "blocked",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-062",
-            "ffa-booking-061"
+            "ffa-booking-061",
+            "ffa-booking-064"
           ],
           "last_touched": "2026-12-14",
           "evidence": [
@@ -10240,7 +10263,8 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "14 current screens are packaged; superseded discount-code screens are excluded. Build after the baseline review gate from #393; coordinate any migration through the Controller."
+          "note": "14 current screens are packaged; superseded discount-code screens are excluded. Build after the baseline review gate from #393; coordinate any migration through the Controller.",
+          "blocked_reason": "Held until #393 has a router-level staff permission floor"
         },
         {
           "id": "ffa-booking-060",
@@ -10285,9 +10309,9 @@
         {
           "id": "ffa-booking-062",
           "name": "Independently review the baseline drafts before dispatch",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Chat C reviews #388–#393 and reports GO/HOLD, exact test evidence and blockers through the shared Controller queue. Builders do not edit product code until GO.",
+          "note": "The controller and Chat C independently reviewed #392/#393. Local Ruff and SQLite/PostgreSQL booking tests passed; controller browser robots and the PostgreSQL lift-refund race passed. Customer lane A→G→D received GO; staff B/E/F remains held for the router-level permission fix.",
           "last_touched": "2026-12-14",
           "lane": "Review gate",
           "depends_on": [
@@ -10296,8 +10320,67 @@
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
-              "label": "FFA Booking tracker / review assignment"
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / baseline gate evidence"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/392",
+              "label": "Reviewed customer baseline draft"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/393",
+              "label": "Reviewed staff shell draft"
+            }
+          ],
+          "completed_on": "2026-12-14"
+        },
+        {
+          "id": "ffa-booking-063",
+          "name": "Independently review the My bookings draft",
+          "status": "todo",
+          "owner": null,
+          "note": "Chat C re-runs PostgreSQL and browser checks on draft #395, reviews the changed screens and reports GO or HOLD before the Controller releases the guest/sign-in slice.",
+          "last_touched": "2026-12-14",
+          "lane": "Review gate",
+          "depends_on": [
+            "ffa-booking-055"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / Control Room handoff"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/395",
+              "label": "Slice 2 My bookings draft PR"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-064",
+          "name": "Fix and re-review the staff route permission gate",
+          "status": "todo",
+          "owner": null,
+          "note": "Add a router-level staff permission floor to the three staff slice routers on #393, prove every booking-session route carries staff permission, then have Chat C confirm before staff slices resume.",
+          "last_touched": "2026-12-14",
+          "lane": "Security gate",
+          "depends_on": [
+            "ffa-booking-062"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / CTRL-006"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/393",
+              "label": "Staff shell draft requiring permission gate"
             }
           ]
         }
