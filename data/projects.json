@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -9014,9 +9014,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Settle the design decisions from the audit, then tidy the account mock-ups into one master set for approval before more building.",
+      "next_step": "Build the master set of booking screens, and have the combined draft independently rechecked before any test-site release.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
-      "updated": "13 DEC",
+      "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -9903,8 +9903,8 @@
           "name": "Validate the three booking drafts on the test site",
           "status": "todo",
           "owner": "claude",
-          "note": "Review the drafts, then check on a phone with Stripe test mode and a test email recipient before any booking change is released.",
-          "last_touched": "2026-12-13",
+          "note": "Faults found in review are fixed in the combined draft and its local tests are reported passing. Still needs an independent recheck, then a Stripe test-mode payment and a phone check before any release.",
+          "last_touched": "2026-12-14",
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-044"
@@ -10014,7 +10014,7 @@
         },
         {
           "owner": "claude",
-          "last_touched": "2026-12-13",
+          "last_touched": "2026-12-14",
           "lane": "Design",
           "evidence": [
             {
@@ -10025,11 +10025,31 @@
           ],
           "id": "ffa-booking-049",
           "name": "Settle the design decisions raised by the audit",
-          "status": "todo",
+          "status": "done",
           "depends_on": [
             "ffa-booking-048"
           ],
-          "note": "Choose one master set of designs and resolve the differences, then add the missing screens before building."
+          "note": "The audit's design decisions are answered and recorded, with two smaller details still to confirm.",
+          "completed_on": "2026-12-14"
+        },
+        {
+          "id": "ffa-booking-050",
+          "name": "Build one master set of booking screens",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Design",
+          "depends_on": [
+            "ffa-booking-049"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Weekly sessions, player and staff screens in one set, with no pop-ups. Older boards stay as they are."
         }
       ]
     }
