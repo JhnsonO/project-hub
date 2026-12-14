@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -10261,7 +10261,7 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "The complete package has 31 screens across three sizes. D is customer lane position 3 after A and G; reconcile its target files with existing FFA Media pages and PR #381 before building. Three card-art assets remain missing."
+          "note": "The complete package has 31 screens across three sizes. D is customer lane position 3 after A and G; reconcile its target files with existing FFA Media pages and PR #381 before building. Three card-art assets remain missing. Pack check 14 Dec: 31 screens, 93 images, all three sizes present; the older 16-screen archive is a subset."
         },
         {
           "id": "ffa-booking-061",
