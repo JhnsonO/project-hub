@@ -2150,6 +2150,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "93cd381e0ded7f2e71d5ba8b124087a406b191fbc7460703600ff0af121542f1"
+    },
+    {
+      "id": "claude-20261214-booking-382-lift-refund-01",
+      "fingerprint": "8a7e022634843ca04472d6946f040dde6269e6c9a5ef7cbb95cb5a48dcc791a1",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "8357121226541940e13173eb29565ccba4e8c29a4a4146dc2732cc0d940b3c69"
     }
   ]
 }
