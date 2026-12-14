@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8951,7 +8951,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Customer lane released; My bookings draft ready for review; staff lane held",
-      "summary": "The controller and independent reviewer cleared the customer sequence A→G→D on the reviewed #392/#393 baseline. Slice 2 My bookings is built in draft #395 and awaits independent review. Staff draft #394 exists but B/E/F remain held until #393 gains a router-level staff permission floor and the held draft is rebased. Nothing is merged or live.",
+      "summary": "The controller and independent reviewer cleared the customer sequence A→G→D on the reviewed #392/#393 baseline. Slice 2 My bookings is built in draft #395 and awaits independent review. Staff draft #394 exists but B/E/F remain held until #393 gains a router-level staff permission floor and the held draft is rebased. Nothing is merged or live. Slice G (guest booking and sign-in gaps) is built locally in draft #398 and awaits independent review; it was built on #392, so it is not yet reconciled with #395.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Chat C independently reviews draft #395; fix and re-review the #393 staff permission gate, then rebase/review #394 and release staff slices E/F. Johnson confirms the automatic lift-refund cutoff.",
-      "watch": "Nothing from this build wave is merged or live. Draft #395 still needs independent PostgreSQL and browser review; staff work is held on the route-permission gate. Real Stripe, physical-phone and pixel-level board checks remain.",
+      "next_step": "Chat C independently reviews draft #395; independently review draft #398 (guest link, optional account, guest screens) and settle its open questions with Johnson; fix and re-review the #393 staff permission gate, then rebase/review #394 and release staff slices E/F. Johnson confirms the automatic lift-refund cutoff.",
+      "watch": "Nothing from this build wave is merged or live. Draft #395 still needs independent PostgreSQL and browser review; staff work is held on the route-permission gate. Real Stripe, physical-phone and pixel-level board checks remain. Draft #398 was tested locally only (SQLite and Chrome); PostgreSQL, a real phone and real email were not run, and guest Move is not built.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10383,6 +10383,30 @@
               "label": "Staff shell draft requiring permission gate"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-065",
+          "name": "Build slice G: guest booking and sign-in gaps",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-061"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/398",
+              "label": "Slice G draft PR"
+            }
+          ],
+          "note": "Draft built and tested locally: a one-booking guest link, optional account creation, guest-only confirmation, change/cancel page and matching emails. Guest Move to another session is not built. Awaiting independent review; nothing is merged or live."
         }
       ]
     }
