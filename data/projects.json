@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Build the master set of booking screens, and have the combined draft independently rechecked before any test-site release.",
+      "next_step": "Review the master booking screens and choose one home for account settings, and have the combined draft independently rechecked before any test-site release.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
       "updated": "14 DEC",
       "target": null,
@@ -10035,7 +10035,7 @@
         {
           "id": "ffa-booking-050",
           "name": "Build one master set of booking screens",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
           "lane": "Design",
           "depends_on": [
@@ -10049,7 +10049,8 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "note": "Weekly sessions, player and staff screens in one set, with no pop-ups. Older boards stay as they are."
+          "note": "One set of weekly session screens for players and staff is built at phone, tablet and desktop sizes with pop-ups removed. It was checked by local rendering and awaits review.",
+          "completed_on": "2026-12-14"
         }
       ]
     }

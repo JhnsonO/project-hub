@@ -2100,6 +2100,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c4c36d6d0910be68a27b01d5a89d1e3705f1c670c7cf162d797598ebcdec45a8"
+    },
+    {
+      "id": "claude-20261214-booking-master-screens-01",
+      "fingerprint": "aa7e6b7ad018ef15ccc4da7e34154242576533b1e7c4b8f3418a2206f90c2084",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "122ba86197a10c23480a2634cb2178085879cc4469b775fcea8133bf0a6a2b47"
     }
   ]
 }
