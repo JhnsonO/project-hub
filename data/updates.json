@@ -2170,6 +2170,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "72d5a1bacb925858cb38f9dfd733da4490a5dc84c8135f384802158614e5b98f"
+    },
+    {
+      "id": "claude-20261214-booking-gaps-388-01",
+      "fingerprint": "d598b77a50f517c6a810ea76c75af7c1d5be262c96b41ad5175059bebaccc4db",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "6f3cf7664491888cbb80470db7e317d0391c87facc9b4147d1f1121f84f4340f"
     }
   ]
 }
