@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the master booking screens and choose one home for account settings, and have the combined draft independently rechecked before any test-site release.",
+      "next_step": "Review the master booking screens, then have the combined draft independently rechecked before any test-site release.",
       "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
       "updated": "14 DEC",
       "target": null,
