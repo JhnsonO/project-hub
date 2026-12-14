@@ -2090,6 +2090,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "2de676a61da2c4f03ded1c87444aa48177ad434f4aab145250d4bce8012222be"
+    },
+    {
+      "id": "claude-20261214-booking-decisions-01",
+      "fingerprint": "1b91678e9c076dba844faeb7a4c86d4c9893390f6f29aaa0d686c0ea54955704",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "c4c36d6d0910be68a27b01d5a89d1e3705f1c670c7cf162d797598ebcdec45a8"
     }
   ]
 }
