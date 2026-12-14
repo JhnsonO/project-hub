@@ -2190,6 +2190,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "3d0a68fea36c6843ac6a66cca8c9120c64500ca145cbf76cdf9ad6a5b7ecf096"
+    },
+    {
+      "id": "claude-20261214-booking-reconcile-02",
+      "fingerprint": "0570f7cfa09f036aaede4e7002c4fa1b1df974dc04df0935c876fb27378d54f3",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "6caf597629a747734d0590491bc316037d9be50cbd5f965164b10d30ee03efab"
     }
   ]
 }

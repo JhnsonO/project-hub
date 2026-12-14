@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Building the master screen set in slices; first slice started as a draft",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts and passed card checks on the test site. The remaining gaps are now built in a second draft: booking without signing in, no pop-ups, the car pool refund when no driver is found, and the save-card wording.",
+      "status": "Draft screens built through the membership board; one test-fix draft open; independent review next",
+      "summary": "The booking screens are being built as stacked drafts: no pop-ups, guest booking, sign-in, pay and waitlist, and membership and account. A recheck found a few out-of-date tests on the last two drafts; a new draft fixes them and makes the lift refund work both ways, by staff button and automatically at the lift cutoff. Everything is on fake payments only; nothing is merged or deployed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,7 +9014,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Independent review of the gaps draft, then put it on the test site and repeat the card, guest and car pool refund checks.",
+      "next_step": "Independent review of the open drafts, then build My bookings, the staff screens, and profile and results on top of them.",
       "watch": "Neither draft is merged or live. The live background timer must be on or lift refunds never pay out. Phones and real email delivery are untested.",
       "updated": "14 DEC",
       "target": null,
