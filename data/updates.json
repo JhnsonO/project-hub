@@ -2240,6 +2240,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "3bbd9c1872d9ef9896d3d2b583de12cc548a1b4a8ed373cfdc98a2eb43111ebe"
+    },
+    {
+      "id": "chatgpt-20261214-booking-lift-rules-01",
+      "fingerprint": "b5c78abe6997f1cd48dbac92a64e6d8f90ebe704ccb6fd97bf2534c5f645c81f",
+      "date": "2026-12-14",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e811e823ce023ca0b6de6fdc6c15acfcf3523be537988f620bb96fbb8df42446"
     }
   ]
 }
