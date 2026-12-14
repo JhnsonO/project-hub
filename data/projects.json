@@ -8951,7 +8951,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Building the master screen set in slices; first slice started as a draft",
-      "summary": "The combined booking draft passed its recheck and Stripe test-card payments. The master screen set (167 screens) is now being built in seven slices, one draft each. Slice 1 part A is a draft: the booking page no longer uses pop-ups, tested on fake payments. Guest booking, Player ID sign-in and the lift refund when no driver is found wait on three answers.",
+      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts and passed card checks on the test site. The remaining gaps are now built in a second draft: booking without signing in, no pop-ups, the car pool refund when no driver is found, and the save-card wording.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson answers three questions (guest account rule, Player ID sign-in, when a driver counts as found); reviewer checks the draft; then the rest of slice 1 and slices 2 to 7.",
-      "watch": "The test site runs the draft with fake email. The background timer must be on in the live site or lift refunds never pay out. Scheduled renewal, phones and real email delivery are untested.",
+      "next_step": "Independent review of the gaps draft, then put it on the test site and repeat the card, guest and car pool refund checks.",
+      "watch": "Neither draft is merged or live. The live background timer must be on or lift refunds never pay out. Phones and real email delivery are untested.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
