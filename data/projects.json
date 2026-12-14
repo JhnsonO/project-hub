@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -10406,7 +10406,7 @@
               "label": "Slice G draft PR"
             }
           ],
-          "note": "Draft built and tested locally: a one-booking guest link, optional account creation, guest-only confirmation, change/cancel page and matching emails. Guest Move to another session is not built. Awaiting independent review; nothing is merged or live."
+          "note": "Draft #398 built and tested locally: one-booking guest link, optional account creation, guest-only confirmation, change/cancel page, and guest booking and cancellation emails. Johnson confirmed guest Move to another session stays out and the guest cancellation email is wanted. Awaiting independent review; nothing is merged or live."
         },
         {
           "id": "ffa-booking-066",
