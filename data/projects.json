@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Approved booking updates in draft pull requests",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal have been built as separate drafts. Local tests used simulated payments and email.",
+      "status": "Combined booking draft rechecked: not ready for the test site",
+      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck re-ran all local tests with no failures, but a real Stripe test-card payment is still to do and some approved decisions are not yet in the code.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the master booking screens, then have the combined draft independently rechecked before any test-site release.",
-      "watch": "Hosted checks have yet to pass. Real test-card payments, scheduled renewal and confirmation email delivery still need staging evidence.",
+      "next_step": "Provide Stripe test keys for the saved-card payment run, then decide whether pop-up removal, guest booking and the car pool refund block the test-site release.",
+      "watch": "No test-site release until the Stripe test-mode run passes. Hosted checks, phone checks and email delivery still need evidence.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10051,6 +10051,46 @@
           ],
           "note": "One set of weekly session screens for players and staff is built at phone, tablet and desktop sizes with pop-ups removed. It was checked by local rendering and awaits review.",
           "completed_on": "2026-12-14"
+        },
+        {
+          "id": "ffa-booking-051",
+          "name": "Independently recheck the combined booking draft",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Review",
+          "depends_on": [
+            "ffa-booking-050"
+          ],
+          "last_touched": "2026-12-14",
+          "completed_on": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "note": "Draft unchanged. Local tests, database migration and five browser checks re-run with no failures. Result: not ready; gaps against approved decisions are logged."
+        },
+        {
+          "id": "ffa-booking-052",
+          "name": "Test a saved-card payment in Stripe test mode",
+          "status": "blocked",
+          "owner": "claude",
+          "lane": "Review",
+          "depends_on": [
+            "ffa-booking-051"
+          ],
+          "last_touched": "2026-12-14",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "blocked_reason": "Needs Stripe test keys and Stripe hosts allowed",
+          "note": "Not run yet. No live charges are used."
         }
       ]
     }
