@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -10132,9 +10132,14 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/383",
               "label": "Slice 1 part A draft PR"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/389",
+              "label": "Sign in and guest draft PR"
             }
           ],
-          "note": "Part A is a draft with pop-ups removed from the booking page; tests and phone, tablet and desktop checks pass on fake payments. Guest booking, Player ID sign-in and the lift refund wait on answers."
+          "note": "The Sign in and guest board has a tested draft for email and Player ID sign-in, resend and guest mobile entry. Optional account creation, guest booking management by email and final guest form layout are still open."
         },
         {
           "id": "ffa-booking-055",
