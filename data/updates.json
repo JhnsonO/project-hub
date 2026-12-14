@@ -2230,6 +2230,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d2429da2ebc57cb6ffb3f59224006fe8607807e062fb5e96b9fc286d81699643"
+    },
+    {
+      "id": "claude-20261214-booking-slice-g-01",
+      "fingerprint": "206cc055c66376b38a9c644db1a8c9366616deaa41ed4ae5a2bd4a55b8e513bd",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3bbd9c1872d9ef9896d3d2b583de12cc548a1b4a8ed373cfdc98a2eb43111ebe"
     }
   ]
 }
