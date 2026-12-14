@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-14",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Customer lane released; My bookings draft ready for review; staff lane held",
-      "summary": "The controller and independent reviewer cleared the customer sequence A→G→D on the reviewed #392/#393 baseline. Slice 2 My bookings is built in draft #395 and awaits independent review. Staff draft #394 exists but B/E/F remain held until #393 gains a router-level staff permission floor and the held draft is rebased. Nothing is merged or live. Slice G (guest booking and sign-in gaps) is built locally in draft #398 and awaits independent review; it was built on #392, so it is not yet reconciled with #395.",
+      "status": "Customer lane released; My bookings and guest drafts await review; staff lane held",
+      "summary": "The reviewed #392/#393 baseline released the customer sequence A→G→D. Draft #395 implements My bookings and passed the Controller’s exact-head local database and browser checks; Chat C’s independent review remains open. Draft #398 implements the Slice G guest/sign-in gaps with local SQLite and Chrome evidence and also awaits independent review. Staff draft #394 remains held for the #393 router permission floor. Lift rules are decided: Thursday only, with a noon same-day automatic no-driver refund cutoff. Nothing is merged or live.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,15 +9014,15 @@
           "status": "doing"
         }
       ],
-      "next_step": "Chat C independently reviews draft #395; independently review draft #398 (guest link, optional account, guest screens) and settle its open questions with Johnson; fix and re-review the #393 staff permission gate, then rebase/review #394 and release staff slices E/F. Johnson confirms the automatic lift-refund cutoff.",
-      "watch": "Nothing from this build wave is merged or live. Draft #395 still needs independent PostgreSQL and browser review; staff work is held on the route-permission gate. Real Stripe, physical-phone and pixel-level board checks remain. Draft #398 was tested locally only (SQLite and Chrome); PostgreSQL, a real phone and real email were not run, and guest Move is not built.",
+      "next_step": "Independently review drafts #395 and #398. Implement the Thursday-only lift option and noon same-day refund cutoff, fix and re-review #393’s staff permission gate, then rebase/review #394.",
+      "watch": "Nothing from this build wave is merged or live. Drafts #395 and #398 still need independent review; #398 lacks PostgreSQL, real-phone, real-Stripe, real-email and refund end-to-end checks. Staff work is held on the route-permission gate. The lift rules are decided but not yet implemented.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [
         {
-          "id": "lift-refund-cutoff",
-          "text": "Use the paid-lift cancel cutoff for automatic no-driver refunds?",
+          "id": "guest-move",
+          "text": "Should guest bookings include Move to another session?",
           "asked_on": "2026-12-14"
         }
       ],
@@ -10173,7 +10173,7 @@
               "label": "Slice 2 My bookings draft PR"
             }
           ],
-          "note": "Slice 2 My bookings is built in draft PR #395 from the reviewed #392 base. Local Ruff, PostgreSQL 16, SQLite and six browser robot suites passed. It is a build handoff only and still needs Chat C's independent review; real Stripe, real-phone and pixel-level board checks were not run.",
+          "note": "Slice 2 My bookings is built in draft PR #395 from the reviewed #392 base. The Controller verified Ruff, SQLite/PostgreSQL booking tests and the changed browser checks on exact head 6c46498; Chat C’s independent review still gates release. Real Stripe, real-phone and pixel-level board checks were not run.",
           "completed_on": "2026-12-14"
         },
         {
@@ -10341,7 +10341,7 @@
           "name": "Independently review the My bookings draft",
           "status": "todo",
           "owner": null,
-          "note": "Chat C re-runs PostgreSQL and browser checks on draft #395, reviews the changed screens and reports GO or HOLD before the Controller releases the guest/sign-in slice.",
+          "note": "The Controller verified draft #395 on exact head 6c46498 with Ruff, SQLite/PostgreSQL booking tests and the changed browser checks. Chat C must still independently review the code and screens and report GO or HOLD.",
           "last_touched": "2026-12-14",
           "lane": "Review gate",
           "depends_on": [
@@ -10407,6 +10407,25 @@
             }
           ],
           "note": "Draft built and tested locally: a one-booking guest link, optional account creation, guest-only confirmation, change/cancel page and matching emails. Guest Move to another session is not built. Awaiting independent review; nothing is merged or live."
+        },
+        {
+          "id": "ffa-booking-066",
+          "name": "Apply the confirmed lift availability and refund rules",
+          "status": "todo",
+          "owner": null,
+          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Implement and test these rules before release.",
+          "last_touched": "2026-12-14",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-062"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / CTRL-010 and CTRL-013"
+            }
+          ]
         }
       ]
     }
