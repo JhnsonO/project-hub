@@ -2130,6 +2130,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "738ad6a92a9e700acc150fc53a226a64c52a5fe0a189fc460f05ef00a6e2953e"
+    },
+    {
+      "id": "claude-20261214-booking-382-stripe-pass-01",
+      "fingerprint": "b709c39b5486a8e06cf83635b1569f32ab99ac594c5b1a441310bb6af2dd5c31",
+      "date": "2026-12-14",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "a288fa91198b55c9b5eb62d45c6f51a8bd057a7a4e5ae24feeb8368379508c02"
     }
   ]
 }

@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Combined booking draft rechecked: not ready for the test site",
-      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck re-ran all local tests with no failures, but a real Stripe test-card payment is still to do and some approved decisions are not yet in the code.",
+      "status": "Combined booking draft passes recheck and Stripe test-card payment",
+      "summary": "In-page checkout, group booking with a paid lift, and optional membership renewal are built as drafts. An independent recheck passed all local tests, and a saved-card test payment worked on the test site. Some approved decisions are not yet in the code.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Provide Stripe test keys for the saved-card payment run, then decide whether pop-up removal, guest booking and the car pool refund block the test-site release.",
-      "watch": "No test-site release until the Stripe test-mode run passes. Hosted checks, phone checks and email delivery still need evidence.",
+      "next_step": "Decide whether pop-up removal, guest booking and the car pool refund must be built before go-live, then run the remaining payment checks (3D Secure, decline, refund) and a phone check.",
+      "watch": "The test site runs the draft with fake email. Refunds, 3D Secure on a saved card, scheduled renewal, phones and real email delivery are still untested.",
       "updated": "14 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10075,7 +10075,7 @@
         {
           "id": "ffa-booking-052",
           "name": "Test a saved-card payment in Stripe test mode",
-          "status": "blocked",
+          "status": "done",
           "owner": "claude",
           "lane": "Review",
           "depends_on": [
@@ -10089,8 +10089,8 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ],
-          "blocked_reason": "Needs Stripe test keys and Stripe hosts allowed",
-          "note": "Not run yet. No live charges are used."
+          "note": "Test card paid and saved; a second booking paid in one tap with the saved card. No 3D Secure, decline or refund runs yet. Test mode only.",
+          "completed_on": "2026-12-14"
         }
       ]
     }
