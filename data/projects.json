@@ -10494,6 +10494,30 @@
               "label": "PR 402: saved-card change fix"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-069",
+          "name": "Send confirmation emails for credit-paid bookings and membership purchases",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-029"
+          ],
+          "last_touched": "2026-12-15",
+          "note": "Found in test-site acceptance on 15 Dec: bookings paid with membership sessions and the membership purchase sent no email. Fix is in pull request 403 (new confirmation emails, sent once each; card bookings and guest receipts unchanged; tests added, full test suite passed locally). Not merged or deployed yet, so not retested on the test site.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec group C entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/403",
+              "label": "PR 403: credit booking and membership emails"
+            }
+          ]
         }
       ]
     }
