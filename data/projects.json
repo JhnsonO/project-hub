@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "My profile screens found missing; draft fix open",
-      "summary": "Booking is switched off in production. A check on 15 Dec found that the My profile and Settings screens had not been merged, although Results and Players had. They are now ported to a draft pull request that passes automated and browser tests but has not been reviewed or merged. Earlier acceptance fixes are on the test site and still need retesting. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "Test site now sends email; trial click-through under way",
+      "summary": "Booking is switched off in production. The test site now shows the real weekly times, no longer asks a logged-in person for a Player ID, and sends email: the mail server accepted a test login email, with arrival not yet confirmed. Payments there are test mode only. These test changes are on an unmerged branch. The My profile and Settings screens are in a draft pull request awaiting review. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,8 +9051,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Independent review of the My profile draft (PR 412), then retest the fixes on the test site.",
-      "watch": "Nothing is live. Staff cannot yet see card requests, and three emails are written but never sent. Test-site fixes are not yet verified.",
+      "next_step": "Confirm the test login email arrives, then decide whether every new account gets a Player ID at sign-up.",
+      "watch": "Nothing is live. An account without a player record is still treated as logged out, so Membership links to the shop. Staff cannot yet see card requests, and three emails are written but never sent.",
       "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
