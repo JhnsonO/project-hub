@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Acceptance fixes merged and on the test site; retest next",
-      "summary": "All six build slices are merged into main with booking switched off in production. On 15 Dec the test site was independently tested; most booking, payment, refund, move, waitlist and guest flows passed. The fixes found are merged and running on the test site: saved-card change, Thursday-only lift, missing confirmation emails, expired waitlist offers, sign-in links in logs, lead roster limits, stale My bookings and Move list, and seed data. A small Player ID hint is merged and waiting for the next test-site deploy. None of it is retested yet. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "My profile screens found missing; draft fix open",
+      "summary": "Booking is switched off in production. A check on 15 Dec found that the My profile and Settings screens had not been merged, although Results and Players had. They are now ported to a draft pull request that passes automated and browser tests but has not been reviewed or merged. Earlier acceptance fixes are on the test site and still need retesting. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,8 +9051,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Deploy the latest main to the test site, then run the second acceptance test: retest each fix, staff screens per role, phone and tablet sizes, and Johnson's real-phone checklist.",
-      "watch": "Nothing is live. The fixes are on the test site but not yet verified there. Check-in tabs, waitlist actions for staff and no-show handling are still unbuilt.",
+      "next_step": "Independent review of the My profile draft (PR 412), then retest the fixes on the test site.",
+      "watch": "Nothing is live. Staff cannot yet see card requests, and three emails are written but never sent. Test-site fixes are not yet verified.",
       "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10321,7 +10321,7 @@
         {
           "id": "ffa-booking-060",
           "name": "Build slice 7: profile and results",
-          "status": "done",
+          "status": "doing",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10340,10 +10340,14 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/399",
               "label": "Slice 7 Results and Players draft PR"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/412",
+              "label": "PR 412: My profile and Settings (draft)"
             }
           ],
-          "note": "The Results and Players screens were independently reviewed (go, after fixes) and merged into main (PR #399, 15 Dec). The two site embeds must be re-pasted into Squarespace. Booking stays off.",
-          "completed_on": "2026-12-15"
+          "note": "Results and Players merged (PR 399). My profile and Settings were not included; ported to draft PR 412 on 15 Dec with tests passing. Needs independent review before merge."
         },
         {
           "id": "ffa-booking-061",
@@ -10726,6 +10730,28 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1qDhX8HIE_GHS1PSw2UiCORQqFwHYZD_Ge001RydIMRM/edit",
               "label": "ACC-001 issues and fix prompts"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-078",
+          "name": "Review the My profile and Settings draft",
+          "status": "todo",
+          "owner": null,
+          "lane": "Review gate",
+          "depends_on": [],
+          "last_touched": "2026-12-15",
+          "note": "Independent review of PR 412, including its new signed-in endpoints. Merge only on a go.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/412",
+              "label": "PR 412: My profile and Settings (draft)"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
             }
           ]
         }
