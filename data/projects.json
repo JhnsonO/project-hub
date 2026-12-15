@@ -10474,9 +10474,9 @@
         {
           "id": "ffa-booking-068",
           "name": "Fix changing a saved card on the Account page",
-          "status": "todo",
-          "owner": null,
-          "note": "Found in test-site acceptance on 15 Dec: adding a different card is refused by the payment provider, so players cannot change their saved card. Fix, then retest with a test card.",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Found in test-site acceptance on 15 Dec: adding a different card was refused by the payment provider. Fix is in pull request 402 (card setup request changed, regression test added, booking test suite passed locally). Not merged or retested on the test site yet; retest with Stripe test cards is still needed.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -10487,6 +10487,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / 15 Dec acceptance entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/402",
+              "label": "PR 402: saved-card change fix"
             }
           ]
         }
