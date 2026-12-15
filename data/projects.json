@@ -10494,6 +10494,30 @@
               "label": "PR 402: saved-card change fix"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-069",
+          "name": "Fix stale My bookings, waitlist and Move list wording",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Found in test-site acceptance on 15 Dec. Fix is in pull request 406: after a pricier move My bookings shows the full price and no extra Cancelled row; a paid waitlist offer leaves the list at once and its button says what will be charged; the Move list shows each session's name and price change; guests are no longer offered Repeat. Tests pass locally. Not merged or retested on the test site yet.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec group D entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/406",
+              "label": "PR 406: group D display fixes"
+            }
+          ]
         }
       ]
     }
