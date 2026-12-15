@@ -10754,6 +10754,23 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-079",
+          "name": "Review booking mockups in the new Players style",
+          "status": "todo",
+          "owner": null,
+          "lane": "Design",
+          "depends_on": [],
+          "last_touched": "2026-12-15",
+          "note": "Mockups only for booking, pay, My sessions, account and settings. Nothing is built until reviewed.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
