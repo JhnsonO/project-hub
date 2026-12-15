@@ -2300,6 +2300,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "8154abdc3e9721e042795364a0bd5679c716137694f39cd10c6a7410eb0375fb"
+    },
+    {
+      "id": "claude-20261215-ffa-booking-group-f-pr407",
+      "fingerprint": "9918284d018b494b4a182c32a8d30f918c6bc8c9e550df798e21e2c61d4dc413",
+      "date": "2026-12-15",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "97d7f0221da57cde75e2441ff6c856d2cdf5ef2d06abd4361d28255b2b970c7a"
     }
   ]
 }

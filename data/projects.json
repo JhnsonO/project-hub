@@ -10494,6 +10494,30 @@
               "label": "PR 402: saved-card change fix"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-069",
+          "name": "Keep sign-in links out of logs and limit lead roster access (fix group F)",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "last_touched": "2026-12-15",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "note": "Found in test-site acceptance on 15 Dec. Pull request 407 stops sign-in tokens being written to the web logs, and session leads now see the roster only for sessions assigned to them and without payment amounts. Johnson confirmed Joy seeing revenue on the prompts page is intended, so that is unchanged. Tests pass locally; not merged or retested on the test site yet.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec group F entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/407",
+              "label": "PR 407: sign-in links out of logs, lead roster limits"
+            }
+          ]
         }
       ]
     }
