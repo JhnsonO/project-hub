@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "All six build slices merged; booking still off, fixes and real-device checks next",
-      "summary": "All six build slices are merged into main with booking switched off in production: My bookings, guest and sign-in, staff sessions, staff bookings and roster, staff admin, and Results and Players. Each was independently reviewed, and three post-merge findings on staff bookings were fixed in a follow-up. Real-phone, real-Stripe and email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "Test site on main; acceptance found fixes needed before the parallel run",
+      "summary": "All six build slices are merged into main with booking switched off in production. On 15 Dec the test site was redeployed from main and independently tested: most player booking, payment, refund, move, waitlist and guest flows passed, but changing a saved card fails, lifts are offered on every day instead of Thursday only, and the staff screens are not switched on for the test site. Real-phone, real-email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Redeploy the test site from main and click through it, apply the Thursday-only lift and noon refund rules, decide the renewal-off email, then run real-phone and Stripe test-mode checks.",
-      "watch": "Nothing is live. Staff screens still lack check-in tabs, waitlist actions and no-show handling, and several session-type settings are saved but unused. Overpayment on a much cheaper move still needs a manual refund. Real-phone, real-Stripe and real-email checks have not been run.",
+      "next_step": "Fix saved-card change and the Thursday-only lift rule, turn on staff screens on the test site, then rerun staff, phone and tablet acceptance and Johnson's real-phone checklist.",
+      "watch": "Nothing is live. Test-site acceptance (15 Dec) is NOT READY: saved-card change fails, lifts show on every day, members no longer book in one tap, credit bookings send no confirmation email, and staff screens could not be tested. Check-in tabs, waitlist actions and no-show handling are still unbuilt.",
       "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -9901,10 +9901,10 @@
         {
           "id": "ffa-booking-045",
           "name": "Validate the three booking drafts on the test site",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
-          "note": "Faults found in review are fixed in the combined draft and its local tests are reported passing. Still needs an independent recheck, then a Stripe test-mode payment and a phone check before any release.",
-          "last_touched": "2026-12-14",
+          "note": "15 Dec: the test site was redeployed from main and independently tested on desktop with Stripe test cards and fake email. Player booking, saved card, decline, 3D Secure, refunds, moves, resale, repeat stop, membership, guest booking and waitlist passed. Failed: saved-card change, Thursday-only lift, member one-tap, confirmation emails for credit bookings. Staff screens, phone and tablet sizes are still to test.",
+          "last_touched": "2026-12-15",
           "lane": "Verify",
           "depends_on": [
             "ffa-booking-044"
@@ -9913,7 +9913,7 @@
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
-              "label": "FFA Booking board, roadmap and handover"
+              "label": "FFA Booking tracker / 15 Dec acceptance entry"
             }
           ]
         },
@@ -10437,8 +10437,8 @@
           "name": "Apply the confirmed lift availability and refund rules",
           "status": "todo",
           "owner": null,
-          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Implement and test these rules before release.",
-          "last_touched": "2026-12-14",
+          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Acceptance on 15 Dec confirmed lifts are still offered on every day. Implement and test before release.",
+          "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-062"
@@ -10470,6 +10470,25 @@
             }
           ],
           "completed_on": "2026-12-15"
+        },
+        {
+          "id": "ffa-booking-068",
+          "name": "Fix changing a saved card on the Account page",
+          "status": "todo",
+          "owner": null,
+          "note": "Found in test-site acceptance on 15 Dec: adding a different card is refused by the payment provider, so players cannot change their saved card. Fix, then retest with a test card.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec acceptance entry"
+            }
+          ]
         }
       ]
     }
