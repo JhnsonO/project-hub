@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test site on main; acceptance found fixes needed before the parallel run",
-      "summary": "All six build slices are merged into main with booking switched off in production. On 15 Dec the test site was redeployed from main and independently tested: most player booking, payment, refund, move, waitlist and guest flows passed, but changing a saved card fails, lifts are offered on every day instead of Thursday only, and the staff screens are not switched on for the test site. Real-phone, real-email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "Acceptance fixes merged and on the test site; retest next",
+      "summary": "All six build slices are merged into main with booking switched off in production. On 15 Dec the test site was independently tested; most booking, payment, refund, move, waitlist and guest flows passed. The fixes found are merged and running on the test site: saved-card change, Thursday-only lift, missing confirmation emails, expired waitlist offers, sign-in links in logs, lead roster limits, stale My bookings and Move list, and seed data. A small Player ID hint is merged and waiting for the next test-site deploy. None of it is retested yet. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,8 +9051,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Fix saved-card change and the Thursday-only lift rule, turn on staff screens on the test site, then rerun staff, phone and tablet acceptance and Johnson's real-phone checklist.",
-      "watch": "Nothing is live. Test-site acceptance (15 Dec) is NOT READY: saved-card change fails, lifts show on every day, members no longer book in one tap, credit bookings send no confirmation email, and staff screens could not be tested. Check-in tabs, waitlist actions and no-show handling are still unbuilt.",
+      "next_step": "Deploy the latest main to the test site, then run the second acceptance test: retest each fix, staff screens per role, phone and tablet sizes, and Johnson's real-phone checklist.",
+      "watch": "Nothing is live. The fixes are on the test site but not yet verified there. Check-in tabs, waitlist actions for staff and no-show handling are still unbuilt.",
       "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10472,9 +10472,9 @@
         {
           "id": "ffa-booking-066",
           "name": "Apply the confirmed lift availability and refund rules",
-          "status": "todo",
-          "owner": null,
-          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Acceptance on 15 Dec confirmed lifts are still offered on every day. Implement and test before release.",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Lifts are now offered on Thursday sessions only and members book in one tap on other days; refund amounts unchanged. Merged to main and running on the test site (PR 404). Not yet retested there.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -10485,6 +10485,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / CTRL-010 and CTRL-013"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/404",
+              "label": "PR 404: Thursday-only lift"
             }
           ]
         },
@@ -10513,7 +10518,7 @@
           "name": "Fix changing a saved card on the Account page",
           "status": "doing",
           "owner": "claude",
-          "note": "Found in test-site acceptance on 15 Dec: adding a different card was refused by the payment provider. Fix is in pull request 402 (card setup request changed, regression test added, booking test suite passed locally). Not merged or retested on the test site yet; retest with Stripe test cards is still needed.",
+          "note": "Changing a saved card was refused by the payment provider. Fixed, merged and running on the test site (PR 402). Not yet retested there with Stripe test cards.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -10551,6 +10556,176 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / 15 Dec group H entry"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-071",
+          "name": "Fix stale My bookings, waitlist and Move list wording",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Pricier moves show the right price with no extra Cancelled row, paid waitlist offers leave the list at once, the Move list shows names and price changes, and guests are no longer offered Repeat. Merged and on the test site (PR 406); retest needed.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/406",
+              "label": "PR 406: group D display fixes"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-072",
+          "name": "Send confirmation emails for credit bookings and memberships",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Bookings paid with membership credits and membership purchases now queue one confirmation email each. Merged and on the test site (PR 403); retest needed.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/403",
+              "label": "PR 403: credit and membership emails"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-073",
+          "name": "Settle expired waitlist offers",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Expired offers had been silently failing to close because the offer-ended email was missing details; fixed, and the sweep now logs what it does. Merged and on the test site (PR 405); retest needed.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/405",
+              "label": "PR 405: waitlist offer expiry"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-074",
+          "name": "Keep sign-in links out of logs and limit lead roster access",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Sign-in tokens are redacted from logs. Session leads see only their own sessions and no payment details; the card manager revenue view is confirmed as intended. Merged and on the test site (PR 407); retest needed.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/407",
+              "label": "PR 407: sign-in logs and permissions"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-075",
+          "name": "Make test seed session times distinct",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Seeded test sessions no longer share start times and rerunning the seed adds nothing. Merged and on the test site (PR 408); confirm there.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/408",
+              "label": "PR 408: distinct seed times"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-076",
+          "name": "Explain Player ID lookup with a small hint",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Johnson chose a small question-mark hint on Account: friends can find a Player ID once the player card is published. Merged (PR 409); not yet deployed to the test site.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-045"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec controller review entry"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/409",
+              "label": "PR 409: Player ID hint"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-077",
+          "name": "Run the second acceptance test on the test site",
+          "status": "todo",
+          "owner": null,
+          "note": "Deploy the latest main first. Retest every fix and the unchecked list, then mark each item verified only with evidence.",
+          "last_touched": "2026-12-15",
+          "lane": "Acceptance",
+          "depends_on": [
+            "ffa-booking-066",
+            "ffa-booking-068",
+            "ffa-booking-071",
+            "ffa-booking-072",
+            "ffa-booking-073",
+            "ffa-booking-074",
+            "ffa-booking-075",
+            "ffa-booking-076"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1qDhX8HIE_GHS1PSw2UiCORQqFwHYZD_Ge001RydIMRM/edit",
+              "label": "ACC-001 issues and fix prompts"
             }
           ]
         }
