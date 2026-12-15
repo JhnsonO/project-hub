@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Five of six build slices merged; Results and Players draft awaiting review; booking still off",
-      "summary": "Five build slices are merged into main with booking switched off in production: My bookings, guest and sign-in, staff sessions, staff bookings and roster, and staff admin. Each was independently reviewed and fixed before merging. The Results and Players draft (#399) is built but has had no independent review yet. Real-phone, real-Stripe and email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "All six build slices merged; booking still off, fixes and real-device checks next",
+      "summary": "All six build slices are merged into main with booking switched off in production: My bookings, guest and sign-in, staff sessions, staff bookings and roster, staff admin, and Results and Players. Each was independently reviewed, and three post-merge findings on staff bookings were fixed in a follow-up. Real-phone, real-Stripe and email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,8 +9014,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Start an independent review of the Results and Players draft (#399). Then apply the Thursday-only lift and noon refund rules, decide the renewal-off email, and run staging checks on a real phone with Stripe test mode.",
-      "watch": "Nothing is live. Staff screens still lack check-in tabs, waitlist actions and no-show handling, and several session-type settings are saved but unused. #399 has had no independent review. Real-phone, real-Stripe and real-email checks have not been run.",
+      "next_step": "Redeploy the test site from main and click through it, apply the Thursday-only lift and noon refund rules, decide the renewal-off email, then run real-phone and Stripe test-mode checks.",
+      "watch": "Nothing is live. Staff screens still lack check-in tabs, waitlist actions and no-show handling, and several session-type settings are saved but unused. Overpayment on a much cheaper move still needs a manual refund. Real-phone, real-Stripe and real-email checks have not been run.",
       "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10244,9 +10244,14 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/400",
               "label": "Staff Bookings PR (merged)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/401",
+              "label": "Staff Bookings fixes PR (merged)"
             }
           ],
-          "note": "Staff bookings and roster are built, reviewed and merged into main (PR #400, 15 Dec). Recording cash needs the money permission. Check-in tabs, waitlist actions and no-show handling are not built yet.",
+          "note": "Staff bookings and roster merged into main (PR #400, 15 Dec). Three review findings found after merging were fixed in follow-up PR #401 (merged 15 Dec). Check-in tabs, waitlist actions and no-show handling are not built yet.",
           "completed_on": "2026-12-15"
         },
         {
@@ -10279,7 +10284,7 @@
         {
           "id": "ffa-booking-060",
           "name": "Build slice 7: profile and results",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10300,7 +10305,8 @@
               "label": "Slice 7 Results and Players draft PR"
             }
           ],
-          "note": "The Results and Players screens are built in draft PR #399 (clean against main). It has not had an independent review and is not merged. An earlier duplicate build on another branch is left alone."
+          "note": "The Results and Players screens were independently reviewed (go, after fixes) and merged into main (PR #399, 15 Dec). The two site embeds must be re-pasted into Squarespace. Booking stays off.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-061",
@@ -10448,9 +10454,9 @@
         {
           "id": "ffa-booking-067",
           "name": "Independently review the Results and Players draft",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Draft PR #399 needs a separate reviewer chat (fresh eyes, tests run locally, phone checks) before any merge. Merge needs Johnson's approval.",
+          "note": "Independent review of #399 gave go with fixes; fixes were applied and the PR merged on 15 Dec.",
           "last_touched": "2026-12-15",
           "lane": "Review gate",
           "depends_on": [
@@ -10462,7 +10468,8 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/399",
               "label": "Slice 7 Results and Players draft PR"
             }
-          ]
+          ],
+          "completed_on": "2026-12-15"
         }
       ]
     }
