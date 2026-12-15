@@ -10537,7 +10537,7 @@
           "name": "Add a test-only role switcher for staff testing",
           "status": "doing",
           "owner": "claude",
-          "note": "Built, independently reviewed and passing its checks in pull request 410. Waiting for merge approval, then setup and a check on the test site. Not deployed.",
+          "note": "Merged in pull request 410 and deployed to the test site, where it is switched on; checked that it is off in production. Waiting for Johnson to set the test sign-in, then the four roles get checked on the test site.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [],
