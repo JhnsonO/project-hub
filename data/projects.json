@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -8950,8 +8950,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Customer lane released; My bookings and guest drafts await review; staff lane held",
-      "summary": "The reviewed #392/#393 baseline released the customer sequence A→G→D. Draft #395 implements My bookings and passed the Controller’s exact-head local database and browser checks; Chat C’s independent review remains open. Draft #398 implements the Slice G guest/sign-in gaps with local SQLite and Chrome evidence and also awaits independent review. Staff draft #394 remains held for the #393 router permission floor. Lift rules are decided: Thursday only, with a noon same-day automatic no-driver refund cutoff. Nothing is merged or live.",
+      "status": "Five of six build slices merged; Results and Players draft awaiting review; booking still off",
+      "summary": "Five build slices are merged into main with booking switched off in production: My bookings, guest and sign-in, staff sessions, staff bookings and roster, and staff admin. Each was independently reviewed and fixed before merging. The Results and Players draft (#399) is built but has had no independent review yet. Real-phone, real-Stripe and email checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9014,18 +9014,12 @@
           "status": "doing"
         }
       ],
-      "next_step": "Independently review drafts #395 and #398. Implement the Thursday-only lift option and noon same-day refund cutoff, fix and re-review #393’s staff permission gate, then rebase/review #394.",
-      "watch": "Nothing from this build wave is merged or live. Drafts #395 and #398 still need independent review; #398 lacks PostgreSQL, real-phone, real-Stripe, real-email and refund end-to-end checks. Staff work is held on the route-permission gate. The lift rules are decided but not yet implemented.",
-      "updated": "14 DEC",
+      "next_step": "Start an independent review of the Results and Players draft (#399). Then apply the Thursday-only lift and noon refund rules, decide the renewal-off email, and run staging checks on a real phone with Stripe test mode.",
+      "watch": "Nothing is live. Staff screens still lack check-in tabs, waitlist actions and no-show handling, and several session-type settings are saved but unused. #399 has had no independent review. Real-phone, real-Stripe and real-email checks have not been run.",
+      "updated": "15 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
-      "questions": [
-        {
-          "id": "guest-move",
-          "text": "Should guest bookings include Move to another session?",
-          "asked_on": "2026-12-14"
-        }
-      ],
+      "questions": [],
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit"
@@ -10121,7 +10115,7 @@
         {
           "id": "ffa-booking-054",
           "name": "Complete guest and sign-in gaps (slice 1 continuation)",
-          "status": "todo",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10130,7 +10124,7 @@
             "ffa-booking-061",
             "ffa-booking-063"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
@@ -10146,9 +10140,15 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/389",
               "label": "Sign in and guest draft PR"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/398",
+              "label": "Slice G PR (merged)"
             }
           ],
-          "note": "Draft #389 establishes email/Player ID sign-in and guest mobile entry. Remaining guest confirmation, optional account creation and receipt-scoped management are assigned to G after My bookings because both edit the shared booking embed."
+          "note": "Guest booking and sign-in gaps are built, reviewed and merged into main (PR #398, 15 Dec). A guest link only views or cancels one booking, never logs in. Booking stays switched off.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-055",
@@ -10160,11 +10160,11 @@
             "ffa-booking-062",
             "ffa-booking-061"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             },
             {
@@ -10173,7 +10173,7 @@
               "label": "Slice 2 My bookings draft PR"
             }
           ],
-          "note": "Slice 2 My bookings is built in draft PR #395 from the reviewed #392 base. The Controller verified Ruff, SQLite/PostgreSQL booking tests and the changed browser checks on exact head 6c46498; Chat C’s independent review still gates release. Real Stripe, real-phone and pixel-level board checks were not run.",
+          "note": "My bookings was reviewed, fixed and merged into main (PR #395, 15 Dec). Real Stripe, real-phone and pixel-level board checks were not run.",
           "completed_on": "2026-12-14"
         },
         {
@@ -10198,7 +10198,7 @@
         {
           "id": "ffa-booking-057",
           "name": "Build slice 4: staff sessions",
-          "status": "blocked",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10206,11 +10206,11 @@
             "ffa-booking-061",
             "ffa-booking-064"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             },
             {
@@ -10219,13 +10219,13 @@
               "label": "Staff Sessions draft PR"
             }
           ],
-          "note": "Draft PR #394 built the staff Sessions slice partly, but it was created before the gate and remains held. After the #393 permission fix, it must rebase, run PostgreSQL and receive independent review before acceptance.",
-          "blocked_reason": "Held until #393 has a router-level staff permission floor"
+          "note": "Staff sessions are built, reviewed and merged into main (PR #394, 15 Dec). Several session-type settings are saved but not used yet and are labelled as such.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-058",
           "name": "Build slice 5: staff bookings",
-          "status": "blocked",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10233,21 +10233,26 @@
             "ffa-booking-061",
             "ffa-booking-064"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/400",
+              "label": "Staff Bookings PR (merged)"
             }
           ],
-          "note": "18 screens are packaged. Build after the baseline review gate from #393; may run in parallel with staff slices 4 and 6, limited to slice5-owned files.",
-          "blocked_reason": "Held until #393 has a router-level staff permission floor"
+          "note": "Staff bookings and roster are built, reviewed and merged into main (PR #400, 15 Dec). Recording cash needs the money permission. Check-in tabs, waitlist actions and no-show handling are not built yet.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-059",
           "name": "Build slice 6: staff admin",
-          "status": "blocked",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10255,21 +10260,26 @@
             "ffa-booking-061",
             "ffa-booking-064"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/396",
+              "label": "Staff Admin PR (merged)"
             }
           ],
-          "note": "14 current screens are packaged; superseded discount-code screens are excluded. Build after the baseline review gate from #393; coordinate any migration through the Controller.",
-          "blocked_reason": "Held until #393 has a router-level staff permission floor"
+          "note": "Staff admin is built, reviewed and merged into main (PR #396, 15 Dec). Merges that would lose data are refused; no way to clear an owed balance yet.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-060",
           "name": "Build slice 7: profile and results",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -10277,15 +10287,20 @@
             "ffa-booking-055",
             "ffa-booking-061"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/399",
+              "label": "Slice 7 Results and Players draft PR"
             }
           ],
-          "note": "The complete package has 31 screens across three sizes. D is customer lane position 3 after A and G; reconcile its target files with existing FFA Media pages and PR #381 before building. Three card-art assets remain missing. Pack check 14 Dec: 31 screens, 93 images, all three sizes present; the older 16-screen archive is a subset."
+          "note": "The Results and Players screens are built in draft PR #399 (clean against main). It has not had an independent review and is not merged. An earlier duplicate build on another branch is left alone."
         },
         {
           "id": "ffa-booking-061",
@@ -10320,7 +10335,7 @@
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / baseline gate evidence"
             },
             {
@@ -10339,10 +10354,10 @@
         {
           "id": "ffa-booking-063",
           "name": "Independently review the My bookings draft",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "The Controller verified draft #395 on exact head 6c46498 with Ruff, SQLite/PostgreSQL booking tests and the changed browser checks. Chat C must still independently review the code and screens and report GO or HOLD.",
-          "last_touched": "2026-12-14",
+          "note": "Independent review of My bookings gave GO on the revised head (14 Dec); it merged into main on 15 Dec (PR #395).",
+          "last_touched": "2026-12-15",
           "lane": "Review gate",
           "depends_on": [
             "ffa-booking-055"
@@ -10350,7 +10365,7 @@
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / Control Room handoff"
             },
             {
@@ -10358,15 +10373,16 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/395",
               "label": "Slice 2 My bookings draft PR"
             }
-          ]
+          ],
+          "completed_on": "2026-12-14"
         },
         {
           "id": "ffa-booking-064",
           "name": "Fix and re-review the staff route permission gate",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Add a router-level staff permission floor to the three staff slice routers on #393, prove every booking-session route carries staff permission, then have Chat C confirm before staff slices resume.",
-          "last_touched": "2026-12-14",
+          "note": "The staff route permission floor was added to the shared staff base and confirmed by the independent reviewer (14 Dec); that base is merged into main (PR #393).",
+          "last_touched": "2026-12-15",
           "lane": "Security gate",
           "depends_on": [
             "ffa-booking-062"
@@ -10374,7 +10390,7 @@
           "evidence": [
             {
               "provider": "Google",
-              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / CTRL-006"
             },
             {
@@ -10382,18 +10398,19 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/393",
               "label": "Staff shell draft requiring permission gate"
             }
-          ]
+          ],
+          "completed_on": "2026-12-14"
         },
         {
           "id": "ffa-booking-065",
           "name": "Build slice G: guest booking and sign-in gaps",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-061"
           ],
-          "last_touched": "2026-12-14",
+          "last_touched": "2026-12-15",
           "evidence": [
             {
               "provider": "Google",
@@ -10406,7 +10423,8 @@
               "label": "Slice G draft PR"
             }
           ],
-          "note": "Draft #398 built and tested locally: one-booking guest link, optional account creation, guest-only confirmation, change/cancel page, and guest booking and cancellation emails. Johnson confirmed guest Move to another session stays out and the guest cancellation email is wanted. Awaiting independent review; nothing is merged or live."
+          "note": "Guest booking and sign-in gaps merged into main (PR #398, 15 Dec) after the review findings were fixed and re-reviewed.",
+          "completed_on": "2026-12-15"
         },
         {
           "id": "ffa-booking-066",
@@ -10424,6 +10442,25 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / CTRL-010 and CTRL-013"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-067",
+          "name": "Independently review the Results and Players draft",
+          "status": "todo",
+          "owner": null,
+          "note": "Draft PR #399 needs a separate reviewer chat (fresh eyes, tests run locally, phone checks) before any merge. Merge needs Johnson's approval.",
+          "last_touched": "2026-12-15",
+          "lane": "Review gate",
+          "depends_on": [
+            "ffa-booking-060"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/399",
+              "label": "Slice 7 Results and Players draft PR"
             }
           ]
         }
