@@ -2310,6 +2310,16 @@
         "cards"
       ],
       "snapshot_hash": "bcf43d1cc61bafcbdc7f4376808ecc6909cd2257d036f2b9e51f979019a66b61"
+    },
+    {
+      "id": "claude-20261215-booking-acc001-merged-01",
+      "fingerprint": "fd9fbf0a8f1e15dbc9d0541ba363d976a7f5ad758975b9c138c79d889b89153a",
+      "date": "2026-12-15",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "04017414e347cb0ab8fcd27e807c4e03ad85018516ba1ed8b6f277a23ccd4267"
     }
   ]
 }
