@@ -10494,6 +10494,30 @@
               "label": "PR 402: saved-card change fix"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-070",
+          "name": "Fix test-site setup and test data (group G)",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-068"
+          ],
+          "last_touched": "2026-12-15",
+          "note": "Seed fix for distinct session times is in pull request 408 (not merged yet). Decision: a new Player ID is not findable by friends until the player's card is published with name consent; this is intended, screen wording still to add. Waiting on Johnson to switch on the staff screens on the test site and tidy two test-site items.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/408",
+              "label": "Group G seed fix PR"
+            }
+          ]
         }
       ]
     }
