@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-15",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -5101,8 +5101,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Players screen redesign live in the app · photos and Player ID self-edit live in the app; website embed re-paste pending",
-      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen. On 6 Dec the staff Cards screen was rebuilt as Players: a Needs you list, badge tiles searchable by name or Player ID, and one panel per player for name, nickname, photo, live switch, tier, stat and points corrections, goals in a specific game, sessions, new ID, merge, retire and history. Card photos and Player ID plus booking email change requests are live in the app; the website side needs the embed re-pasted. Joy and Mercy have full access.",
+      "status": "Public Players preview audited on desktop",
+      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen. On 6 Dec the staff Cards screen was rebuilt as Players: a Needs you list, badge tiles searchable by name or Player ID, and one panel per player for name, nickname, photo, live switch, tier, stat and points corrections, goals in a specific game, sessions, new ID, merge, retire and history. Card photos and Player ID plus booking email change requests are live in the app; the website side needs the embed re-pasted. Joy and Mercy have full access. A live desktop review on 15 December verified directory, profile, Results and sample clip navigation. Card-request input sizing and older highlights visibility need follow-up.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -5125,9 +5125,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Re-paste the Players embed on the website and check photo and Change my card at phone and desktop width; decide whether to close the older Edit my card PR (#241), which overlaps the shipped version; write the player guide before the 4 Jan launch.",
+      "next_step": "Fix card-request input sizing and check older clips in All time Highlights. Retest the published embed on a phone, then finish the player guide.",
       "watch": "The Add teams option has not yet been exercised on a real session; the only open recent session had full teams. No real card request or two-claim ask has been submitted yet.",
-      "updated": "06 DEC",
+      "updated": "15 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -7260,6 +7260,43 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "6 Dec handover entry"
+            }
+          ]
+        },
+        {
+          "id": "cards-public-players-desktop-audit",
+          "name": "Audit the live Players page on desktop",
+          "status": "done",
+          "owner": "chatgpt",
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-15",
+          "completed_on": "2026-12-15",
+          "depends_on": [],
+          "note": "Verified directory browsing, profile periods, match history, filters, sample clip playback and the Results handoff. Mobile and valid Player ID actions remain open.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA",
+              "label": "15 Dec live Players audit"
+            }
+          ]
+        },
+        {
+          "id": "cards-public-players-audit-followup",
+          "name": "Fix and retest the public Players preview",
+          "status": "todo",
+          "owner": null,
+          "lane": "Player identity and rewards",
+          "last_touched": "2026-12-15",
+          "depends_on": [
+            "cards-public-players-desktop-audit"
+          ],
+          "note": "Fix card request fields and review the all-time highlights list. Repeat on the published embed at phone width before launch.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA",
+              "label": "15 Dec live Players audit"
             }
           ]
         }
