@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-15",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -10529,6 +10529,28 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/402",
               "label": "PR 402: saved-card change fix"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-070",
+          "name": "Add a test-only role switcher for staff testing",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Built, independently reviewed and passing its checks in pull request 410. Waiting for merge approval, then setup and a check on the test site. Not deployed.",
+          "last_touched": "2026-12-15",
+          "lane": "Build",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/410",
+              "label": "PR 410: test-only role switcher"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 15 Dec group H entry"
             }
           ]
         }
