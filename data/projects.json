@@ -10435,9 +10435,9 @@
         {
           "id": "ffa-booking-066",
           "name": "Apply the confirmed lift availability and refund rules",
-          "status": "todo",
-          "owner": null,
-          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Acceptance on 15 Dec confirmed lifts are still offered on every day. Implement and test before release.",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Offer lifts for Thursday sessions only, not Saturday. Automatic no-driver refunds use a noon same-day cutoff. Thursday-only lift fix is built and in review (ffa-media PR 404, 15 Dec): other days show no lift and members with credit book in one tap again; refund amounts unchanged. Not yet merged or retested on the test site. The noon same-day refund cutoff is still to do.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -10448,6 +10448,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / CTRL-010 and CTRL-013"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/404",
+              "label": "Thursday-only lift fix (PR 404)"
             }
           ]
         },
