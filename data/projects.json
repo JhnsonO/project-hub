@@ -10771,6 +10771,23 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-080",
+          "name": "Review simpler staff app mock-up",
+          "status": "todo",
+          "owner": null,
+          "note": "Mock-up of a simpler staff app: calendar, players and player cards, invoices with payment links and reports, with phone and tablet screens. For review; nothing built.",
+          "last_touched": "2026-12-15",
+          "lane": "Review gate",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
