@@ -5012,7 +5012,9 @@
             }
           ],
           "date_basis": "observed",
-          "date_note": "Library metadata and a full read verified the saved pack on 15 December 2026."
+          "date_note": "Library metadata and a full read verified the saved pack on 15 December 2026.",
+          "start": "2026-12-15",
+          "end": "2026-12-15"
         }
       ],
       "target_asked_on": "2026-10-29"
