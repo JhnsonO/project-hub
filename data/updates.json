@@ -2504,6 +2504,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c11dda357f0ffa353c948e7e63d76143f3520b168cc2b561943d934747add176"
+    },
+    {
+      "id": "claude-20261216-booking-acceptance-retest-hold",
+      "fingerprint": "c9631c33dcb63355008e3d8e38d99ddfba2bdb0e3224b6620415513e81ed20de",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "df4d546b3bd0e90493120734ad81a3bcf8c831f82d8d1e16c996741317663fff"
     }
   ]
 }
