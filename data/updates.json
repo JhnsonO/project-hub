@@ -2440,6 +2440,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "79bfed01371689ff0ab440be176c6bcec0ea33e09c91df72387169d58e991ef4"
+    },
+    {
+      "id": "claude-20261216-ffa-booking-staff-checklist",
+      "fingerprint": "911099c21d6083db347eb076fd1512fddacc18da43d2311b66c6e9e6d050fc52",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "a179e40e570449d3853bd94a089f726e96a301302cd0c57150bd0263a897b3e9"
     }
   ]
 }
