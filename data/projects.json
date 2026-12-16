@@ -9052,8 +9052,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Transfer draft staged · test journey blocked",
-      "summary": "Booking is switched off in production. The next version of the staff app is on the test site and in a draft pull request with checks passing. Two small staff actions are mocked up for approval. Saved-card payments and the new emails still need checking. Not merged; nothing is live for players.",
+      "status": "Transfer checkout and offer verified on test",
+      "summary": "A test-card booking and transfer offer passed on the test site after a player-screen fix. Recipient acceptance and refunds still need verification. Transfer emails remain disabled while launch setup is pending.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Fix the payer Manage and test-login blockers, then rerun the full synthetic single-place transfer, lift refund and FFA cancellation refund before any merge or email enablement.",
+      "next_step": "Sign in as a synthetic recipient, accept the transfer, then verify the add-on refund and the session cancellation refund to the payer.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "16 DEC",
       "target": null,
