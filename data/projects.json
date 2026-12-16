@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test site now sends email; trial click-through under way",
-      "summary": "Booking is switched off in production. The test site now shows the real weekly times, no longer asks a logged-in person for a Player ID, and sends email: the mail server accepted a test login email, with arrival not yet confirmed. Payments there are test mode only. These test changes are on an unmerged branch. The My profile and Settings screens are in a draft pull request awaiting review. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "New staff screens built and in draft review",
+      "summary": "Booking is switched off in production. The new staff screens are built in a draft pull request and were click-tested on phone, tablet and desktop with test data and simulated payments. They are not merged or deployed. Removing a strike and lifting a ban are mocked up and await approval. Real-phone checks, a payment test-mode run, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,9 +9051,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Confirm the test login email arrives, then decide whether every new account gets a Player ID at sign-up.",
-      "watch": "Nothing is live. An account without a player record is still treated as logged out, so Membership links to the shop. Staff cannot yet see card requests, and three emails are written but never sent.",
-      "updated": "15 DEC",
+      "next_step": "Review the draft staff app pull request and approve or change the strike and ban removal mockup.",
+      "watch": "Nothing is live. Merging the staff app would deploy it and run a new database migration. New card and payment-link flows have not been run against the payment provider.",
+      "updated": "16 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -10769,6 +10769,28 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-080",
+          "name": "Review the new staff app draft",
+          "status": "todo",
+          "owner": null,
+          "lane": "Review gate",
+          "depends_on": [],
+          "last_touched": "2026-12-16",
+          "note": "Built and tested in draft PR 413. Not merged or deployed. Strike removal and ban lifting wait for mockup approval.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/413",
+              "label": "PR 413: staff app (draft)"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking tracker / 16 Dec staff app entry"
             }
           ]
         }

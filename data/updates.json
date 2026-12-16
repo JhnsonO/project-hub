@@ -2370,6 +2370,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "7538283c66f8506ffd65f31319b38bb8a8a4cd969e595465e9be14a244500dbe"
+    },
+    {
+      "id": "claude-20261216-ffa-booking-staff-app-413",
+      "fingerprint": "93a06641da9faaf69f6d047dbc8f48a066636b0fc3a7839ac46ccc08a0badb77",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "13c51eb5fa0d1ee0f2a33c1f0f92e76d2c8eaa357f1f618172e3443cf1a04124"
     }
   ]
 }
