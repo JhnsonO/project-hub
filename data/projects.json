@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-16",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson saves a test card and reviews the new mock-ups; then finish the saved-card and email checks on the test site.",
+      "next_step": "Finish the staff app test-site checks, then verify the draft place-transfer changes and review the offer email.",
       "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
       "updated": "16 DEC",
       "target": null,
