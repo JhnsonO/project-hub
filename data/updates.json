@@ -2400,6 +2400,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "0ce5c608a44ba1373b3ddfebf11f5b60f968ed1a7b602836ef6f31566d144480"
+    },
+    {
+      "id": "claude-20261216-ffa-booking-413-payment-links",
+      "fingerprint": "b96df51e6b2c192b89fd62e98d564ef1d2a1d8e17a5855108cbb4e6f22a3950e",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d9790ab9c8703eaed241fa810591aafb04862847e48a8688f3d2771b835d6b2f"
     }
   ]
 }
