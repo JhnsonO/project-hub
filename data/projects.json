@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "New staff screens built and in draft review",
-      "summary": "Booking is switched off in production. The new staff screens are built in a draft pull request and were click-tested on phone, tablet and desktop with test data and simulated payments. They are not merged or deployed. Removing a strike and lifting a ban are mocked up and await approval. Real-phone checks, a payment test-mode run, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "New staff screens in draft review; payment test next",
+      "summary": "Booking is switched off in production. The new staff screens are built in a draft pull request and both automated checks pass. They are not merged or deployed. A payment test in test mode on the test site is still to do, and removing a strike and lifting a ban await mockup approval. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the draft staff app pull request and approve or change the strike and ban removal mockup.",
+      "next_step": "Decide whether to put the staff app branch on the test site for a payment test in test mode.",
       "watch": "Nothing is live. Merging the staff app would deploy it and run a new database migration. New card and payment-link flows have not been run against the payment provider.",
       "updated": "16 DEC",
       "target": null,
@@ -10780,7 +10780,7 @@
           "lane": "Review gate",
           "depends_on": [],
           "last_touched": "2026-12-16",
-          "note": "Built and tested in draft PR 413. Not merged or deployed. Strike removal and ban lifting wait for mockup approval.",
+          "note": "Draft PR 413, both automated checks passing. Not merged or deployed. Payment test in test mode still to run; strike removal and ban lifting wait for mockup approval.",
           "evidence": [
             {
               "provider": "GitHub",
