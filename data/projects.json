@@ -8988,7 +8988,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "New staff screens merged; booking still switched off",
-      "summary": "Booking is switched off in production. The new staff screens and payment links are merged and deployed behind that switch, after a fix for a fine or booking being paid twice, automated tests and an independent review. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "summary": "Booking is switched off in production. The new staff screens and payment links are merged and deployed behind that switch. A draft fix to make the staff screens match the mock-ups is waiting for review. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Run the remaining test-site acceptance checks, including settling a debt after a payment page has been opened.",
+      "next_step": "Review draft PR 416, which makes the staff screens match the mock-ups. Then run the remaining test-site acceptance checks, including settling a debt after a payment page has been opened.",
       "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
       "updated": "16 DEC",
       "target": null,
@@ -10794,6 +10794,28 @@
             }
           ],
           "completed_on": "2026-12-16"
+        },
+        {
+          "id": "ffa-booking-081",
+          "name": "Review the staff screens mock-up fix",
+          "status": "todo",
+          "owner": null,
+          "lane": "Review gate",
+          "depends_on": [],
+          "last_touched": "2026-12-16",
+          "note": "Draft PR 416, front end only. Automated click-through passed at phone, tablet and desktop sizes. Not checked on a physical device. Not merged.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/416",
+              "label": "PR 416: staff screens match mock-ups (draft)"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
