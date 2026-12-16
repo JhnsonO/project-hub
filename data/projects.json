@@ -10969,7 +10969,7 @@
       },
       "tasks": [
         {
-          "id": "hmcts-001",
+          "id": "hmcts-legal-officer-001",
           "name": "Confirm the two HMCTS application targets",
           "status": "done",
           "owner": "chatgpt",
@@ -10987,7 +10987,7 @@
           ]
         },
         {
-          "id": "hmcts-002",
+          "id": "hmcts-legal-officer-002",
           "name": "Finalise the shared Making Effective Decisions example",
           "status": "doing",
           "owner": "chatgpt",
@@ -10995,7 +10995,7 @@
           "last_touched": "2026-12-16",
           "lane": "Evidence",
           "depends_on": [
-            "hmcts-001"
+            "hmcts-legal-officer-001"
           ],
           "evidence": [
             {
@@ -11006,7 +11006,7 @@
           ]
         },
         {
-          "id": "hmcts-003",
+          "id": "hmcts-legal-officer-003",
           "name": "Tailor and submit vacancy 25220",
           "status": "todo",
           "owner": null,
@@ -11018,7 +11018,7 @@
           "date_basis": "planned",
           "date_note": "Johnson stated the vacancy closes on 31 December 2026.",
           "depends_on": [
-            "hmcts-002"
+            "hmcts-legal-officer-002"
           ],
           "evidence": [
             {
@@ -11029,7 +11029,7 @@
           ]
         },
         {
-          "id": "hmcts-004",
+          "id": "hmcts-legal-officer-004",
           "name": "Tailor and submit vacancy 25170",
           "status": "todo",
           "owner": null,
@@ -11041,7 +11041,7 @@
           "date_basis": "planned",
           "date_note": "Johnson stated the vacancy closes on 4 January 2027.",
           "depends_on": [
-            "hmcts-002"
+            "hmcts-legal-officer-002"
           ],
           "evidence": [
             {
