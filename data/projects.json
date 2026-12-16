@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-16",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9052,8 +9052,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Single-place transfer and refunds verified on test",
-      "summary": "The single-place transfer passed on the test site from card checkout through recipient acceptance and session cancellation. The add-on and cancellation refunds went back to the original test payment. Transfer offer emails remain disabled.",
+      "status": "Staff app in review; a few checks left",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Set up and verify transfer-email delivery before launch and complete the remaining staff app release checks.",
+      "next_step": "Johnson checks the three test emails and saves a test card; then finish the saved-card checks.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "16 DEC",
       "target": null,
