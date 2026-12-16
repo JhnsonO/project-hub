@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "New staff screens in draft review; payment test next",
-      "summary": "Booking is switched off in production. The new staff screens are built in a draft pull request and both automated checks pass. They are not merged or deployed. A payment test in test mode on the test site is still to do, and removing a strike and lifting a ban await mockup approval. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "New staff screens in draft review; payment links to fix",
+      "summary": "Booking is switched off in production. The new staff screens are in a draft pull request, not merged. They were run on the test site in payment test mode: card payments, saved-card charges, memberships, late-fine charges and a refund worked; payment links did not and need a fix. The test site has been restored. Removing a strike and lifting a ban await mockup approval. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Decide whether to put the staff app branch on the test site for a payment test in test mode.",
+      "next_step": "Fix payment links on the staff app branch, then re-test them in test mode.",
       "watch": "Nothing is live. Merging the staff app would deploy it and run a new database migration. New card and payment-link flows have not been run against the payment provider.",
       "updated": "16 DEC",
       "target": null,
@@ -10780,7 +10780,7 @@
           "lane": "Review gate",
           "depends_on": [],
           "last_touched": "2026-12-16",
-          "note": "Draft PR 413, both automated checks passing. Not merged or deployed. Payment test in test mode still to run; strike removal and ban lifting wait for mockup approval.",
+          "note": "Draft PR 413. Payment test run in test mode on the test site: all passed except payment links, which need a fix. Not merged. Strike removal and ban lifting wait for mockup approval.",
           "evidence": [
             {
               "provider": "GitHub",
