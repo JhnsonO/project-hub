@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-16",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -3971,7 +3971,7 @@
       "name": "AI Workflow & Shared Context",
       "mono": "AI",
       "group": "Personal",
-      "status": "Control centre architecture ready · implementation next",
+      "status": "Repository audit complete · staged cleanup open",
       "summary": "Private AI development control centre architecture and handover recorded. The existing read-only public hub remains unchanged; a separate operational workspace will support module ownership, evidence, handovers and review coordination. Existing shared-context work remains open.",
       "milestones": [
         {
@@ -3995,8 +3995,8 @@
           "status": "todo"
         }
       ],
-      "next_step": "Verify private workspace access and scaffold the fixture-mode control centre before integrating real engineering data.",
-      "updated": "09 DEC",
+      "next_step": "Start the private containment review of ffa-automations and map deployments and dependencies before changing visibility or archiving anything.",
+      "updated": "16 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/4/views/2"
@@ -4738,6 +4738,23 @@
               "label": "Control centre architecture and roadmap"
             }
           ]
+        },
+        {
+          "id": "ai-036",
+          "name": "Restructure GitHub repositories and runner policy",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "A read-only audit covered 16 owned repositories and defined the target structure: private FFA platform, private production automation, private OEV R&D and project-hub as the public directory. Routine scanners should run on Vultr with GitHub-hosted execution as outage fallback. No visibility, archive, rename, transfer or deployment change is yet claimed.",
+          "last_touched": "2026-12-15",
+          "lane": "Repository governance",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1hR0JQ8eOJ34bScs8tp2H3B8yCvpH2FLiNX_bgXa1YNY/edit",
+              "label": "15 December repository audit handover"
+            }
+          ]
         }
       ],
       "target_asked_on": "2026-10-23",
@@ -4748,7 +4765,7 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "Air-freight supplier pack prepared · image review open",
+      "status": "Merch priority · quote and proofs pack ready",
       "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff.",
       "milestones": [
         {
@@ -4768,9 +4785,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Replace or approve the blurred visual-pack images, read back the final air-freight specifications and quantities, then submit the approved pack for supplier quote and confirmation.",
+      "next_step": "Review the unresolved garment measurements, colours, artwork and placement proofs, then send the pack for supplier quotation.",
       "watch": "The freight split and supplier pack are prepared, but supplier submission, quote approval, payment, production and fulfilment are not verified. Customer and order details remain in the protected source.",
-      "updated": "11 DEC",
+      "updated": "16 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -4821,8 +4838,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "The shipment was split between air and truck freight. The air-freight pack now exists; blurred images and final specifications still need review before supplier handoff.",
-          "last_touched": "2026-12-11",
+          "note": "Merchandise is this week's main priority. The air-freight quote/proofs pack is ready; garment measurements, colour confirmation and artwork/placement proofs still need review before supplier handoff.",
+          "last_touched": "2026-12-15",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -4974,6 +4991,28 @@
           ],
           "date_basis": "observed",
           "date_note": "Library metadata verified both PDFs were created on 11 December 2026."
+        },
+        {
+          "id": "merch-air-quote-proofs",
+          "name": "Prepare the air-freight quote and proofs pack",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "A four-page quote-and-proofs pack covering 15 air-freight items/sets was saved and read back. It requests itemised costs, packed weight, terms, delivery estimates, measurements, colour confirmation and artwork/placement proofs. Supplier submission, approval, payment, production and dispatch are not claimed.",
+          "last_touched": "2026-12-15",
+          "completed_on": "2026-12-15",
+          "lane": "Restock",
+          "depends_on": [
+            "merch-air-freight-pack"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "15 December merch quote/proofs handover"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Library metadata and a full read verified the saved pack on 15 December 2026."
         }
       ],
       "target_asked_on": "2026-10-29"
@@ -5101,7 +5140,7 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Public Players preview audited on desktop",
+      "status": "Players v2 preview built · PR and device review open",
       "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen. On 6 Dec the staff Cards screen was rebuilt as Players: a Needs you list, badge tiles searchable by name or Player ID, and one panel per player for name, nickname, photo, live switch, tier, stat and points corrections, goals in a specific game, sessions, new ID, merge, retire and history. Card photos and Player ID plus booking email change requests are live in the app; the website side needs the embed re-pasted. Joy and Mercy have full access. A live desktop review on 15 December verified directory, profile, Results and sample clip navigation. Card-request input sizing and older highlights visibility need follow-up.",
       "milestones": [
         {
@@ -5125,9 +5164,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Fix card-request input sizing and check older clips in All time Highlights. Retest the published embed on a phone, then finish the player guide.",
-      "watch": "The Add teams option has not yet been exercised on a real session; the only open recent session had full teams. No real card request or two-claim ask has been submitted yet.",
-      "updated": "15 DEC",
+      "next_step": "Open and review the Players v2 PR, deploy its backend only after approval, then check signed-out, phone and tablet paths before deciding whether to replace the live /players block.",
+      "watch": "The live /players page is unchanged. The preview still needs independent review, backend deployment and device acceptance; several existing card-launch decisions remain open.",
+      "updated": "16 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -7299,6 +7338,30 @@
               "label": "15 Dec live Players audit"
             }
           ]
+        },
+        {
+          "id": "cards-players-facelift-v2",
+          "name": "Build and review the Players v2 facelift",
+          "status": "doing",
+          "owner": "claude",
+          "note": "A separate unlinked /players-v2 preview and branch include the Tier Points contract fix, refreshed layout, quick view and per-camera match links. The live /players page is unchanged. Open: PR, backend deploy, signed-out and phone/tablet checks, remaining Highlights/claim styling and approval before any live replacement.",
+          "last_touched": "2026-12-15",
+          "lane": "Player identity and rewards",
+          "depends_on": [
+            "cards-public-players-desktop-audit"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "15 December Players v2 build handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/tree/claude/players-facelift-v2",
+              "label": "Players v2 branch"
+            }
+          ]
         }
       ]
     },
@@ -8987,7 +9050,7 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Staff app on the test site; in review",
+      "status": "Transfer draft staged · test journey blocked",
       "summary": "Booking is switched off in production. The next version of the staff app is on the test site and in a draft pull request with checks passing. Two small staff actions are mocked up for approval. Saved-card payments and the new emails still need checking. Not merged; nothing is live for players.",
       "milestones": [
         {
@@ -9051,8 +9114,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson saves a test card and reviews the new mock-ups; then finish the saved-card and email checks on the test site.",
-      "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
+      "next_step": "Fix the payer Manage and test-login blockers, then rerun the full synthetic single-place transfer, lift refund and FFA cancellation refund before any merge or email enablement.",
+      "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "16 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10817,6 +10880,174 @@
             }
           ],
           "completed_on": "2026-12-16"
+        },
+        {
+          "id": "ffa-booking-082",
+          "name": "Verify single-place transfers on the test site",
+          "status": "blocked",
+          "owner": "chatgpt",
+          "note": "Draft PR 417 is staged on the Railway test site and current-head CI passed. Single-place transfers only; dormant checklist_extra is discarded and offer emails remain off. A £8.49 Stripe test checkout with a £3.50 lift succeeded, but the payer Manage screen then hit a JavaScript error and a later test-login blocker stopped the full transfer, extra-refund and FFA-cancellation journey.",
+          "last_touched": "2026-12-16",
+          "lane": "Acceptance",
+          "depends_on": [
+            "ffa-booking-081"
+          ],
+          "blocked_reason": "Payer Manage JavaScript error and test-login blocker prevented end-to-end acceptance.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "16 December transfer test handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/417",
+              "label": "Draft PR 417"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-083",
+          "name": "Run the joined Booking and Player Cards system review",
+          "status": "todo",
+          "owner": null,
+          "note": "After the current build, follow one test player through booking, staff check-in, Results and loyalty. Confirm the shared identity and roster model, Player ID hand-offs, status labels and recovery paths. No date is set.",
+          "last_touched": "2026-12-15",
+          "lane": "Acceptance",
+          "depends_on": [
+            "ffa-booking-077"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "15 December cross-platform review decision"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hmcts-legal-officer",
+      "name": "HMCTS Legal Officer Applications",
+      "mono": "HL",
+      "group": "Personal",
+      "status": "Two applications planned · evidence drafting",
+      "summary": "Johnson decided to apply for both HMCTS HEO Legal Officer vacancies 25220 and 25170. A shared Making Effective Decisions example is being developed from an information-rights review; each application still needs advert-specific tailoring and submission.",
+      "milestones": [
+        {
+          "name": "Confirm both application targets",
+          "status": "done"
+        },
+        {
+          "name": "Finalise shared behaviour evidence",
+          "status": "doing"
+        },
+        {
+          "name": "Tailor and submit vacancy 25220",
+          "status": "todo"
+        },
+        {
+          "name": "Tailor and submit vacancy 25170",
+          "status": "todo"
+        }
+      ],
+      "next_step": "Verify each advert's requirements and word limits, then finalise the shared Making Effective Decisions example and tailor vacancy 25220 first.",
+      "watch": "No application submission is claimed. The underlying ICO review remains open, so the evidence must not imply a final ICO outcome.",
+      "updated": "16 DEC",
+      "target": "2026-12-31",
+      "questions": [],
+      "workspace": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
+      },
+      "roadmap": {
+        "provider": "Google",
+        "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
+      },
+      "tasks": [
+        {
+          "id": "hmcts-001",
+          "name": "Confirm the two HMCTS application targets",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Johnson accepted applying for vacancies 25220 and 25170.",
+          "last_touched": "2026-12-16",
+          "completed_on": "2026-12-16",
+          "lane": "Scope",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "HMCTS applications board and handover"
+            }
+          ]
+        },
+        {
+          "id": "hmcts-002",
+          "name": "Finalise the shared Making Effective Decisions example",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "Refine the drafted ICO-review example so the decision, evidence, consultation and outcome are accurate and do not overstate the open review.",
+          "last_touched": "2026-12-16",
+          "lane": "Evidence",
+          "depends_on": [
+            "hmcts-001"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "HMCTS applications board and handover"
+            }
+          ]
+        },
+        {
+          "id": "hmcts-003",
+          "name": "Tailor and submit vacancy 25220",
+          "status": "todo",
+          "owner": null,
+          "note": "Verify the advert requirements, tailor the evidence and retain submission confirmation.",
+          "last_touched": "2026-12-16",
+          "lane": "Application",
+          "start": "2026-12-16",
+          "end": "2026-12-31",
+          "date_basis": "planned",
+          "date_note": "Johnson stated the vacancy closes on 31 December 2026.",
+          "depends_on": [
+            "hmcts-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "HMCTS applications board and handover"
+            }
+          ]
+        },
+        {
+          "id": "hmcts-004",
+          "name": "Tailor and submit vacancy 25170",
+          "status": "todo",
+          "owner": null,
+          "note": "Verify the advert requirements, tailor the evidence and retain submission confirmation.",
+          "last_touched": "2026-12-16",
+          "lane": "Application",
+          "start": "2026-12-16",
+          "end": "2027-01-04",
+          "date_basis": "planned",
+          "date_note": "Johnson stated the vacancy closes on 4 January 2027.",
+          "depends_on": [
+            "hmcts-002"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit",
+              "label": "HMCTS applications board and handover"
+            }
+          ]
         }
       ]
     }
