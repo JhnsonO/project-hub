@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "New staff screens merged; booking still switched off",
-      "summary": "Booking is switched off in production. The new staff screens, now matching the mock-ups, and payment links are merged and deployed behind that switch. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "Staff app on the test site; a few checks left",
+      "summary": "Booking is switched off in production. The next version of the staff app is on the test site and most of its screen checklist passes. Saved-card payments and the new emails still need checking. Not merged; nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Look over the staff screens on a phone. Then run the remaining test-site acceptance checks, including settling a debt after a payment page has been opened.",
+      "next_step": "Finish the saved-card and email checks on the test site, then Johnson decides whether to merge.",
       "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
       "updated": "16 DEC",
       "target": null,
