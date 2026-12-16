@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson checks the three test emails and saves a test card; then finish the saved-card checks.",
+      "next_step": "Johnson confirms the test site email setting; then run the on-site retest of the acceptance fixes and the saved-card checks.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "16 DEC",
       "target": null,
@@ -10924,6 +10924,24 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "15 December cross-platform review decision"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-084",
+          "name": "Retest the seven acceptance fixes on the test site",
+          "status": "blocked",
+          "owner": "claude",
+          "lane": "Acceptance",
+          "depends_on": [],
+          "last_touched": "2026-12-16",
+          "note": "The fixes are deployed to the test site and their automated tests were run locally. The on-site checks have not been run; nothing newly marked verified.",
+          "blocked_reason": "Waiting for the test site email setting to be changed before testing.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "16 December retest handover"
             }
           ]
         }
