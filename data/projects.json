@@ -10894,7 +10894,7 @@
           "depends_on": [
             "ffa-booking-081"
           ],
-          "blocked_reason": "Payer Manage JavaScript error and test-login blocker prevented end-to-end acceptance.",
+          "blocked_reason": "Payer Manage and test-login blockers stop end-to-end acceptance.",
           "evidence": [
             {
               "provider": "Google",
