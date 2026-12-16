@@ -2390,6 +2390,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1c76371bae936d8d47a14e635a38cfdc11c0f4bbe12bcadf11c63ab489aa4dec"
+    },
+    {
+      "id": "claude-20261216-ffa-booking-413-payment-test",
+      "fingerprint": "834bf8b4c7101b119d2f911d06e6e20c58552550cf174d90037f5137391f436c",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "0ce5c608a44ba1373b3ddfebf11f5b60f968ed1a7b602836ef6f31566d144480"
     }
   ]
 }
