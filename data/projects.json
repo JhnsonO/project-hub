@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "New staff screens in draft review; payment links fixed and tested",
-      "summary": "Booking is switched off in production. The new staff screens are in a draft pull request, not merged. Payment links and staff refunds were fixed and re-tested on the test site in payment test mode, including paying through each kind of link. Removing a strike and lifting a ban await mockup approval. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
+      "status": "New staff screens merged; booking still switched off",
+      "summary": "Booking is switched off in production. The new staff screens and payment links are merged and deployed behind that switch, after a fix for a fine or booking being paid twice, automated tests and an independent review. Real-phone checks, the Acuity parallel run and the switch are still to do. Nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,8 +9051,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson reviews the staff app draft and decides whether to merge.",
-      "watch": "Nothing is live. Merging the staff app would deploy it and run a new database migration. Check the production payment webhook setup before launch.",
+      "next_step": "Run the remaining test-site acceptance checks, including settling a debt after a payment page has been opened.",
+      "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
       "updated": "16 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10775,24 +10775,25 @@
         {
           "id": "ffa-booking-080",
           "name": "Review the new staff app draft",
-          "status": "todo",
-          "owner": null,
+          "status": "done",
+          "owner": "claude",
           "lane": "Review gate",
           "depends_on": [],
           "last_touched": "2026-12-16",
-          "note": "Draft PR 413. Payment test run in test mode on the test site: all passed except payment links, which need a fix. Not merged. Strike removal and ban lifting wait for mockup approval.",
+          "note": "Reviewed, fixed and merged 16 Dec (PR 413, including PR 415). Database migration applied and the production deploy succeeded. Booking stays switched off. The latest payment fix has automated tests but has not been re-run on the test site.",
           "evidence": [
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/413",
-              "label": "PR 413: staff app (draft)"
+              "label": "PR 413: staff app (merged)"
             },
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking tracker / 16 Dec staff app entry"
             }
-          ]
+          ],
+          "completed_on": "2026-12-16"
         }
       ]
     }
