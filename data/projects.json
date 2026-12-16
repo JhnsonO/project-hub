@@ -8987,8 +8987,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Staff app on the test site; a few checks left",
-      "summary": "Booking is switched off in production. The next version of the staff app is on the test site and most of its screen checklist passes. Saved-card payments and the new emails still need checking. Not merged; nothing is live for players.",
+      "status": "Staff app on the test site; in review",
+      "summary": "Booking is switched off in production. The next version of the staff app is on the test site and in a draft pull request with checks passing. Two small staff actions are mocked up for approval. Saved-card payments and the new emails still need checking. Not merged; nothing is live for players.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9051,7 +9051,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Finish the saved-card and email checks on the test site, then Johnson decides whether to merge.",
+      "next_step": "Johnson saves a test card and reviews the new mock-ups; then finish the saved-card and email checks on the test site.",
       "watch": "Nothing is live for players. Check the production payment webhook setup and re-test the latest payment fix in payment test mode before launch.",
       "updated": "16 DEC",
       "target": null,

@@ -2450,6 +2450,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "a179e40e570449d3853bd94a089f726e96a301302cd0c57150bd0263a897b3e9"
+    },
+    {
+      "id": "ffa-booking-20261216-review-fixes",
+      "fingerprint": "54358112d40583ee7e60b5a710769321df72c60749d415ef4598215b4f5d0ae4",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "21fb6fb9da13095f6dd213bf9c210b4e756e6ae116acae30e898e23fd87ec349"
     }
   ]
 }
