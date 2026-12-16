@@ -2494,6 +2494,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "ea54d16849b5f2cff2c293bc1ebc6223eaeffbc3e20f98c963dea2eda3a08dc6"
+    },
+    {
+      "id": "ffa-booking-20261216-lift-emails",
+      "fingerprint": "d38f2efa9364007b81704327fd8ca4b1668458e4b732bb4c8d2959439f3f476d",
+      "date": "2026-12-16",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "c11dda357f0ffa353c948e7e63d76143f3520b168cc2b561943d934747add176"
     }
   ]
 }
