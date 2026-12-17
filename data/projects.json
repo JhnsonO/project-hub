@@ -10984,7 +10984,7 @@
           "name": "Build staff Memberships screens",
           "status": "done",
           "owner": "claude",
-          "note": "Screens built and tested locally against sample data in the new backend's response format, in a draft pull request. Review fixes applied 17 Dec. One backend check, re-review and a connected test are still to do. Not merged or deployed.",
+          "note": "Screens built and tested locally against sample data in the new backend's response format, in a draft pull request. Review fixes applied 17 Dec. Re-review and a connected test are still to do. Not merged or deployed.",
           "last_touched": "2026-12-17",
           "completed_on": "2026-12-17",
           "lane": "Build",
