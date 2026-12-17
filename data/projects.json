@@ -9052,7 +9052,7 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Retest fixes ready for review",
+      "status": "Card on file waiting for sign-off",
       "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed.",
       "milestones": [
         {
@@ -9116,8 +9116,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Approve a test-site deploy of draft PR 426, then retest the fixes there.",
-      "watch": "Nothing is live for players. The fixes for the recurring-booking and membership-refund problems are tested locally only and are not merged or deployed.",
+      "next_step": "Sign off the staff and account screen mockups and the terms and privacy wording for card on file.",
+      "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
