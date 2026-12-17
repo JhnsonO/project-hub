@@ -10984,7 +10984,7 @@
           "name": "Build staff Memberships screens",
           "status": "done",
           "owner": "claude",
-          "note": "Approved screens built for phone, tablet and desktop in a draft pull request. Browser tests pass locally against sample data. Not yet run against the new backend; not merged or deployed.",
+          "note": "Screens built and tested locally against sample data in the new backend's response format, in a draft pull request. Review fixes applied 17 Dec. One backend check, re-review and a connected test are still to do. Not merged or deployed.",
           "last_touched": "2026-12-17",
           "completed_on": "2026-12-17",
           "lane": "Build",
