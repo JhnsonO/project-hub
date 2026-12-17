@@ -2664,6 +2664,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "406fc8a1a2ddfa9c3e11886f223287091f382f98b120447d1b05024443003662"
+    },
+    {
+      "id": "chatgpt-20261217-booking-staff-memberships-backend",
+      "fingerprint": "3cfb9647dcfbd503938bff951ed8e56871ba56803466e47fd56ed1af77c95e3f",
+      "date": "2026-12-17",
+      "editor": "chatgpt",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "1c163213607399e8482d0dc036d2fb5930e8aa316e9f23c613521bf7bf6e5d5b"
     }
   ]
 }
