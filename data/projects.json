@@ -9116,8 +9116,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Finish review of the staff Memberships backend, review the screens when submitted, and sign off the outstanding card on file screen and wording.",
-      "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
+      "next_step": "Review the card on file screens and wording, then retest on the test site in payment test mode; finish review of the staff Memberships work.",
+      "watch": "Nothing is live for players. Card on file, including its staff and account screens, is built and tested locally in a draft pull request. It has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
