@@ -2584,6 +2584,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "dfb26f9a828d2d184eda48b4898070506f1c3fddc84ad53664db639c01155b33"
+    },
+    {
+      "id": "claude-20261217-booking-chat-d-bookings",
+      "fingerprint": "d3e93a152fe38500ac893f8f14d2b13559fb0b3d0da4e4aeef7b7dd00f20cd94",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "675fea33bcecc6dc073df78465131bcbe55800935200c8dc30f73d1b729ae59f"
     }
   ]
 }
