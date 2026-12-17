@@ -2604,6 +2604,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "456f2c489a2e51462e243983372ceca946c1d87180849704db430a6693a04921"
+    },
+    {
+      "id": "claude-20261217-booking-all-merged-01",
+      "fingerprint": "fdff90d4a97204e36618a1b4cca238ff42aadd854e608ce01b02ae1d135d64b6",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "46bb7a08345d30371c9d8ff308781ba99e2d707d2fb941d045148fc212738578"
     }
   ]
 }
