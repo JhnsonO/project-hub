@@ -9053,7 +9053,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Staff app in review; a few checks left",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Asking for the player's name at sign-up is built and in a draft pull request, awaiting review and merge. Then run an independent retest on the test site.",
+      "next_step": "Two draft pull requests to review: asking for the player's name at sign-up, and the new Membership page with self-serve cancel and refund. Decide when a membership plan change takes effect. Then run an independent retest on the test site.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "17 DEC",
       "target": null,
