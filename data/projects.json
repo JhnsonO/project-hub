@@ -9052,8 +9052,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Card on file waiting for sign-off",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The redesigned staff Memberships screens are built and tested locally against sample data, in a draft pull request; not yet connected to the new backend, merged or deployed.",
+      "status": "Staff Memberships redesign in review",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). A first combined review found fixes needed in both before end-to-end testing. Not merged or deployed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Sign off the staff and account screen mockups and the terms and privacy wording for card on file, and review the staff Memberships page redesign.",
+      "next_step": "Apply the review fixes to both staff Memberships pull requests, then connect them and test in payment test mode. Card on file sign-offs are still outstanding.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
