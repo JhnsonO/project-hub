@@ -9053,7 +9053,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Staff Memberships redesign in review",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). A first combined review found fixes needed in both before end-to-end testing. Not merged or deployed.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). A first combined review found fixes needed in both before end-to-end testing. Not merged or deployed. The staff Invoices screens are redesigned and tested locally in a draft pull request; not merged or deployed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -10989,6 +10989,24 @@
           "completed_on": "2026-12-17",
           "lane": "Build",
           "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-088",
+          "name": "Build staff Invoices screens",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [],
+          "last_touched": "2026-12-17",
+          "completed_on": "2026-12-17",
+          "note": "Screens built to the approved mockups and tested locally at phone, tablet and desktop, in a draft pull request. Connected test with the backend and payment test mode still to do. Not merged or deployed.",
           "evidence": [
             {
               "provider": "Google",

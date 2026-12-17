@@ -2704,6 +2704,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "6366e2c4b96527aba166e45b5dd08e180a982bda9c864b2aa897e9b5508fbaae"
+    },
+    {
+      "id": "claude-20261217-ffa-booking-invoices-screens-01",
+      "fingerprint": "aa3386a5d7f9d1160014078f629e9503fb9d26c7a9b332170d1f5d459f4f67d6",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "0ef58e0ac5c879b6394ad15e8f9ab60b9f63c97c90afa5cf17da23ed65e79a33"
     }
   ]
 }
