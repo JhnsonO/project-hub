@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-17",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -9052,8 +9052,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Staff Memberships connected; payment test run next",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed. The staff Invoices redesign, including send again and cancel for payment links, passed a full run in Stripe test mode on the test site (pay, cancel, send again with no real email, overdue link, late fine link). Its pull requests are merged into the booking feature branch only; nothing is on main or in production.",
+      "status": "Staff Memberships rebased with Invoices",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed. The staff Invoices redesign, including send again and cancel for payment links, passed a full run in Stripe test mode on the test site (pay, cancel, send again with no real email, overdue link, late fine link). Its pull requests are merged into the booking feature branch only; nothing is on main or in production. Memberships is now rebased onto the Invoices feature branch with the paired backend and a date-test fix; the draft retains both screens. Booking regression tests passed; final staff browser rechecks are underway. No test-site or production deployment.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Run the staff Memberships tests in payment test mode on the test site, and mock up the staff downgrade choice for review. Card on file sign-offs are still outstanding.",
+      "next_step": "Finish staff browser regression checks on the rebuilt draft, then seek approval for the Memberships payment-test run on the test site. Card-on-file wording sign-offs and the staff downgrade screen remain outstanding.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
@@ -10984,7 +10984,7 @@
           "name": "Build staff Memberships screens",
           "status": "done",
           "owner": "claude",
-          "note": "Screens built and tested locally against sample data in the new backend's response format, in a draft pull request. Review fixes applied 17 Dec. Re-review and a connected test are still to do. Not merged or deployed.",
+          "note": "Screens built and tested locally against sample data in the new backend's response format, in a draft pull request. Review fixes applied 17 Dec. Re-review and a connected test are still to do. Not merged or deployed. Rebasing the screens with the invoice feature branch and paired backend is complete; final regression and test-mode acceptance are separate.",
           "last_touched": "2026-12-17",
           "completed_on": "2026-12-17",
           "lane": "Build",
@@ -10994,6 +10994,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/429",
+              "label": "Memberships and Invoices integration draft"
             }
           ]
         },
@@ -11011,6 +11016,31 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/434",
               "label": "Invoices actions pull request"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-089",
+          "name": "Rebase and verify staff Memberships with Invoices",
+          "status": "doing",
+          "owner": "chatgpt",
+          "lane": "Acceptance",
+          "depends_on": [
+            "ffa-booking-087",
+            "ffa-booking-088"
+          ],
+          "last_touched": "2026-12-17",
+          "note": "Rebase complete; both screens retained and paired membership backend included. Automated SQLite booking regression passed. Browser date-fixture fix made; final phone, tablet and desktop reruns remain in progress. Draft only; no deployment.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "17 December Booking tracker"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/429",
+              "label": "Rebased Memberships draft"
             }
           ]
         }
