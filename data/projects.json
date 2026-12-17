@@ -9053,7 +9053,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Card on file waiting for sign-off",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. A redesign of the staff Memberships page is mocked up for phone, tablet and desktop and is waiting for review; nothing built.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The redesigned staff Memberships screens are built and tested locally against sample data, in a draft pull request; not yet connected to the new backend, merged or deployed.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -10976,6 +10976,24 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/426",
               "label": "Retest fixes draft PR"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-087",
+          "name": "Build staff Memberships screens",
+          "status": "done",
+          "owner": "claude",
+          "note": "Approved screens built for phone, tablet and desktop in a draft pull request. Browser tests pass locally against sample data. Not yet run against the new backend; not merged or deployed.",
+          "last_touched": "2026-12-17",
+          "completed_on": "2026-12-17",
+          "lane": "Build",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
             }
           ]
         }
