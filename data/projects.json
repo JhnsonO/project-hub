@@ -9053,7 +9053,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Staff Memberships connected; payment test run next",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed. The staff Invoices redesign, including send again and cancel for payment links, passed a full run in Stripe test mode on the test site (pay, cancel, send again with no real email, overdue link, late fine link). Its pull requests are merged into the booking feature branch only; nothing is on main or in production.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -10994,6 +10994,23 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-088",
+          "name": "Test the staff Invoices redesign in payment test mode",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Acceptance",
+          "depends_on": [],
+          "last_touched": "2026-12-17",
+          "note": "Ran in Stripe test mode on the test site with the combined code: 48 of 48 checks passed. Test site put back afterwards. Merged into the booking feature branch only; not on main or in production.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/434",
+              "label": "Invoices actions pull request"
             }
           ]
         }

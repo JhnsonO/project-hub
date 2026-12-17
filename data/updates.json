@@ -2764,6 +2764,16 @@
         "cards"
       ],
       "snapshot_hash": "92b2ded8551889d4275ecd4b97983792f79c9d2281368ad6eba800bacdb10a26"
+    },
+    {
+      "id": "claude-20261217-ffa-booking-invoices-test-pass-02",
+      "fingerprint": "7d6122b8885f2c72884f3ab4bc18681ff8cd670636e5ca614b33dc97be614bf4",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "854101131b2a03b2eb88b0bf517f4a15754cfa65c6da2289134eca151af005f6"
     }
   ]
 }
