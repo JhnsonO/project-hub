@@ -2777,13 +2777,13 @@
     },
     {
       "id": "chatgpt-20261217-booking-memberships-rebase-01",
-      "fingerprint": "c5709f58ac4534e08c309174b616960fa06a42ae95d55c56a6b6db20574f09da",
+      "fingerprint": "e445a53b4e95620231b8be3463a1037a17cbc7bea21831c6f7f02b88e18d25d2",
       "date": "2026-12-17",
       "editor": "chatgpt",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "2aa3f5b9c7aa2a65a314ce78e74188dbb74e6d51511db26229683972bdbaa79f"
+      "snapshot_hash": "cd813b0c061090f6b57a3eb3ae45e5c1443b5be7cea6b897465379912e296245"
     }
   ]
 }
