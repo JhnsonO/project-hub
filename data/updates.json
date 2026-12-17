@@ -2574,6 +2574,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "fe4841cbee2f3784a305385195005b1a3dddfe29b3558f59a10844946277acd4"
+    },
+    {
+      "id": "claude-20261217-booking-chat-e-membership",
+      "fingerprint": "dd42987713544ec2e88a49bd70464922582c21b7249c8ee9a9bf01616e17fa67",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "dfb26f9a828d2d184eda48b4898070506f1c3fddc84ad53664db639c01155b33"
     }
   ]
 }
