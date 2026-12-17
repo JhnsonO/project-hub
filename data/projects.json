@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson reviews four booking UX mockups; then build the approved changes and the logged fixes.",
+      "next_step": "Booking UX mockups approved. Build the approved changes and logged fixes in grouped waves, then run an independent retest.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "17 DEC",
       "target": null,
