@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "First wave of booking fixes is built and reviewed in draft. Johnson approves the merge; then build the bookings and membership screens and run an independent retest.",
+      "next_step": "First wave of booking fixes is merged on a holding branch, not deployed. Next: sign-up screen, the bookings and membership screens, then an independent retest with test emails switched off.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "17 DEC",
       "target": null,
