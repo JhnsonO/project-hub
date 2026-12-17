@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-17",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -9053,7 +9053,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Staff Memberships redesign in review",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). A first combined review found fixes needed in both before end-to-end testing. Not merged or deployed.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). A first combined review found fixes needed in both before end-to-end testing. Not merged or deployed. The staff Invoices backend is in draft review, with invoice details and payment-link actions verified locally.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Apply the review fixes to both staff Memberships pull requests, then connect them and test in payment test mode. Card on file sign-offs are still outstanding.",
+      "next_step": "Apply the review fixes to both staff Memberships pull requests, then connect them and test in payment test mode. Card on file sign-offs are still outstanding. Review the staff Invoices drafts together before test-site verification.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
@@ -10996,6 +10996,16 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-invoices-backend",
+          "name": "Review staff Invoices backend",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "Invoice details, resend and cancellation are built in separate drafts and tested locally. Screen integration and payment test-mode acceptance are pending.",
+          "last_touched": "2026-12-17",
+          "lane": "Build",
+          "depends_on": []
         }
       ]
     },
