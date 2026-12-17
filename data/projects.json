@@ -9052,7 +9052,7 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Test-site retest found fixes needed",
+      "status": "Retest fixes ready for review",
       "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed.",
       "milestones": [
         {
@@ -9116,8 +9116,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Independent retest on the test site is done. Next: fix skip/reinstate, saved-card recurring set-up and a few recurring-booking issues, then retest.",
-      "watch": "Nothing is live for players. Purchase and refund work in test mode. Skipping a recurring week and setting up a saved-card recurring booking are broken on the test site.",
+      "next_step": "Approve a test-site deploy of draft PR 426, then retest the fixes there.",
+      "watch": "Nothing is live for players. The fixes for the recurring-booking and membership-refund problems are tested locally only and are not merged or deployed.",
       "updated": "17 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -10959,6 +10959,23 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/425",
               "label": "Sessions and My bookings draft PR"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-086",
+          "name": "Fix the problems found in the 17 Dec test-site retest",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [],
+          "last_touched": "2026-12-17",
+          "note": "Recurring-booking fixes, membership-refund handling and checkout screen changes are built and tested locally in draft PR 426. Not merged or deployed; test site, Postgres and real-device checks remain.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/426",
+              "label": "Retest fixes draft PR"
             }
           ]
         }
