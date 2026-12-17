@@ -2724,6 +2724,16 @@
         "cards"
       ],
       "snapshot_hash": "5948bfe495a83d02f08448a2225695d6f53834ac1f7478f929d1078332760cda"
+    },
+    {
+      "id": "claude-20261217-cards-players-mockup-02",
+      "fingerprint": "a5bb0ba20f81b242eb427ff66d88b4e909b3e8df58a50834b1f145280960e7fb",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "6697a8a6752f5900ee4de7fffee9e1eb1120716a00c0fd0562f82d5b41a13895"
     }
   ]
 }
