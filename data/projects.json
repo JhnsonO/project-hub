@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -9116,9 +9116,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Johnson confirms the test site email setting; then run the on-site retest of the acceptance fixes and the saved-card checks.",
+      "next_step": "Johnson reviews four booking UX mockups; then build the approved changes and the logged fixes.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
-      "updated": "16 DEC",
+      "updated": "17 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],

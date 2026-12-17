@@ -2514,6 +2514,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "df4d546b3bd0e90493120734ad81a3bcf8c831f82d8d1e16c996741317663fff"
+    },
+    {
+      "id": "claude-20261217-booking-ux-mockups",
+      "fingerprint": "c7333fb56549ad14656ceddc2a92c0cccc2894c0d8a7af16409a910b4d873cbb",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "777eb22d4fe6177aa87026e19c8cff4b79eb22da98410e7773316d7498ca9529"
     }
   ]
 }
