@@ -2714,6 +2714,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "8959fea7f283db55cf3074432087f69bfb5bfb9ff19a43ef43ded6160b6fbca8"
+    },
+    {
+      "id": "claude-20261217-cards-players-mockup-01",
+      "fingerprint": "5d1be259f0d173d32324fee90306800cfc90ac7106f1e564714d526fce74f2d4",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "5948bfe495a83d02f08448a2225695d6f53834ac1f7478f929d1078332760cda"
     }
   ]
 }
