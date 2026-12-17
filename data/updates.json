@@ -2634,6 +2634,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "ebeff912a3ad435bfb71d72fd7ef29cf872bae59bd27ec13ba4697de7652c930"
+    },
+    {
+      "id": "claude-20261217-booking-chat-f-fixes-01",
+      "fingerprint": "59d96bb0e38f3f802145ec23fbd5dcf272186c9f9c43dd20177caaf6b6dedd33",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "52a84df124b5a86c3af64826a1a54e2f42c0552443dd074f1f18eba848b65af2"
     }
   ]
 }
