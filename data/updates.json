@@ -2674,6 +2674,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "2b84a815ab8335dfadc6be6e30ae63ac23f188c6c1ee22a5d13f48708a95df0d"
+    },
+    {
+      "id": "claude-20261217-booking-card-screens-01",
+      "fingerprint": "47f96030f2a1ac56a3e8b8f133defa0e0fea158e1f69b20e0fd689e429fd6aff",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9dd94ca549a404ff01091ee5978f1abf58510043da70fb5afa0c1324b8bdfa11"
     }
   ]
 }
