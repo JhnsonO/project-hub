@@ -9116,7 +9116,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Booking fixes plus the new bookings and membership screens are merged on a holding branch, not deployed. Next: merge the sign-up screen, switch test emails off, then deploy to the test site and run an independent retest.",
+      "next_step": "Booking fixes, the new bookings and membership screens and the sign-up screen are all merged on a holding branch, not deployed. Next: switch test emails off, deploy to the test site and run an independent retest.",
       "watch": "Nothing is live for players. Draft PR 417 is open and unmerged; transfer email sending is off. The full test payment/refund journey has not completed.",
       "updated": "17 DEC",
       "target": null,
