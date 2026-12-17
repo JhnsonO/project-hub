@@ -2534,6 +2534,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1c9c8029c814a08b8c59ed3fdd2bffe253354feacf60684a253b015642058c99"
+    },
+    {
+      "id": "claude-20261217-booking-accounts-access",
+      "fingerprint": "b36565b69c05bfe0c3f736cff728f3aa523710961af011aa4db857ab0e05347a",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3dff730f62079302d12749a6bc59a709e197c7c12a9364d9636b3075053b2741"
     }
   ]
 }
