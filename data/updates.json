@@ -2664,6 +2664,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "406fc8a1a2ddfa9c3e11886f223287091f382f98b120447d1b05024443003662"
+    },
+    {
+      "id": "claude-20261217-booking-memberships-controller-01",
+      "fingerprint": "e41df644cf6cf17aa4fe2c6e09d80e4d5aeeec57044bf82a8acc77d721a589f6",
+      "date": "2026-12-17",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "2b84a815ab8335dfadc6be6e30ae63ac23f188c6c1ee22a5d13f48708a95df0d"
     }
   ]
 }
