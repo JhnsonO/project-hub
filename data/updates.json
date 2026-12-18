@@ -2846,6 +2846,16 @@
         "cards"
       ],
       "snapshot_hash": "78be29ee387bfd03d6d5462f02281f09de1e34920f51a9f57ea7ff71af63dc76"
+    },
+    {
+      "id": "chatgpt-20261218-players-preview-real-data-01",
+      "fingerprint": "75107e7cb77378b50b6202f001ee7df95ebb8cb69d5678a7e3fea140c8689b7a",
+      "date": "2026-12-18",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "5b2b6bec3b5d51c4a2470c83e0fd223b06d42e4d7ab4e8d79c90f31fec7a528b"
     }
   ]
 }
