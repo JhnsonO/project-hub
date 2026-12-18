@@ -2796,6 +2796,16 @@
         "merch"
       ],
       "snapshot_hash": "68d73a031454d954ff3f917f17578f62a4fe0ec83d00d0fc679bfb58592c814d"
+    },
+    {
+      "id": "claude-20261218-players-build-package-01",
+      "fingerprint": "d6bad2c01fac7bec08412773b8fcae00aa09ac2a3f9bdedb58a05e768bc19974",
+      "date": "2026-12-18",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "4ae247156321891ab7a89c9368e0aa1fb6188a9dd1f8c9baadfe79ee830c5fe0"
     }
   ]
 }
