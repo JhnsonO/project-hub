@@ -2806,6 +2806,16 @@
         "cards"
       ],
       "snapshot_hash": "4ae247156321891ab7a89c9368e0aa1fb6188a9dd1f8c9baadfe79ee830c5fe0"
+    },
+    {
+      "id": "claude-20261218-players-build-decisions-02",
+      "fingerprint": "fd63f45a0f84725c54a5731931e08eba3cb92ea4f409a5ae8d3311e1c4146081",
+      "date": "2026-12-18",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "c0717515c3993974bcfc37290f95c23fbebbd3adc896d3d1e096185be8e315aa"
     }
   ]
 }
