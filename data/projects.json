@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-18",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9099,7 +9099,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Staff Memberships rebased; regression checks passed",
-      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed. The staff Invoices redesign, including send again and cancel for payment links, passed a full run in Stripe test mode on the test site (pay, cancel, send again with no real email, overdue link, late fine link). Its pull requests are merged into the booking feature branch only; nothing is on main or in production. Memberships is now rebased onto the Invoices feature branch with the paired backend and a date-test fix; the draft retains both screens. Booking and staff browser regression tests passed at all three screen sizes. No test-site or production deployment.",
+      "summary": "Booking is switched off in production. The next version of the staff app is in draft pull requests, including two newly approved staff actions. The warning, strike and ban emails have been test-sent. Saved-card checks are still to do. Not merged; nothing is live for players. A new Membership page with a 14-day cancel and refund is built and tested locally, in a draft pull request; not merged or deployed. New Sessions and My bookings screens (calendar view, per-week skip and move) are built and tested locally, in a draft pull request; not merged or deployed. The staff Memberships redesign is built in two draft pull requests (screens and backend). They are connected in one draft pull request and tested locally on phone and desktop without payments. Staff downgrades still need a screen. End-to-end testing in payment test mode is next. Not merged or deployed. The staff Invoices redesign, including send again and cancel for payment links, passed a full run in Stripe test mode on the test site (pay, cancel, send again with no real email, overdue link, late fine link). Its pull requests are merged into the booking feature branch only; nothing is on main or in production. Memberships is now rebased onto the Invoices feature branch with the paired backend and a date-test fix; the draft retains both screens. Booking and staff browser regression tests passed at all three screen sizes. No test-site or production deployment. The player account area mock-up (Players chip menu, My profile, Bookings, Claim a goal, Membership, Account, Log in) is approved on phone, tablet and desktop; not built, nothing live.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9164,7 +9164,7 @@
       ],
       "next_step": "Seek approval for the Memberships payment-test run on the test site. Card-on-file wording sign-offs and the staff downgrade screen remain outstanding.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
-      "updated": "17 DEC",
+      "updated": "18 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -11095,6 +11095,24 @@
             }
           ],
           "completed_on": "2026-12-17"
+        },
+        {
+          "id": "ffa-booking-090",
+          "name": "Mock up and approve the player account area and Players chip",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Design",
+          "depends_on": [],
+          "last_touched": "2026-12-18",
+          "completed_on": "2026-12-18",
+          "note": "Approved 18 Dec on phone, tablet and desktop: one dark style and tab row across Players and account pages, Log in for logged-out players, centred log-in screens, reworded lift options. Not built. Lift wording in the code must change with the screen; two pop-up confirmations in the built app still need inline versions.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "18 December Booking tracker"
+            }
+          ]
         }
       ]
     },
