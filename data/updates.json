@@ -2866,6 +2866,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "8af54db5eda6af6df7646a7317f0bbfdd088a42002420434e67a3ea4ca58fb2e"
+    },
+    {
+      "id": "claude-20261218-account-area-mockup-02",
+      "fingerprint": "eb5ed2b737cf808af7f8d30ea7ec7a294032e965c9a0323ea306ebefc079ee50",
+      "date": "2026-12-18",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "7efa70e0d2ffcc704b96bfbf2dfadc05156628116268149f0485c1faa0778793"
     }
   ]
 }
