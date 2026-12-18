@@ -2856,6 +2856,16 @@
         "cards"
       ],
       "snapshot_hash": "5b2b6bec3b5d51c4a2470c83e0fd223b06d42e4d7ab4e8d79c90f31fec7a528b"
+    },
+    {
+      "id": "claude-20261218-account-area-mockup-01",
+      "fingerprint": "e48e0c83fff0b5836e795f8a077976bba24cbf79d1d0edfa90b9ed8d5980021f",
+      "date": "2026-12-18",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "8af54db5eda6af6df7646a7317f0bbfdd088a42002420434e67a3ea4ca58fb2e"
     }
   ]
 }
