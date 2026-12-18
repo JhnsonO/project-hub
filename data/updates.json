@@ -2826,6 +2826,16 @@
         "cards"
       ],
       "snapshot_hash": "d58109d7d29132d0531745491c558d45f1f84d18debf5497d3113a9104fa9a85"
+    },
+    {
+      "id": "chatgpt-20261218-players-preview-ui-02",
+      "fingerprint": "b18918ba9b847f2729f237a20e0b2aab9cf31245c0badf251fb2d581b6a3f21e",
+      "date": "2026-12-18",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "c0b20bf807091f5b0d28e94d714d7b8c09272012ffdff7826d8e7316067526d1"
     }
   ]
 }
