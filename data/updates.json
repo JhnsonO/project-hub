@@ -2968,6 +2968,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "fc584cbc446526cb4ef93d8993fd766a2978e70169d8d5da81b7ac913b2b958d"
+    },
+    {
+      "id": "claude-20261219-booking-wiring-01",
+      "fingerprint": "9c47fbb3cd2289738fe92a16886df7ce4da17ad1c55f82869507307c876bfcbb",
+      "date": "2026-12-19",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "99a6759585972c641107a6d42d77de8b4425127d4c769705c8da21542222f2f7"
     }
   ]
 }
