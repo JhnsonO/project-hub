@@ -2981,13 +2981,13 @@
     },
     {
       "id": "claude-20261219-booking-main-merge-01",
-      "fingerprint": "b33da431b550415607ce31a72176f77792f12be797663f33eef7dbfe629fa573",
+      "fingerprint": "9ed4b7eec2493b4658d105553ff237c1b7511ec4b0cf97dd173d5da22474bc2c",
       "date": "2026-12-19",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "57622940c2cb147db0fc6011927f15e6c57ba6e9b6185595c3e3508dff2d50ff"
+      "snapshot_hash": "2de347373525a58beb175b1d57b3a7597b7584933a2e3da6669648d3203e70de"
     }
   ]
 }
