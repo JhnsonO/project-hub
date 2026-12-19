@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-18",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-19",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9164,7 +9164,7 @@
       ],
       "next_step": "Complete staging password and magic-link redemption, existing-player and guest checkout journeys, and device review. Review the test-only Google sign-in and account experience with Johnson before any application merge or production release. Membership payment testing, card-on-file wording and the staff downgrade screen also remain open.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
-      "updated": "18 DEC",
+      "updated": "19 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -11159,6 +11159,43 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "18 December Booking tracker"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-093",
+          "name": "Audit booking pages for layout breaks on small phones and large text",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Acceptance",
+          "depends_on": [],
+          "last_touched": "2026-12-19",
+          "completed_on": "2026-12-19",
+          "note": "Read-only audit of the signed-in test booking page and the Players preview at narrow widths and large text. Found clipped tab rows, titles breaking mid-word, wrapped session rows and sideways page scroll on small phones. Nothing changed on the site; fixes are a separate task.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "19 December Booking tracker"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-094",
+          "name": "Fix layout breaks with shared responsive rules and re-run the audit",
+          "status": "todo",
+          "owner": "chatgpt",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-093"
+          ],
+          "last_touched": "2026-12-19",
+          "note": "Fix once through shared rules (flexible columns, scrolling tab row, titles that scale, one-line labels, hide test sessions) instead of screen by screen. Visible changes need a mock-up approved first; the audit is the acceptance check.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "19 December Booking tracker"
             }
           ]
         }
