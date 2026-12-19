@@ -2978,6 +2978,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "99a6759585972c641107a6d42d77de8b4425127d4c769705c8da21542222f2f7"
+    },
+    {
+      "id": "claude-20261219-booking-main-merge-01",
+      "fingerprint": "9ed4b7eec2493b4658d105553ff237c1b7511ec4b0cf97dd173d5da22474bc2c",
+      "date": "2026-12-19",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "2de347373525a58beb175b1d57b3a7597b7584933a2e3da6669648d3203e70de"
     }
   ]
 }
