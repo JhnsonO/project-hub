@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-19",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -9098,8 +9098,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Combined player account and authentication draft · CI running",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review.",
+      "status": "Player accounts production rollout authorised · setup pending",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9162,8 +9162,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Check the Bookings tab on the live app and on real devices (admin), then guest checkout, existing-player acceptance and the hybrid pilot gates; Johnson reviews the staff-app wiring mock-up before further build.",
-      "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
+      "next_step": "Configure production account hostname, backup, Google OAuth and real email provider; enable account-only feature flag after checks and confirm real existing-player linking. Continue existing booking/device and hybrid pilot acceptance separately.",
+      "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "19 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -11123,13 +11123,13 @@
           "depends_on": [
             "ffa-booking-090"
           ],
-          "last_touched": "2026-12-18",
-          "note": "Full CI: 2,619 passed, 167 skipped; focused 175 SQLite and 150 PostgreSQL passed. Test web/worker deployed successfully after fresh database backup. Real Google sign-in established an authenticated test account; password recovery and magic-link requests confirmed. Full link redemption, password login, guest and existing-player/device acceptance remain open. No application merge or production release.",
+          "last_touched": "2026-12-19",
+          "note": "Authentication code is merged in #444; current main CI green. Real Google test login worked. Account-only production release authorised but not activated: dedicated hostname, provider configuration, backup, full link redemption and existing-player acceptance remain pending.",
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/442",
-              "label": "Combined player account and authentication draft"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/444",
+              "label": "Merged account and authentication integration"
             },
             {
               "provider": "Google",
@@ -11144,16 +11144,16 @@
           "status": "doing",
           "owner": "chatgpt",
           "lane": "Build",
-          "last_touched": "2026-12-18",
+          "last_touched": "2026-12-19",
           "depends_on": [
             "ffa-booking-090"
           ],
-          "note": "Combined draft #442 passed full CI and deployed to test environment only. Authentication screen and new account onboarding worked with real Google sign-in; full approved account-area/device, payment and existing-player acceptance remain open. No application merge or production release.",
+          "note": "Account area merged in #444; staging new-account flow worked. Production player access remains disabled; existing-player linking, final device and account-area acceptance pending.",
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/pull/442",
-              "label": "Combined player account and authentication draft"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/444",
+              "label": "Merged account and authentication integration"
             },
             {
               "provider": "Google",
