@@ -9099,7 +9099,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Combined player account and authentication draft · CI running",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop; on phone its bottom bar overlaps the app bar and is to be fixed; tablet is unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9162,7 +9162,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Fix the phone overlap on the Bookings screen, then real-device, guest checkout and existing-player checks; Johnson reviews the staff-app wiring mock-up before further build.",
+      "next_step": "Check the Bookings tab on the live app and on real devices (admin), then guest checkout, existing-player acceptance and the hybrid pilot gates; Johnson reviews the staff-app wiring mock-up before further build.",
       "watch": "Nothing is live for players. Card on file is built and tested locally in a draft pull request; its screens are not built and it has not been tried against the payment provider in test mode. Not merged or deployed.",
       "updated": "19 DEC",
       "target": null,
@@ -11172,7 +11172,7 @@
             "ffa-booking-092"
           ],
           "last_touched": "2026-12-19",
-          "note": "Bookings entry (#445) and the consolidated booking work (#444) merged to main; live services redeployed with booking off by flags. Test site shows Bookings on phone and desktop; phone bottom-bar overlap to fix; tablet unchecked. Wiring mock-up awaits review.",
+          "note": "Bookings entry (#445), consolidated booking work (#444), the phone frame fix (#447) and a membership refund test fix (#448) are merged to main; live services redeployed with booking off by flags. Test site shows Bookings on phone and desktop; tablet and live app unchecked. Wiring mock-up awaits review.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -11188,6 +11188,16 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "19 December Booking tracker"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/447",
+              "label": "Bookings phone frame fix"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/448",
+              "label": "Membership refund test fix"
             }
           ]
         }
