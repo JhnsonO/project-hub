@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-19",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-20",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -29,9 +29,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Reconcile November fixtures against individual standings.",
+      "next_step": "Get the go-ahead for facelift step B and build its pages unlinked for review.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "30 NOV",
+      "updated": "20 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -667,6 +667,62 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit",
               "label": "23 November MNL standings reconciliation"
+            }
+          ]
+        },
+        {
+          "id": "web-032",
+          "name": "Facelift step A: header contrast and one H1 per page",
+          "status": "done",
+          "owner": null,
+          "note": "Tournament header text and cart contrast fixed (now 18.9:1); Home, Midlands Cup and Ecclesia each have one H1. Checked at desktop and phone widths; real phone not checked.",
+          "last_touched": "2026-12-20",
+          "lane": "Facelift",
+          "completed_on": "2026-12-20",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift build handover"
+            }
+          ]
+        },
+        {
+          "id": "web-033",
+          "name": "Facelift step B: header, home, tournaments, memberships and shop pages",
+          "status": "todo",
+          "owner": null,
+          "note": "Build each page unlinked for review; replace live pages only after approval.",
+          "last_touched": "2026-12-20",
+          "lane": "Facelift",
+          "depends_on": [
+            "web-032"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift build handover"
+            }
+          ]
+        },
+        {
+          "id": "web-034",
+          "name": "Facelift step C: booking embed restyle",
+          "status": "todo",
+          "owner": null,
+          "note": "Book buttons stay on Acuity until the new booking system is switched on.",
+          "last_touched": "2026-12-20",
+          "lane": "Facelift",
+          "depends_on": [
+            "web-033"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift build handover"
             }
           ]
         }

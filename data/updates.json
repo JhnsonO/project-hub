@@ -3008,6 +3008,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "df30c3ff8e01e85e8f89b76c0e91eaad9cfc0da3b684d434b1120aadac48e675"
+    },
+    {
+      "id": "claude-20261220-web-facelift-step-a",
+      "fingerprint": "4da17d0917cf691c5d553c972266f4943a5d602cf530e79d65dad80974c8eff1",
+      "date": "2026-12-20",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "e938553c758d59fafd68be9ff0aacb6d768061ca3846414ae412aa358e3bca60"
     }
   ]
 }
