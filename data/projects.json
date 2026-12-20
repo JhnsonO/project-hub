@@ -710,9 +710,9 @@
         {
           "id": "web-034",
           "name": "Facelift step C: booking embed restyle",
-          "status": "todo",
+          "status": "doing",
           "owner": null,
-          "note": "Book buttons stay on Acuity until the new booking system is switched on.",
+          "note": "Built on draft PR #466: session list in the board design, books through Acuity while the new booking feed is off. Members see 1 SESSION. Awaiting Johnson review on an unlinked page.",
           "last_touched": "2026-12-20",
           "lane": "Facelift",
           "depends_on": [
@@ -723,6 +723,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
               "label": "Facelift build handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/466",
+              "label": "Draft PR #466"
             }
           ]
         }
