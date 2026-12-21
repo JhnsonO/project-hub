@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-21",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -3099,8 +3099,9 @@
           "last_touched": "2026-12-21",
           "id": "media-website-css-dec21",
           "name": "Apply the website layout fixes",
-          "status": "todo",
-          "note": "Fixes prepared; not yet applied to the live website."
+          "status": "done",
+          "note": "Live on the website. Checked in emulated browsers, not yet on real devices.",
+          "completed_on": "2026-12-21"
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
