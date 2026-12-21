@@ -10396,10 +10396,10 @@
         {
           "id": "ffa-booking-043",
           "name": "Link new bookings to match team sheets and player cards",
-          "status": "todo",
-          "note": "Needed before the old booking system is switched off. Test only until approved.",
-          "last_touched": "2026-12-13",
-          "lane": "Design",
+          "status": "doing",
+          "note": "First part built as a draft on 21 Dec and switched off: new bookings fill the player list for each filmed session, alongside the old system. Not merged or live. Loyalty points and video start times still need moving over before the old booking system is switched off.",
+          "last_touched": "2026-12-21",
+          "lane": "Build",
           "depends_on": [
             "ffa-booking-047"
           ],
@@ -10408,8 +10408,14 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/507",
+              "label": "Draft PR #507"
             }
-          ]
+          ],
+          "owner": "claude"
         },
         {
           "owner": "claude",
