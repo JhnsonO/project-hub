@@ -3078,6 +3078,16 @@
         "media"
       ],
       "snapshot_hash": "6db4d68ade1ada1c5e084465feaa8ea3fd4bc3a1e7448162483315eb289ca515"
+    },
+    {
+      "id": "claude-20261221-video-storage-01",
+      "fingerprint": "45bc4115b2d89fb7a39436d0442510f23bf7defbd948499f28ce421a65d2429b",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "75ddc95c071f11aa0978d5deff01fb0b19738d4af80980604e1b2e436c75706d"
     }
   ]
 }
