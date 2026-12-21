@@ -3138,6 +3138,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "43ad72a88dca663f53f16de0ba53ca3b32c410a4753982c1d742ae25d093acb2"
+    },
+    {
+      "id": "claude-20261221-booking-wave3-live",
+      "fingerprint": "b6b188b8f855a434960618664964ce7801316646c990b7a4153b0d125fbddf0b",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d8a46bd399467f31e57e05baefc2fdeabe75c7eef5fa54377f418914b1512ec9"
     }
   ]
 }
