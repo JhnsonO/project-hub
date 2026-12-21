@@ -3060,14 +3060,44 @@
       "snapshot_hash": "55f57ce0f23f745a4fe919d98a6c85daa57d0875e5a16874c2957a0dd98b7a3e"
     },
     {
-      "id": "claude-20261221-booking-wave2-finish",
-      "fingerprint": "40a91d36454261405446285e48d063b06614a5a8fd294cdbd67d7a2f03bd1175",
+      "id": "claude-20261221-media-ci-minutes-01",
+      "fingerprint": "6339214e96641e563f4e206e0b606f5c2a1e6c8fa19e5ce58307b2305b122c59",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "50600a4a993f1694b8758e4b1d1ff950afad676560713aa01b446ebac0947bef"
+    },
+    {
+      "id": "claude-20261221-media-railway-wait-ci-01",
+      "fingerprint": "aafa456739f59cdc8315506e14e08d54bc6b88a648da3ea7f5801c01620e10b3",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "6db4d68ade1ada1c5e084465feaa8ea3fd4bc3a1e7448162483315eb289ca515"
+    },
+    {
+      "id": "claude-20261221-video-storage-01",
+      "fingerprint": "45bc4115b2d89fb7a39436d0442510f23bf7defbd948499f28ce421a65d2429b",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "75ddc95c071f11aa0978d5deff01fb0b19738d4af80980604e1b2e436c75706d"
+    },
+    {
+      "id": "claude-20261221-booking-wave2-live",
+      "fingerprint": "5a74925b4e48c8245506e0584cfc96feda65f72d8647ed6a14a6f59d9a4517cb",
       "date": "2026-12-21",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "721a8ad726359232b4466d5089f4793c7081dde3d676492fcbc3cdbc352f92cc"
+      "snapshot_hash": "f123728690831fd7f49680e559cd8690615ec69091b74dd4d9e1e97cc7f043aa"
     }
   ]
 }

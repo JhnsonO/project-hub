@@ -777,7 +777,7 @@
       ],
       "next_step": "Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "13 DEC",
+      "updated": "21 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2907,6 +2907,126 @@
           "completed_on": "2026-12-13",
           "start": "2026-12-13",
           "end": "2026-12-13"
+        },
+        {
+          "id": "media-ci-minutes-dec21",
+          "name": "Cut GitHub test minutes",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Merged 21 December. Tests run in parallel and no longer repeat, so the two main test jobs on a finished change take about 12 minutes instead of about 24. No tests were removed.",
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/485",
+              "label": "ffa-media PR #485"
+            }
+          ]
+        },
+        {
+          "id": "media-railway-wait-ci-dec21",
+          "name": "Make Railway wait for tests before going live",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Switched on 21 December for the live web, old web and worker services. Changes that fail tests now stay off the live app. Still to see: the next code change waiting, then going live.",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/487",
+              "label": "ffa-media PR #487"
+            }
+          ]
+        },
+        {
+          "id": "media-goal-bin-reason-dec21",
+          "name": "Ask why when a goal clip is binned",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Clip review",
+          "depends_on": [],
+          "note": "Live 21 December. Binning a goal clip asks if it was a real goal, not a goal, or the same goal clipped twice, and the score follows the answer. Tests and reviews passed; not yet used on a real clip.",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/482",
+              "label": "ffa-media PR #482"
+            }
+          ]
+        },
+        {
+          "id": "media-video-pipeline-dec21",
+          "name": "Fix the video queue, leftover files and sound matching",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Live 21 December. Interrupted clip jobs recover, unused files are cleared and sound matching handles one full match at a time.",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/476",
+              "label": "ffa-media PR #476"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/477",
+              "label": "ffa-media PR #477"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/479",
+              "label": "ffa-media PR #479"
+            }
+          ]
+        },
+        {
+          "id": "media-retention-30d-dec21",
+          "name": "Delete stored full matches after 30 days",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Switched on 21 December with Johnson’s approval. The first run cleared 10 recordings (255 GB) with no errors; 39 more are due, up to 10 a day. YouTube videos and cut clips are not touched. Still to see: the remaining runs and a first re-fetch.",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/478",
+              "label": "ffa-media PR #478"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/480",
+              "label": "ffa-media PR #480"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/483",
+              "label": "ffa-media PR #483"
+            }
+          ]
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
@@ -9160,7 +9280,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Two Wave 2 pull requests (waitlist and repeats, memberships) followed on 21 Dec; four more (moves and credit, capacity and Acuity, a 1pm refund cut-off, and waitlist, repeat and free-place rules) are built, tested together and reviewed as drafts, not merged. Player booking stays switched off and Acuity is unchanged.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Player booking stays switched off and Acuity is unchanged.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9223,7 +9343,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the membership and booking mock-ups, then decide on merging the four Wave 2 drafts (#468, #471, #473, #474 in that order; merges go live automatically). Then build the approved screens and start Wave 3. Player accounts setup and hybrid pilot acceptance continue separately.",
+      "next_step": "Review and merge the refund fix for paid moves when FFA cancels a session. Review the membership and booking mock-ups, build the approved screens, then start Wave 3. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "21 DEC",
       "target": null,
@@ -11310,14 +11430,14 @@
         {
           "id": "ffa-booking-095",
           "name": "Booking fix Wave 2: moves and credit, waitlist and repeats, memberships, Acuity parallel run",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-094"
           ],
           "last_touched": "2026-12-21",
-          "note": "Merged 21 Dec: waitlist and repeats, memberships. Built and reviewed as drafts, not merged: moves and credit, capacity and Acuity, 1pm refund cut-off, waitlist, repeat and free-place rules. Combined test run passed. Merge decision and mock-up review are with Johnson. Wave 3 follows.",
+          "note": "All merged on 21 Dec and live: waitlist and repeats, memberships, moves and credit, capacity and Acuity, 1pm refund cut-off, and waitlist group, repeat and free-place rules. Each was reviewed and passed tests on Postgres. Player booking stays off. Browser checks are not done.",
           "evidence": [
             {
               "provider": "Google",
@@ -11342,22 +11462,42 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/468",
-              "label": "Capacity and Acuity (draft)"
+              "label": "Capacity and Acuity"
             },
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/471",
-              "label": "Moves and credit (draft)"
+              "label": "Moves and credit"
             },
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/473",
-              "label": "1pm refund cut-off (draft)"
+              "label": "1pm refund cut-off"
             },
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/474",
-              "label": "Waitlist, repeats and free places (draft)"
+              "label": "Waitlist, repeats and free places"
+            }
+          ],
+          "completed_on": "2026-12-21"
+        },
+        {
+          "id": "ffa-booking-096",
+          "name": "Refund the full amount of a paid move when FFA cancels",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-095"
+          ],
+          "last_touched": "2026-12-21",
+          "note": "Found in review before launch, with player booking off. Fix built and in review; merge needs Johnson's approval.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "21 December Booking tracker"
             }
           ]
         }
