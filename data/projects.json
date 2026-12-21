@@ -3005,7 +3005,7 @@
           "owner": "claude",
           "lane": "Operations",
           "depends_on": [],
-          "note": "Switched on 21 December with Johnson’s approval. The first run cleared 10 recordings (255 GB) with no errors; 39 more are due, up to 10 a day. YouTube videos and cut clips are not touched. Still to see: the remaining runs and a first re-fetch.",
+          "note": "Switched on 21 December with Johnson’s approval. All 49 approved recordings and 43 older leftovers were cleared the same day (about 1.5 TB) with no errors. New recordings now go at 30 days, up to 10 a day. YouTube videos and cut clips are not touched. Still to see: a first re-fetch.",
           "start": null,
           "end": null,
           "completed_on": null,
