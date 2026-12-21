@@ -3038,6 +3038,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "4c3993daba9126e6102549881373a5dd4b911cd7a2330b0c9db649a318a6b89a"
+    },
+    {
+      "id": "claude-20261221-booking-wave2-merges",
+      "fingerprint": "f729b6705323e5406de289a605eae6ac60ed34cfa90be3e94ae282347e720e64",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "a89a61172c005e483eb647252770a0c9addd20e10401cf6065d5c29b779025f8"
     }
   ]
 }
