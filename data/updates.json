@@ -3108,6 +3108,16 @@
         "media"
       ],
       "snapshot_hash": "9addc5c4e17ce1a2dee7d4745b0fb3c85c8c0e471e3bb2ab65ea3226988eeadc"
+    },
+    {
+      "id": "claude-20261221-ffa-media-clip-rules",
+      "fingerprint": "290114e17b8c9d23f7531510bdef29798e7041dc2729eec9687478b073da2b8f",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "e73fc059cc34877949f3e27088ce07151d66b188c25324c3d35f4a0cf6575883"
     }
   ]
 }

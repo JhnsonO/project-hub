@@ -3027,17 +3027,48 @@
               "label": "ffa-media PR #483"
             }
           ]
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-gopro-restore-test-dec21",
+          "name": "Test pulling a full match back from GoPro",
+          "status": "done",
+          "completed_on": "2026-12-21",
+          "note": "Passed: every part of one match downloaded from GoPro, matched the stored size and length, and played. The stored copy was not deleted."
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-clip-rules-dec21",
+          "name": "Shrink clips at 30 days and clear other clips at 60",
+          "status": "doing",
+          "note": "Built and tested, switched off and not merged. Waiting for Johnson to approve the picture comparison and the deletion list. Goals and assists are kept."
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-gopro-chapters",
+          "name": "Let the app restore long recordings from GoPro",
+          "status": "todo",
+          "note": "Long recordings come back from GoPro in parts, which the app cannot yet join by itself."
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
       "target_asked_on": "2026-10-23",
-      "questions": [
-        {
-          "id": "clip-retention",
-          "text": "Keep goal clips past 21 days for the 2027 player cards?",
-          "asked_on": "2026-11-14"
-        }
-      ]
+      "questions": []
     },
     {
       "id": "auto",
