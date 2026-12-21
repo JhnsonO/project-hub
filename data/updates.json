@@ -3048,6 +3048,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "a89a61172c005e483eb647252770a0c9addd20e10401cf6065d5c29b779025f8"
+    },
+    {
+      "id": "claude-20261221-booking-refund-fix",
+      "fingerprint": "80929012f8474eacfc1ea52a6e6bad0c3fe540ecea8b62e047e5e30ece769398",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "55f57ce0f23f745a4fe919d98a6c85daa57d0875e5a16874c2957a0dd98b7a3e"
     }
   ]
 }
