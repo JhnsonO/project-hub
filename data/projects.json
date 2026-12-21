@@ -9160,7 +9160,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Two Wave 2 pull requests (waitlist and repeats, memberships) followed on 21 Dec; two more (moves and credit, capacity and Acuity) are still being fixed. Player booking stays switched off and Acuity is unchanged.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Two Wave 2 pull requests (waitlist and repeats, memberships) followed on 21 Dec; four more (moves and credit, capacity and Acuity, a 1pm refund cut-off, and waitlist, repeat and free-place rules) are built, tested together and reviewed as drafts, not merged. Player booking stays switched off and Acuity is unchanged.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9223,7 +9223,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Choose when to deploy the Wave 1 fixes (re-paste the booking embed and set the proxy header first), then start Wave 2. Configure production account hostname, backup, Google OAuth and real email provider; enable account-only feature flag after checks and confirm real existing-player linking. Continue existing booking/device and hybrid pilot acceptance separately.",
+      "next_step": "Review the membership and booking mock-ups, then decide on merging the four Wave 2 drafts (#468, #471, #473, #474 in that order; merges go live automatically). Then build the approved screens and start Wave 3. Player accounts setup and hybrid pilot acceptance continue separately.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "21 DEC",
       "target": null,
@@ -11317,7 +11317,7 @@
             "ffa-booking-094"
           ],
           "last_touched": "2026-12-21",
-          "note": "Merged 21 Dec: waitlist and repeats, memberships. Still being fixed: moves and credit, capacity and Acuity. The main Wave 1 follow-up, a staff refund fix, merged on 21 Dec; smaller ones are in the tracker. Wave 3 follows.",
+          "note": "Merged 21 Dec: waitlist and repeats, memberships. Built and reviewed as drafts, not merged: moves and credit, capacity and Acuity, 1pm refund cut-off, waitlist, repeat and free-place rules. Combined test run passed. Merge decision and mock-up review are with Johnson. Wave 3 follows.",
           "evidence": [
             {
               "provider": "Google",
@@ -11338,6 +11338,26 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/472",
               "label": "Staff refund fix"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/468",
+              "label": "Capacity and Acuity (draft)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/471",
+              "label": "Moves and credit (draft)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/473",
+              "label": "1pm refund cut-off (draft)"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/474",
+              "label": "Waitlist, repeats and free places (draft)"
             }
           ]
         }
