@@ -3168,6 +3168,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b4a4c816f95caad61023b5214b4196ccf5272a8a104b9a3e47215d87dada509f"
+    },
+    {
+      "id": "claude-20261221-skill-pass-1",
+      "fingerprint": "f4f8a3264a74a8d56e3f5e32eb191188d5e2bf61e65c7796f3adaf0a18f0bd33",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "fb0528650ae0ca94e010efb03a2e2e7b0666b972657ad6d1da30eb7187c3168b"
     }
   ]
 }
