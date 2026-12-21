@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-21",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8860,8 +8860,8 @@
       "name": "FFA 2027 Tournament Programme",
       "mono": "FT",
       "group": "FFA",
-      "status": "Planning · shortlist verification and ACS date open",
-      "summary": "A four-event 2027 programme, possibly five, is being planned with ACS first. A provisional 20-design visual kit shortlist exists, while the full catalogue audit, supplier validation, exact date and current quotes remain open.",
+      "status": "March selected · exact date and venue open",
+      "summary": "March 2027 is selected for the ACS tournament within the existing 2027 programme. The exact date, venue and public launch remain unapproved. The existing 20-kit shortlist and clash plan are retained; demand, current supplier lead time and venue capacity must be confirmed before commitment.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -8880,15 +8880,15 @@
           "status": "todo"
         }
       ],
-      "next_step": "Validate the 20-design shortlist with the supplier, complete the detailed clash matrix, choose the ACS month and set the kit order deadline.",
+      "next_step": "Approve the March date shortlist and venue direction, then confirm demand, kit lead time and event format before launch.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
-      "updated": "29 NOV",
+      "updated": "21 DEC",
       "target_asked_on": "2026-11-28",
       "questions": [
         {
-          "id": "ffa-tournaments-2027-acs-month",
-          "text": "Should the ACS tournament run in March or April 2027?",
-          "asked_on": "2026-11-28"
+          "id": "ffa-tournaments-2027-acs-date",
+          "text": "Which March weekend should the ACS tournament use?",
+          "asked_on": "2026-12-21"
         }
       ],
       "workspace": {
@@ -8944,11 +8944,11 @@
         },
         {
           "id": "ffa-tournaments-2027-003",
-          "name": "Choose the ACS date",
+          "name": "Confirm the exact ACS tournament date",
           "status": "doing",
           "owner": null,
-          "note": "March or April 2027 is proposed. The exact date is not confirmed.",
-          "last_touched": "2026-11-28",
+          "note": "March 2027 is selected. The exact weekend remains unapproved pending venue, calendar and demand checks.",
+          "last_touched": "2026-12-21",
           "lane": "ACS feasibility",
           "depends_on": [
             "ffa-tournaments-2027-001"
@@ -8966,8 +8966,8 @@
           "name": "Refresh supplier and venue quotes",
           "status": "doing",
           "owner": null,
-          "note": "Confirm current kit pricing, shipping, lead time, artwork requirements, venue availability and the order deadline before commitment.",
-          "last_touched": "2026-11-28",
+          "note": "Refresh venue capacity and availability plus kit pricing, shipping, lead time, proofs and supplier order deadline before commitment.",
+          "last_touched": "2026-12-21",
           "lane": "ACS feasibility",
           "depends_on": [
             "ffa-tournaments-2027-002"
@@ -8985,8 +8985,8 @@
           "name": "Confirm ACS outreach, promotion and event operations",
           "status": "todo",
           "owner": null,
-          "note": "Assign outreach, registration, promotion and event-day roles after the date and supplier lead time are known.",
-          "last_touched": "2026-11-28",
+          "note": "Test captain and ACS society interest, then assign outreach, registration, promotion and event-day roles after the date and operating model are approved.",
+          "last_touched": "2026-12-21",
           "lane": "ACS preparation",
           "depends_on": [
             "ffa-tournaments-2027-003",
@@ -9045,7 +9045,7 @@
           "status": "doing",
           "owner": null,
           "note": "Confirm supplier availability, sizing, personalisation, full front/back proofs and the order deadline; add full-resolution references and a formal pairwise clash matrix before final kit approval.",
-          "last_touched": "2026-11-29",
+          "last_touched": "2026-12-21",
           "lane": "ACS feasibility",
           "depends_on": [
             "ffa-tournaments-2027-007"
@@ -9057,8 +9057,29 @@
               "label": "29 November shortlist verification handover"
             }
           ]
+        },
+        {
+          "id": "ffa-tournaments-2027-009",
+          "name": "Complete ACS feasibility and launch plan",
+          "status": "doing",
+          "owner": "chatgpt",
+          "note": "Confirm date, venue, demand, format, supplier lead time and operating responsibilities before any public announcement, booking or spend.",
+          "last_touched": "2026-12-21",
+          "lane": "Planning",
+          "depends_on": [
+            "ffa-tournaments-2027-003",
+            "ffa-tournaments-2027-004"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "21 December ACS planning handover"
+            }
+          ]
         }
-      ]
+      ],
+      "blocker": "Exact date, venue, demand and current supplier quote are unconfirmed."
     },
     {
       "id": "ffa-social",
