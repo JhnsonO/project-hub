@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-21",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9369,7 +9369,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Player booking stays switched off and Acuity is unchanged.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Player booking stays switched off and Acuity is unchanged. Wave 3 also went live on 21 Dec: one staff permission list with a customer service role, owner approval for player merges, and confirm steps on staff money actions.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9432,7 +9432,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review and merge the refund fix for paid moves when FFA cancels a session. Review the membership and booking mock-ups, build the approved screens, then start Wave 3. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
+      "next_step": "Fix the remaining review bugs in one round. Johnson reviews the 16 membership and booking mock-ups and assigns the customer service role. Still to do by hand: re-paste the booking embed and set the proxy header. Then production safety work and real email, payment and device tests before a soft launch.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "21 DEC",
       "target": null,
@@ -11574,14 +11574,84 @@
         {
           "id": "ffa-booking-096",
           "name": "Refund the full amount of a paid move when FFA cancels",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-095"
           ],
           "last_touched": "2026-12-21",
-          "note": "Found in review before launch, with player booking off. Fix built and in review; merge needs Johnson's approval.",
+          "note": "Merged and live on 21 Dec, reviewed and tested on Postgres. Player booking stays off.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "21 December Booking tracker"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/492",
+              "label": "Refund fix"
+            }
+          ],
+          "completed_on": "2026-12-21"
+        },
+        {
+          "id": "ffa-booking-097",
+          "name": "Booking fix Wave 3: staff permissions, merge approvals and confirm screens",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-095"
+          ],
+          "last_touched": "2026-12-21",
+          "completed_on": "2026-12-21",
+          "note": "Five pull requests merged and live on 21 Dec after tests on Postgres passed. Player booking stays off. Real payment and device checks not run.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/484",
+              "label": "Staff permissions"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/486",
+              "label": "Merge approvals"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/489",
+              "label": "Merge screens"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/497",
+              "label": "Confirm screens"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/481",
+              "label": "Smaller fixes"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "21 December Booking tracker"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-098",
+          "name": "Fix the remaining bugs found in review before real bookings",
+          "status": "todo",
+          "owner": "claude",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-097"
+          ],
+          "last_touched": "2026-12-21",
+          "note": "A short ordered list is in the booking tracker. Player booking is off, so no customers are affected.",
           "evidence": [
             {
               "provider": "Google",
