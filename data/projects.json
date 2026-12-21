@@ -777,7 +777,7 @@
       ],
       "next_step": "Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "13 DEC",
+      "updated": "21 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2945,6 +2945,86 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/487",
               "label": "ffa-media PR #487"
+            }
+          ]
+        },
+        {
+          "id": "media-goal-bin-reason-dec21",
+          "name": "Ask why when a goal clip is binned",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Clip review",
+          "depends_on": [],
+          "note": "Live 21 December. Binning a goal clip asks if it was a real goal, not a goal, or the same goal clipped twice, and the score follows the answer. Tests and reviews passed; not yet used on a real clip.",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/482",
+              "label": "ffa-media PR #482"
+            }
+          ]
+        },
+        {
+          "id": "media-video-pipeline-dec21",
+          "name": "Fix the video queue, leftover files and sound matching",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Live 21 December. Interrupted clip jobs recover, unused files are cleared and sound matching handles one full match at a time.",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/476",
+              "label": "ffa-media PR #476"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/477",
+              "label": "ffa-media PR #477"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/479",
+              "label": "ffa-media PR #479"
+            }
+          ]
+        },
+        {
+          "id": "media-retention-30d-dec21",
+          "name": "Delete stored full matches after 30 days",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Switched on 21 December with Johnson’s approval. The first run cleared 10 recordings (255 GB) with no errors; 39 more are due, up to 10 a day. YouTube videos and cut clips are not touched. Still to see: the remaining runs and a first re-fetch.",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/478",
+              "label": "ffa-media PR #478"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/480",
+              "label": "ffa-media PR #480"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/483",
+              "label": "ffa-media PR #483"
             }
           ]
         }
