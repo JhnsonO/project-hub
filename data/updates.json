@@ -3088,6 +3088,16 @@
         "media"
       ],
       "snapshot_hash": "75ddc95c071f11aa0978d5deff01fb0b19738d4af80980604e1b2e436c75706d"
+    },
+    {
+      "id": "claude-20261221-booking-wave2-live",
+      "fingerprint": "5a74925b4e48c8245506e0584cfc96feda65f72d8647ed6a14a6f59d9a4517cb",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "f123728690831fd7f49680e559cd8690615ec69091b74dd4d9e1e97cc7f043aa"
     }
   ]
 }
