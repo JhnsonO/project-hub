@@ -3064,6 +3064,43 @@
           "name": "Let the app restore long recordings from GoPro",
           "status": "todo",
           "note": "Long recordings come back from GoPro in parts, which the app cannot yet join by itself."
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-visual-fixes-dec21",
+          "name": "Fix phone and tablet layout bugs in the media app",
+          "status": "done",
+          "note": "Live. Checked in emulated browsers, not yet on real devices.",
+          "completed_on": "2026-12-21"
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-booking-visual-dec21",
+          "name": "Merge the booking screen layout fixes",
+          "status": "doing",
+          "note": "Built as a draft. The Bookings phone fix goes in first."
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-21",
+          "id": "media-website-css-dec21",
+          "name": "Apply the website layout fixes",
+          "status": "todo",
+          "note": "Fixes prepared; not yet applied to the live website."
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
