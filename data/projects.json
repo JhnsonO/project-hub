@@ -2907,6 +2907,26 @@
           "completed_on": "2026-12-13",
           "start": "2026-12-13",
           "end": "2026-12-13"
+        },
+        {
+          "id": "media-ci-minutes-dec21",
+          "name": "Cut GitHub test minutes",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "note": "Merged 21 December. Tests run in parallel and no longer repeat, so the two main test jobs on a finished change take about 12 minutes instead of about 24. No tests were removed.",
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "completed_on": "2026-12-21",
+          "last_touched": "2026-12-21",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/485",
+              "label": "ffa-media PR #485"
+            }
+          ]
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
