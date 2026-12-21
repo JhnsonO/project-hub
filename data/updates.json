@@ -3138,6 +3138,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "43ad72a88dca663f53f16de0ba53ca3b32c410a4753982c1d742ae25d093acb2"
+    },
+    {
+      "id": "claude-20261221-website-visual-fixes-01",
+      "fingerprint": "d0f13129f0658104bc5017dfb7d6cb71195345c6eb3c9b7081e0d489626805cf",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "b407418c2a0285e34920f500fb5f0980b12838f5b92270bd2fbc907194efc3f0"
     }
   ]
 }
