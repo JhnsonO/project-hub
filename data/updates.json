@@ -3148,6 +3148,16 @@
         "media"
       ],
       "snapshot_hash": "b407418c2a0285e34920f500fb5f0980b12838f5b92270bd2fbc907194efc3f0"
+    },
+    {
+      "id": "claude-20261221-booking-topup-refund-live",
+      "fingerprint": "02007ab79f17378be60d5b3678710e14349482a190574803e4dc7bbc3a64bfb2",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "3421317ce81af911f0375dfff2ff997d8753cc3b03fe08eecec2f951a4aafe49"
     }
   ]
 }
