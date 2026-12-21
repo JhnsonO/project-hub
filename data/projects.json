@@ -9374,7 +9374,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review and merge the refund fix for paid moves when FFA cancels a session. Review the membership and booking mock-ups, build the approved screens, then start Wave 3. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
+      "next_step": "Review the membership and booking mock-ups, build the approved screens, then start Wave 3. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "21 DEC",
       "target": null,
@@ -11516,21 +11516,27 @@
         {
           "id": "ffa-booking-096",
           "name": "Refund the full amount of a paid move when FFA cancels",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-095"
           ],
           "last_touched": "2026-12-21",
-          "note": "Found in review before launch, with player booking off. Fix built and in review; merge needs Johnson's approval.",
+          "note": "Merged and live on 21 Dec, reviewed and tested on Postgres. Group bookings and cash bookings are covered too. Player booking stays off.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "21 December Booking tracker"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/492",
+              "label": "Refund fix"
             }
-          ]
+          ],
+          "completed_on": "2026-12-21"
         }
       ]
     },
