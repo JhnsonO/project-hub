@@ -3118,6 +3118,16 @@
         "media"
       ],
       "snapshot_hash": "e73fc059cc34877949f3e27088ce07151d66b188c25324c3d35f4a0cf6575883"
+    },
+    {
+      "id": "claude-20261221-booking-lanek-01",
+      "fingerprint": "4a039aec585e8574af33cd054cd380c6e3c4b633b54879e2b01831322e8cbe10",
+      "date": "2026-12-21",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "7a4e641dd725e3cba5cf89657a21fe1cd2e13155c76a2d2b4536403607916c6e"
     }
   ]
 }
