@@ -3347,6 +3347,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "06c7a72ef6509a8967c5d120952ebe81202de4319274efaca88ced71c5d0347e"
+    },
+    {
+      "id": "claude-20261222-oev-aylestone-01",
+      "fingerprint": "464e1455689c5fba1122fe77fa737fc9d27a1713dad1b6db6f187fa2de1846f6",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "oev"
+      ],
+      "snapshot_hash": "e8d0f74116b1654b13e35441295b3982e6c093530d74772af8a1aada350259d9"
     }
   ]
 }

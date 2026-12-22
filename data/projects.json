@@ -3673,8 +3673,8 @@
       "name": "OEV Broadcast",
       "mono": "OE",
       "group": "OEV",
-      "status": "Still-object fix works in test",
-      "summary": "Camera brain C remains the baseline. Ignoring things that never move, such as kit bags, put the camera close to the right view at 22 of 25 judged moments, up from 16, on three clips from one match. Mercy's ball-check screen is a tested mockup; the working screen is not built.",
+      "status": "Still-object fix built, not live",
+      "summary": "Camera brain C remains the baseline. A new option ignores things that never move, such as bags and bottles. It helped on two pitches: 22 of 25 judged moments near the right view, up from 16, on the first. It is off by default. Mercy's ball-check screen is a tested mockup; the working screen is not built.",
       "milestones": [
         {
           "name": "Select camera brain",
@@ -3689,7 +3689,7 @@
           "status": "blocked"
         }
       ],
-      "next_step": "Check the still-object fix on the Aylestone recordings, then build it in and show a before and after.",
+      "next_step": "Build Mercy's working ball-check screen, then show a before and after video.",
       "blocker": "Match-ball evaluation and the M1/hardware acceptance evidence are still unresolved.",
       "updated": "22 DEC",
       "featured": true,
@@ -4021,7 +4021,7 @@
           "name": "Specify and accept Mercy's pre-render correction workflow",
           "status": "doing",
           "owner": null,
-          "note": "22 Dec: Johnson tested the ball-check mockup with real video and answered all 12 moments. Zoom and marking any frame were added from his feedback. Replaying C with his answers moved the wrong moments he could judge close to the right view. A prototype that ignores still objects also held up on three clips from one match. Nothing rendered or live. Still open: moment finder, the working screen, Mercy's check. OEV issue #18.",
+          "note": "22 Dec: Johnson tested the ball-check mockup with real video and answered all 12 moments; his answers moved the wrong moments he could judge close to the right view. The still-object option was tested on two pitches and built on a branch, off by default. Nothing rendered or live. Still open: moment finder, the working screen, Mercy's check. OEV issue #18.",
           "last_touched": "2026-12-22",
           "lane": "Corrections",
           "start": null,
