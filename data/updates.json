@@ -3218,6 +3218,16 @@
         "media"
       ],
       "snapshot_hash": "2dc7dfbd6d62e445f14ac697ef5a5c2bc231439ba6df5a633f1e92d3547fb1bc"
+    },
+    {
+      "id": "claude-20261222-web-cutoff",
+      "fingerprint": "883ee94261a0da02d4c3f9c83ba28563eba0ff2bb667c051eb37b6bf802e1835",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "6fcaa852fcef3eee4678a6e0f13ac71bd67d78b88c29cfd172114cc128201ad1"
     }
   ]
 }

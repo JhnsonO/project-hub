@@ -29,7 +29,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Change the Acuity cut-off to 1pm, then check both pages on a real phone.",
+      "next_step": "Settle the Tuesday session listing, then check both pages on a real phone.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
       "updated": "22 DEC",
       "workspace": {
@@ -783,9 +783,9 @@
         {
           "id": "web-037",
           "name": "Match the 1pm refund cut-off everywhere",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Booking page, FAQs and Terms say 1pm. Acuity and the checkout terms still say 12 noon.",
+          "note": "Booking page, FAQs, Terms, checkout terms and the Acuity booking form all say 1pm.",
           "last_touched": "2026-12-22",
           "lane": "Facelift",
           "depends_on": [],
@@ -795,7 +795,8 @@
               "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
               "label": "Facelift build handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-22"
         }
       ],
       "target": "2026-10-30"
