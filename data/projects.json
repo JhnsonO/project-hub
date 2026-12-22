@@ -9370,7 +9370,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Player booking stays switched off and Acuity is unchanged.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and four faults are logged to fix before launch. Player booking stays switched off and Acuity is unchanged.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9433,7 +9433,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Review the membership and booking mock-ups, then build the approved screens. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
+      "next_step": "Fix the two serious refund faults the soft-launch tests found, then the remaining soft-launch build items. Still to do by hand: re-paste the booking embed and set the proxy header. Mock-up review and player accounts setup continue separately.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
       "updated": "22 DEC",
       "target": null,
@@ -11602,6 +11602,43 @@
             }
           ],
           "completed_on": "2026-12-21"
+        },
+        {
+          "id": "ffa-booking-099",
+          "name": "Write and run the soft-launch tests",
+          "status": "done",
+          "owner": "claude",
+          "note": "Book, pay, cancel, roster and check-in tested on both databases, plus guest payments on the test site in Stripe test mode. Four faults found, two of them serious, and logged for the next pass. The tests are merged.",
+          "last_touched": "2026-12-22",
+          "completed_on": "2026-12-21",
+          "lane": "Testing",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/510",
+              "label": "Soft-launch tests (merged pull request)"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-100",
+          "name": "Fix the faults the soft-launch tests found",
+          "status": "todo",
+          "owner": "claude",
+          "note": "Two serious refund follow-up faults first, then a missing email and a small wording mismatch.",
+          "last_touched": "2026-12-22",
+          "lane": "Build",
+          "depends_on": [
+            "ffa-booking-099"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/510",
+              "label": "Soft-launch tests (merged pull request)"
+            }
+          ]
         }
       ]
     },
