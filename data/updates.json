@@ -3248,24 +3248,24 @@
       "snapshot_hash": "6a3ee4da4c103c294650099b6a5cbefe7e4d2d139e1b9ec33757ff793c23d557"
     },
     {
-      "id": "claude-20261222-oev-review-mockup-01",
-      "fingerprint": "ee7c35d124ab0135d40b614f27ab802e67f1256dd9ec43643a0c8af70e09b322",
+      "id": "claude-20261222-web-home-tabs",
+      "fingerprint": "27296604f2435072a83512e5cb7a241af6434d5c47173b00a030dbb97fd516ae",
       "date": "2026-12-22",
       "editor": "claude",
       "projects": [
-        "oev"
+        "web"
       ],
-      "snapshot_hash": "6736adde5c219a5f879f898e217340db4d6bf713658df375cb40bf386d0ae524"
+      "snapshot_hash": "7b86b6466d4aa38eeae6b97a9e567265980231b65a5cc1ff24a131328f8fa54b"
     },
     {
       "id": "claude-20261222-oev-ball-fixes-01",
-      "fingerprint": "a0cadf139383b8725615872a739e9379df5f9594872d3f5b5660cc4d1982f764",
+      "fingerprint": "c3092e33cfced8e4ea13b3d66bfaa0303e9106c1e9a20ee2f2e63482ec9a2187",
       "date": "2026-12-22",
       "editor": "claude",
       "projects": [
         "oev"
       ],
-      "snapshot_hash": "f30429add578b25a1435ce3e7bacdeae0e489db61e6799675f0800fceda6ed7b"
+      "snapshot_hash": "b0afc0b150821ac9e3fc5358bfc95d6ad5137ec20d938c3c228f1f3aab88eece"
     }
   ]
 }
