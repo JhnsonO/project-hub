@@ -5530,8 +5530,8 @@
       "name": "FFA Player Cards & Loyalty",
       "mono": "PC",
       "group": "FFA",
-      "status": "Unlinked Players preview with real data · acceptance pending",
-      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen. On 6 Dec the staff Cards screen was rebuilt as Players: a Needs you list, badge tiles searchable by name or Player ID, and one panel per player for name, nickname, photo, live switch, tier, stat and points corrections, goals in a specific game, sessions, new ID, merge, retire and history. Card photos and Player ID plus booking email change requests are live in the app; the website side needs the embed re-pasted. Joy and Mercy have full access. A live desktop review on 15 December verified directory, profile, Results and sample clip navigation. Card-request input sizing and older highlights visibility need follow-up. On 17 December a combined Players page mockup was prepared (the v2 list with the v1 profile content) for phone, tablet and desktop. Mockup only and awaiting review; nothing was built or changed on the live site. The mockup was restyled the same evening to the preferred stone and near-black direction. Later on 17 December the mockup gained features from the original card page design: a Player of the Month feature, an On fire leaderboard, a card-flip into the profile, tier progress, a month picker and a results calendar, with the same stone split on the Players page and profiles. The same evening the mockup got a dedicated phone design (cards, Player of the Month and On fire as separate tabs) plus visual refinements from review. On 18 December Johnson approved the design (44px controls, helper text removed, darker error red) and the build was handed to ChatGPT as a package with screenshots and a brief, to be built on a new unlinked preview page. The package was updated the same morning to cover the new booking system and staff backend: the redesign must not touch either and must read attendance only through existing backend functions. The unlinked preview is now reachable; the production Players page remains unchanged. Johnson then chose the filled desktop profile layout and confirmed signed-in booking accounts should open the Players page Signed-in state; both went into the build package. On 18 December an additional preview-only UI patch was committed for desktop spacing, responsive controls, footer and award empty states. The initial public preview was inspected at phone, tablet and desktop widths. The preview-only patch was published on 18 December after editor access was authorised. Responsive Chrome checks at 390, 820 and 1440px confirmed the single-row tier controls, pill styling, goal CTA, compact footer, desktop sticky column and empty award states. The live Players page was not edited. Later on 18 December, the unlinked preview gained the inline shield tier filter and sort, Name/Player ID toggle, month picker, six-card paging, and expanded monthly race grouping. Responsive browser checks passed for those controls at three widths; actual touch gestures, a valid test ID and confirmed prior winner remain to be verified. The same day, the preview-only pre-season display mask was removed so Johnson can test the existing public player statistics, sorting, match history and highlights. Live responsive browser verification passed; no production page or backend changes. On 18 December Johnson confirmed January is for creating accounts, finding/linking existing player cards and resolving identity issues. Introduce Player of the Month and the new booking system gradually after onboarding; dates and competition scoring period are unconfirmed. Johnson clarified no Player of the Month competition starts in January; February is the earliest intended start. January attendance/history remains recorded.",
+      "status": "New Players page is live · phone check next",
+      "summary": "The public Players directory and profiles are live. On 3 Dec the system was simplified: one Player ID (no private link), card stages Draft and Published, and a Players-page box that opens each player's card and sessions, with separate My card and My sessions buttons, a NEW tag for unopened sessions and a 'Not you?' option for shared phones. When a session's teams are not complete, the Results 'Who scored?' sheet lists everyone who booked and lets players either choose the scorer or suggest teams for staff to use. Contributor points, ID ticks, card requests and trusted-helper asks are also live. Real-phone checks and a real incomplete-teams session remain to be seen. On 6 Dec the staff Cards screen was rebuilt as Players: a Needs you list, badge tiles searchable by name or Player ID, and one panel per player for name, nickname, photo, live switch, tier, stat and points corrections, goals in a specific game, sessions, new ID, merge, retire and history. Card photos and Player ID plus booking email change requests are live in the app; the website side needs the embed re-pasted. Joy and Mercy have full access. A live desktop review on 15 December verified directory, profile, Results and sample clip navigation. Card-request input sizing and older highlights visibility need follow-up. On 17 December a combined Players page mockup was prepared (the v2 list with the v1 profile content) for phone, tablet and desktop. Mockup only and awaiting review; nothing was built or changed on the live site. The mockup was restyled the same evening to the preferred stone and near-black direction. Later on 17 December the mockup gained features from the original card page design: a Player of the Month feature, an On fire leaderboard, a card-flip into the profile, tier progress, a month picker and a results calendar, with the same stone split on the Players page and profiles. The same evening the mockup got a dedicated phone design (cards, Player of the Month and On fire as separate tabs) plus visual refinements from review. On 18 December Johnson approved the design (44px controls, helper text removed, darker error red) and the build was handed to ChatGPT as a package with screenshots and a brief, to be built on a new unlinked preview page. The package was updated the same morning to cover the new booking system and staff backend: the redesign must not touch either and must read attendance only through existing backend functions. The unlinked preview is now reachable; the production Players page remains unchanged. Johnson then chose the filled desktop profile layout and confirmed signed-in booking accounts should open the Players page Signed-in state; both went into the build package. On 18 December an additional preview-only UI patch was committed for desktop spacing, responsive controls, footer and award empty states. The initial public preview was inspected at phone, tablet and desktop widths. The preview-only patch was published on 18 December after editor access was authorised. Responsive Chrome checks at 390, 820 and 1440px confirmed the single-row tier controls, pill styling, goal CTA, compact footer, desktop sticky column and empty award states. The live Players page was not edited. Later on 18 December, the unlinked preview gained the inline shield tier filter and sort, Name/Player ID toggle, month picker, six-card paging, and expanded monthly race grouping. Responsive browser checks passed for those controls at three widths; actual touch gestures, a valid test ID and confirmed prior winner remain to be verified. The same day, the preview-only pre-season display mask was removed so Johnson can test the existing public player statistics, sorting, match history and highlights. Live responsive browser verification passed; no production page or backend changes. On 18 December Johnson confirmed January is for creating accounts, finding/linking existing player cards and resolving identity issues. Introduce Player of the Month and the new booking system gradually after onboarding; dates and competition scoring period are unconfirmed. Johnson clarified no Player of the Month competition starts in January; February is the earliest intended start. January attendance/history remains recorded. On 22 December Johnson approved the redesign as the main page and it went live at /players, with layout fixes for the title, back link and Streaks tab. Player of the Month stays hidden until February.",
       "milestones": [
         {
           "name": "Verify attendance data",
@@ -5554,9 +5554,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Test the real-data unlinked preview and approve visual design; verify physical touch, a valid disposable ID and confirmed winner strip before any live-page decision. Define the standalone January account activation and card-linking flow, with onboarding checks before the next phase.",
-      "watch": "Production /players unchanged. Real public historical data now visible on preview; no changes to official launch reset or backend. Preview source PR remains open; user acceptance outstanding.",
-      "updated": "18 DEC",
+      "next_step": "Johnson checks the live Players page on his iPhone. Then finish the player guide before the 4 January launch.",
+      "watch": "Not checked on a real phone yet. The new page has no notice that numbers reset at launch; decision needed. The old page can be restored if needed.",
+      "updated": "22 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -5578,6 +5578,11 @@
           "id": "cards-launch-date",
           "text": "Should public player cards launch on Monday 4 January?",
           "asked_on": "2026-11-19"
+        },
+        {
+          "id": "cards-reset-notice",
+          "text": "Should the page say numbers reset on 4 January?",
+          "asked_on": "2026-12-22"
         }
       ],
       "workspace": {
@@ -7778,14 +7783,14 @@
         {
           "id": "cards-players-redesign-build-handoff",
           "name": "Hand the approved Players redesign to ChatGPT for an unlinked preview build",
-          "status": "doing",
+          "status": "done",
           "owner": "chatgpt",
           "lane": "Player identity and rewards",
-          "last_touched": "2026-12-18",
+          "last_touched": "2026-12-22",
           "depends_on": [
             "cards-players-facelift-v2"
           ],
-          "note": "Build package sent 17 Dec and updated 18 Dec with booking and staff-backend boundaries. Preview-only UI fixes published; browser-width checks at 390, 820 and 1440px completed. Before/after evidence saved privately. No live /players edit or data logic change; final visual acceptance and physical handset test outstanding. Source PR remains open. Latest preview patch: collapsed tier stepper with real shield badges, inline sorting, ID auto-lookup, month picker, six-card paging and grouped race rows. Responsive browser checks passed; physical drag, valid test ID, populated award states and visual approval remain pending. No invented stats or production edits. Simulated pointer hold-and-slide and pagination drag passed at phone/tablet widths. Subsequent preview-only removal of pre-season masking makes public historical card stats, sorting, profiles, matches and highlights visible; live browser verified. Actual finger-touch, valid test ID, confirmed winner and visual approval remain pending.",
+          "note": "Design built, approved by Johnson and live at /players on 22 Dec 2026. Real-phone check is tracked separately.",
           "evidence": [
             {
               "provider": "Google",
@@ -7798,6 +7803,42 @@
               "label": "Preview-only source and smoke-test updates (open)"
             }
           ]
+        },
+        {
+          "id": "cards-players-page-golive",
+          "name": "Make the redesign the main Players page",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Launch planning",
+          "last_touched": "2026-12-22",
+          "depends_on": [
+            "cards-players-redesign-build-handoff"
+          ],
+          "note": "Live at /players on 22 Dec. Cards, streaks, search, profiles, matches and highlights checked on the live page at phone, tablet and desktop widths in Chrome.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "22 December handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/531",
+              "label": "Matching source files (open)"
+            }
+          ]
+        },
+        {
+          "id": "cards-players-page-phone-check",
+          "name": "Check the new Players page on a real phone",
+          "status": "todo",
+          "owner": null,
+          "lane": "Launch planning",
+          "last_touched": "2026-12-22",
+          "depends_on": [
+            "cards-players-page-golive"
+          ],
+          "note": "Open a card, swipe through pages and play a clip on an iPhone."
         }
       ]
     },
