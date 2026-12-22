@@ -3276,6 +3276,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1f6113bcda35f6eb67c8aaaef256c437f1c4fa7be6fbb905c80337b7aaca6ec0"
+    },
+    {
+      "id": "claude-20261222-lp2-race-live",
+      "fingerprint": "bc71f883a745ec90dd6923db9144a8acc2ec237ceb1b37432a9f03ea29ac0505",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "beaf9f9bdd2cf4731cc1ba64c7493483b4adc67e35823eacbf403fada13020fc"
     }
   ]
 }
