@@ -3168,6 +3168,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b4a4c816f95caad61023b5214b4196ccf5272a8a104b9a3e47215d87dada509f"
+    },
+    {
+      "id": "claude-20261222-native-roster-merged",
+      "fingerprint": "3ec36fb4da20f1d01407ba4bac5b35bdb2e328c811a2156a18e49ebe92456b45",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d998482978ad7aa7f807422dfde17c32e6260cf0331d98cd8b32135ff30632ed"
     }
   ]
 }

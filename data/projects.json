@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -9435,7 +9435,7 @@
       ],
       "next_step": "Review the membership and booking mock-ups, then build the approved screens. Still to do by hand: re-paste the booking embed and set the proxy header. Player accounts setup and hybrid pilot acceptance continue separately.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
-      "updated": "21 DEC",
+      "updated": "22 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -10397,8 +10397,8 @@
           "id": "ffa-booking-043",
           "name": "Link new bookings to match team sheets and player cards",
           "status": "doing",
-          "note": "First part built as a draft on 21 Dec and switched off: new bookings fill the player list for each filmed session, alongside the old system. Not merged or live. Loyalty points and video start times still need moving over before the old booking system is switched off.",
-          "last_touched": "2026-12-21",
+          "note": "First part merged on 22 Dec: new bookings can fill the player list for each filmed session, alongside the old system. Switched off in the live app and on at the test site, where it still needs a hands-on try. Loyalty points and video start times still need moving over before the old booking system is switched off.",
+          "last_touched": "2026-12-22",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-047"
@@ -10412,7 +10412,7 @@
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/507",
-              "label": "Draft PR #507"
+              "label": "PR #507 (merged)"
             }
           ],
           "owner": "claude"
