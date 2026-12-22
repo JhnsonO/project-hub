@@ -3266,6 +3266,16 @@
         "media"
       ],
       "snapshot_hash": "0541066ce7cc55ded5025e1354a88a479aa990e21543f231e8e263b2a0ca0f90"
+    },
+    {
+      "id": "claude-20261222-booking-soft-launch-fixes",
+      "fingerprint": "0ed9f7806a0c76720664e671072b992d863d39dd448106626e21fe0dca23a22d",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "1f6113bcda35f6eb67c8aaaef256c437f1c4fa7be6fbb905c80337b7aaca6ec0"
     }
   ]
 }
