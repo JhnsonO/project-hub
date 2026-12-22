@@ -3337,6 +3337,16 @@
         "cards"
       ],
       "snapshot_hash": "a2ae405520c6c5a4ac361be6715dbf44be4a6f847acab2f8f5243c4d138b0bf2"
+    },
+    {
+      "id": "claude-20261222-oev-aylestone-01",
+      "fingerprint": "464e1455689c5fba1122fe77fa737fc9d27a1713dad1b6db6f187fa2de1846f6",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "oev"
+      ],
+      "snapshot_hash": "b8889c8c6a8d2acde57f00ab3cf8ad938f74e3306b3d73e59f3bd886156eb53e"
     }
   ]
 }
