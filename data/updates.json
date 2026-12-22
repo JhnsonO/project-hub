@@ -3327,6 +3327,16 @@
         "web"
       ],
       "snapshot_hash": "59125692a1ed7932f910786a225e2b262b453babc508f2559c6b606b4c1789df"
+    },
+    {
+      "id": "claude-20261222-players-filter-icons-live",
+      "fingerprint": "a5dd6fb8b5e46782ab697f57481cbbaa2dcff0ace249b067ad756582fce375f8",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "a2ae405520c6c5a4ac361be6715dbf44be4a6f847acab2f8f5243c4d138b0bf2"
     }
   ]
 }
