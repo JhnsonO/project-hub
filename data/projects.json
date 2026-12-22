@@ -29,7 +29,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Settle the Tuesday session listing, then check both pages on a real phone.",
+      "next_step": "Check the home and booking pages on a real phone.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
       "updated": "22 DEC",
       "workspace": {
@@ -797,6 +797,31 @@
             }
           ],
           "completed_on": "2026-12-22"
+        },
+        {
+          "id": "web-038",
+          "name": "Link the website session list to Acuity",
+          "status": "done",
+          "owner": null,
+          "note": "Dates, times and prices on the home and booking pages now follow Acuity automatically.",
+          "last_touched": "2026-12-22",
+          "lane": "Facelift",
+          "completed_on": "2026-12-22",
+          "depends_on": [
+            "web-035"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift build handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/513",
+              "label": "Draft PR #513"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"

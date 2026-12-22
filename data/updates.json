@@ -3226,6 +3226,16 @@
         "ai"
       ],
       "snapshot_hash": "67a526a8b02b91e060ccd781c1fa36d07fe134bad6776394da96e4eb97b87e48"
+    },
+    {
+      "id": "claude-20261222-web-acuity-link",
+      "fingerprint": "2b1978647fc6499ebb0a47ee944aa19c0743eba6d551e697afc93c71da8df7ba",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "352307eb225532537d72f46ba496a11ddc344308564e1b77a6023207e00c8936"
     }
   ]
 }
