@@ -3258,14 +3258,34 @@
       "snapshot_hash": "7b86b6466d4aa38eeae6b97a9e567265980231b65a5cc1ff24a131328f8fa54b"
     },
     {
-      "id": "claude-20261222-oev-ball-fixes-01",
-      "fingerprint": "c3092e33cfced8e4ea13b3d66bfaa0303e9106c1e9a20ee2f2e63482ec9a2187",
+      "id": "claude-20261222-watch-score-story-02",
+      "fingerprint": "fd2e5604557946a3dfc0baab04dbe1cfb5487d1d06b82cadce88e1a0ad521689",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "0541066ce7cc55ded5025e1354a88a479aa990e21543f231e8e263b2a0ca0f90"
+    },
+    {
+      "id": "claude-20261222-booking-soft-launch-fixes",
+      "fingerprint": "0ed9f7806a0c76720664e671072b992d863d39dd448106626e21fe0dca23a22d",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "1f6113bcda35f6eb67c8aaaef256c437f1c4fa7be6fbb905c80337b7aaca6ec0"
+    },
+    {
+      "id": "claude-20261222-oev-ball-answers-01",
+      "fingerprint": "5c2dd63044a4f385b814d6a7011a28982059025824e3d8c2057555431154b418",
       "date": "2026-12-22",
       "editor": "claude",
       "projects": [
         "oev"
       ],
-      "snapshot_hash": "b0afc0b150821ac9e3fc5358bfc95d6ad5137ec20d938c3c228f1f3aab88eece"
+      "snapshot_hash": "ae2d3b1beb3f4e37af10706edb958540c31bcbbf829c669b050b55eb18c31a37"
     }
   ]
 }
