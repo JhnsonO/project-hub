@@ -3256,6 +3256,16 @@
         "oev"
       ],
       "snapshot_hash": "6736adde5c219a5f879f898e217340db4d6bf713658df375cb40bf386d0ae524"
+    },
+    {
+      "id": "claude-20261222-oev-ball-fixes-01",
+      "fingerprint": "a0cadf139383b8725615872a739e9379df5f9594872d3f5b5660cc4d1982f764",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "oev"
+      ],
+      "snapshot_hash": "f30429add578b25a1435ce3e7bacdeae0e489db61e6799675f0800fceda6ed7b"
     }
   ]
 }

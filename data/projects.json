@@ -3627,8 +3627,8 @@
       "name": "OEV Broadcast",
       "mono": "OE",
       "group": "OEV",
-      "status": "Review mockup ready",
-      "summary": "Camera brain C remains the baseline. A clickable mockup of Mercy's ball-check screen is ready for Johnson's review; the working screen and the AI ball checks are not built.",
+      "status": "Ball fixes work in test",
+      "summary": "Camera brain C remains the baseline. On one test clip, correcting the ball before C runs moved it back onto the right view. Mercy's ball-check screen is a mockup in the FFA app style; the working screen and AI ball checks are not built.",
       "milestones": [
         {
           "name": "Select camera brain",
@@ -3643,7 +3643,7 @@
           "status": "blocked"
         }
       ],
-      "next_step": "Johnson reviews the ball-check mockup, then real s01 video clips go in before a short check with Mercy.",
+      "next_step": "Add real s01 clips so Johnson can give true answers and watch before and after, then build the moment finder.",
       "blocker": "Match-ball evaluation and the M1/hardware acceptance evidence are still unresolved.",
       "updated": "22 DEC",
       "featured": true,
@@ -3975,7 +3975,7 @@
           "name": "Specify and accept Mercy's pre-render correction workflow",
           "status": "doing",
           "owner": null,
-          "note": "22 Dec: clickable mockup of the ball-check screen ready for review, using real s01 ball, player and camera positions; players are drawn in, no video yet. Not approved or built. Still open: storage, re-running the camera path, Mercy's check. AI ball checks from the 9 Nov design stay planned. Recorded in OEV issue #18.",
+          "note": "22 Dec: ball-check mockup restyled to match the FFA app. First build step works in test on one clip: with no fixes the camera path is identical to C, and with fixes three wrong moments move onto the right view. Answers were test ones, nothing rendered or merged. Still open: storage, moment finder, the working screen, Mercy's check. OEV issue #18.",
           "last_touched": "2026-12-22",
           "lane": "Corrections",
           "start": null,
