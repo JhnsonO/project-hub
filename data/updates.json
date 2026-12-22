@@ -3296,6 +3296,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "03977b2d5352b5d43cb7a935ecb07b28e8fc1667a8b069e65f127eca99507828"
+    },
+    {
+      "id": "claude-20261222-two-refunds-live",
+      "fingerprint": "65f40be582f81644d32fe9da54de88f4a1d7d702e395ccce031a236e77c30847",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9881314decb4e459eb48f906c3efae2b9d1b5fd6f16214a3ff51eeda66bd913b"
     }
   ]
 }
