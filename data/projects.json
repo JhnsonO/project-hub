@@ -892,7 +892,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Try the draft Watch screen (PR #518) and approve its look for 3 or more teams. Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
+      "next_step": "Use the new Watch screen on a real phone with a real match. Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
       "updated": "22 DEC",
       "workspace": {
@@ -3230,15 +3230,16 @@
           "last_touched": "2026-12-22",
           "id": "media-watch-tidy-dec22",
           "name": "Build the new Watch screen score bar and goal cards",
-          "status": "doing",
-          "note": "Built and tested as a draft on 22 Dec. Not merged: Johnson tries it first, including the look for 3 or more teams.",
+          "status": "done",
+          "note": "Live 22 December. Tested with made-up matches at phone, tablet and computer sizes. Still to see: a real phone and a real match.",
           "evidence": [
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/518",
               "label": "ffa-media PR #518"
             }
-          ]
+          ],
+          "completed_on": "2026-12-22"
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
