@@ -11569,7 +11569,7 @@
           "owner": "claude",
           "last_touched": "2026-12-22",
           "lane": "Build",
-          "note": "Merged and live on 22 Dec: staff can clear a stuck card payment, session cancel counts only real card refunds, and a staff refund leaves out money already given as credit, even if a resale starts at the same moment. Real Stripe and real devices not checked. Player booking stays off.",
+          "note": "Merged and live on 22 Dec: staff can clear a stuck card payment for a place, late fine or membership, session cancel counts only real card refunds, and a staff refund leaves out money already given as credit, even if a resale starts at the same moment. Real Stripe and real devices not checked. Player booking stays off.",
           "completed_on": "2026-12-22",
           "depends_on": [
             "ffa-booking-099"
@@ -11599,6 +11599,11 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/529",
               "label": "Refund and resale timing fix"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/528",
+              "label": "Clear a stuck fine or membership payment"
             }
           ]
         },
