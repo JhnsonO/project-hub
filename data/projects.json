@@ -3627,8 +3627,8 @@
       "name": "OEV Broadcast",
       "mono": "OE",
       "group": "OEV",
-      "status": "Corrections first",
-      "summary": "Camera brain C remains baseline; first-pass AI football and active-match-ball classification, proactive tracking audits and Mercy pre-render reviews are planned, not implemented.",
+      "status": "Review mockup ready",
+      "summary": "Camera brain C remains the baseline. A clickable mockup of Mercy's ball-check screen is ready for Johnson's review; the working screen and the AI ball checks are not built.",
       "milestones": [
         {
           "name": "Select camera brain",
@@ -3643,9 +3643,9 @@
           "status": "blocked"
         }
       ],
-      "next_step": "Test first-pass match-ball role classification on YOLO candidates (real ball/spare/other-pitch/false positive), then measure tracking changes and Mercy review on held-out footage.",
+      "next_step": "Johnson reviews the ball-check mockup, then real s01 video clips go in before a short check with Mercy.",
       "blocker": "Match-ball evaluation and the M1/hardware acceptance evidence are still unresolved.",
-      "updated": "09 NOV",
+      "updated": "22 DEC",
       "featured": true,
       "workspace": {
         "provider": "GitHub",
@@ -3975,8 +3975,8 @@
           "name": "Specify and accept Mercy's pre-render correction workflow",
           "status": "doing",
           "owner": null,
-          "note": "9 Nov design: pre-tracking AI validates YOLO candidates and identifies active-match-ball versus spare/other-pitch balls using temporal/pitch/player context; uncertain proposals remain recoverable. Afterward AI spot-checks tracking and Mercy corrects pre-render, with future retraining/evaluation. Recorded in OEV issue #18; not implemented or benchmarked.",
-          "last_touched": "2026-11-09",
+          "note": "22 Dec: clickable mockup of the ball-check screen ready for review, using real s01 ball, player and camera positions; players are drawn in, no video yet. Not approved or built. Still open: storage, re-running the camera path, Mercy's check. AI ball checks from the 9 Nov design stay planned. Recorded in OEV issue #18.",
+          "last_touched": "2026-12-22",
           "lane": "Corrections",
           "start": null,
           "end": null,
