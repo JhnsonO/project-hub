@@ -3170,14 +3170,24 @@
       "snapshot_hash": "b4a4c816f95caad61023b5214b4196ccf5272a8a104b9a3e47215d87dada509f"
     },
     {
-      "id": "claude-20261221-skill-pass-1",
-      "fingerprint": "f4f8a3264a74a8d56e3f5e32eb191188d5e2bf61e65c7796f3adaf0a18f0bd33",
-      "date": "2026-12-21",
+      "id": "claude-20261222-native-roster-merged",
+      "fingerprint": "3ec36fb4da20f1d01407ba4bac5b35bdb2e328c811a2156a18e49ebe92456b45",
+      "date": "2026-12-22",
       "editor": "claude",
       "projects": [
         "ffa-booking"
       ],
-      "snapshot_hash": "fb0528650ae0ca94e010efb03a2e2e7b0666b972657ad6d1da30eb7187c3168b"
+      "snapshot_hash": "d998482978ad7aa7f807422dfde17c32e6260cf0331d98cd8b32135ff30632ed"
+    },
+    {
+      "id": "claude-20261221-skill-pass-1",
+      "fingerprint": "9a016b18d91977a546877d0f39b2aa0076ba060cd8167776cb1c016855c7af4b",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9007c0af06cd52a3fc2baac09b1194713501113ca8488891f8910ab5c6656551"
     }
   ]
 }
