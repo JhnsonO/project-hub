@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-22",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -5574,7 +5574,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Check the live Players page on a real phone. Then define the January account activation and card-linking flow.",
+      "next_step": "Check the live Players page on a real phone. Then review a layout-first streak page mock-up before any flame or icon implementation, and define the January account activation and card-linking flow.",
       "watch": "The new Players page is live but has not been tried on a real phone or in Safari. Streak lists are empty until players build streaks.",
       "updated": "22 DEC",
       "target_asked_on": "2026-11-06",
@@ -7878,6 +7878,25 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "22 December handover"
+            }
+          ]
+        },
+        {
+          "id": "cards-streak-page-layout",
+          "name": "Design the streak page around a clear leaderboard hierarchy",
+          "status": "doing",
+          "owner": "chatgpt",
+          "lane": "Design",
+          "depends_on": [
+            "cards-083"
+          ],
+          "last_touched": "2026-12-22",
+          "note": "Johnson redirected the work from flame and icon experimentation to the page composition. Lightning and icon concepts were rejected. The specific podium and full-leaderboard arrangement is still a proposal and has not been approved or built.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "22 December streak-page design direction"
             }
           ]
         }
