@@ -3276,6 +3276,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1f6113bcda35f6eb67c8aaaef256c437f1c4fa7be6fbb905c80337b7aaca6ec0"
+    },
+    {
+      "id": "claude-20261222-players-page-live",
+      "fingerprint": "96c158916478193f239dd9eb53dcbd65fb69c59a45c2bd6f55107c2726cf878e",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "c7113aac7ffb43ff3107d132f3fd7059fb3edacac9f52cce67e49cdc31f045a3"
     }
   ]
 }
