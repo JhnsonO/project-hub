@@ -3278,14 +3278,44 @@
       "snapshot_hash": "1f6113bcda35f6eb67c8aaaef256c437f1c4fa7be6fbb905c80337b7aaca6ec0"
     },
     {
-      "id": "claude-20261222-oev-ball-answers-01",
-      "fingerprint": "5c2dd63044a4f385b814d6a7011a28982059025824e3d8c2057555431154b418",
+      "id": "claude-20261222-lp2-race-live",
+      "fingerprint": "bc71f883a745ec90dd6923db9144a8acc2ec237ceb1b37432a9f03ea29ac0505",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "beaf9f9bdd2cf4731cc1ba64c7493483b4adc67e35823eacbf403fada13020fc"
+    },
+    {
+      "id": "claude-20261222-stuck-fine-membership-live",
+      "fingerprint": "f6169a76884d607e03e363b7ccc565874b391248a41c842875efcb625332e882",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "03977b2d5352b5d43cb7a935ecb07b28e8fc1667a8b069e65f127eca99507828"
+    },
+    {
+      "id": "claude-20261222-two-refunds-live",
+      "fingerprint": "65f40be582f81644d32fe9da54de88f4a1d7d702e395ccce031a236e77c30847",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9881314decb4e459eb48f906c3efae2b9d1b5fd6f16214a3ff51eeda66bd913b"
+    },
+    {
+      "id": "claude-20261222-oev-still-objects-01",
+      "fingerprint": "f21158e2a94fd3ceb65cdc04d07f35536c0aed69a0572de0a1a7343842c79513",
       "date": "2026-12-22",
       "editor": "claude",
       "projects": [
         "oev"
       ],
-      "snapshot_hash": "ae2d3b1beb3f4e37af10706edb958540c31bcbbf829c669b050b55eb18c31a37"
+      "snapshot_hash": "d5b85b59fc989f9f2eedba0f1d421b150fb37a7f9758d07fec28f9e50ae634a7"
     }
   ]
 }
