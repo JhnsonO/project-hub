@@ -3339,6 +3339,16 @@
       "snapshot_hash": "a2ae405520c6c5a4ac361be6715dbf44be4a6f847acab2f8f5243c4d138b0bf2"
     },
     {
+      "id": "claude-20261222-staging-flow",
+      "fingerprint": "4ff12cdfd9aee0dd1ec0cd891bf65c71d01a8306ea06092e8ce50f6f77be239d",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "06c7a72ef6509a8967c5d120952ebe81202de4319274efaca88ced71c5d0347e"
+    },
+    {
       "id": "claude-20261222-oev-aylestone-01",
       "fingerprint": "464e1455689c5fba1122fe77fa737fc9d27a1713dad1b6db6f187fa2de1846f6",
       "date": "2026-12-22",
@@ -3346,7 +3356,7 @@
       "projects": [
         "oev"
       ],
-      "snapshot_hash": "b8889c8c6a8d2acde57f00ab3cf8ad938f74e3306b3d73e59f3bd886156eb53e"
+      "snapshot_hash": "e8d0f74116b1654b13e35441295b3982e6c093530d74772af8a1aada350259d9"
     }
   ]
 }
