@@ -3306,6 +3306,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "9881314decb4e459eb48f906c3efae2b9d1b5fd6f16214a3ff51eeda66bd913b"
+    },
+    {
+      "id": "claude-20261222-oev-still-objects-01",
+      "fingerprint": "f21158e2a94fd3ceb65cdc04d07f35536c0aed69a0572de0a1a7343842c79513",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "oev"
+      ],
+      "snapshot_hash": "d5b85b59fc989f9f2eedba0f1d421b150fb37a7f9758d07fec28f9e50ae634a7"
     }
   ]
 }
