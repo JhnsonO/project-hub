@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-22",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -4360,6 +4360,26 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/oev/issues/20",
               "label": "GoPro enclosure fit-study and handover"
+            }
+          ]
+        },
+        {
+          "id": "oev-030",
+          "name": "Build the first two-camera Raspberry Pi unit",
+          "status": "doing",
+          "owner": null,
+          "note": "Recording, home upload and cloud preparation software is written and passes simulated tests with the real stitcher. No real camera or Pi has run it. A 3D box concept exists and is being made smaller. Next is a table test with two camera boards.",
+          "last_touched": "2026-12-22",
+          "lane": "Hardware",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/oev/pull/24",
+              "label": "Camera unit v0 pull request"
             }
           ]
         }
