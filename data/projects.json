@@ -843,7 +843,7 @@
       ],
       "next_step": "Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "21 DEC",
+      "updated": "22 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -3150,11 +3150,12 @@
           "depends_on": [],
           "start": null,
           "end": null,
-          "last_touched": "2026-12-21",
+          "last_touched": "2026-12-22",
           "id": "media-booking-visual-dec21",
           "name": "Merge the booking screen layout fixes",
-          "status": "doing",
-          "note": "Built as a draft. The Bookings phone fix goes in first."
+          "status": "done",
+          "note": "Merged with all checks passed. Checked in emulated browsers, not yet on real devices.",
+          "completed_on": "2026-12-22"
         },
         {
           "owner": "claude",
@@ -3168,6 +3169,18 @@
           "status": "done",
           "note": "Live on the website. Checked in emulated browsers, not yet on real devices.",
           "completed_on": "2026-12-21"
+        },
+        {
+          "owner": "claude",
+          "lane": "Operations",
+          "depends_on": [],
+          "start": null,
+          "end": null,
+          "last_touched": "2026-12-22",
+          "id": "media-watch-tidy-dec22",
+          "name": "Tidy the Watch screen timeline and goal list",
+          "status": "todo",
+          "note": "Mock-ups sent; waiting for Johnson to pick."
         }
       ],
       "watch": "The compact 21 October current-state summary missed later entries in the historical log; use dated evidence and keep live acceptance separate. The clip-review controls went live on 17 November (media-075) but have only been checked in headless browsers; device acceptance by Kris remains open. The anonymous suggestion flow passed local and reversible live desktop checks on 25 Nov; staff approve/reject was exercised locally, not on production. Trusted helpers are live from PR #225; phone setup links remain to be sent.",
