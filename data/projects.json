@@ -14,7 +14,7 @@
       "mono": "FW",
       "group": "FFA",
       "status": "Live · new booking and home pages",
-      "summary": "The booking page and home page are live, and the home page now has five tabs that swap content in place. Bookings still go through Acuity. The Memberships page is ready and waits for the new booking system.",
+      "summary": "The booking page and home page are live, and the home page now has five tabs that swap content in place. The session list shows both sessions on double days. Bookings still go through Acuity. The Memberships page is ready and waits for the new booking system.",
       "milestones": [
         {
           "name": "Site + shop live",
@@ -847,6 +847,26 @@
             }
           ],
           "completed_on": "2026-12-22"
+        },
+        {
+          "id": "web-040",
+          "name": "Show both sessions on double days",
+          "status": "done",
+          "owner": null,
+          "note": "Home and the booking page list every session on sale each day, and correct themselves if live times arrive late. Checked at phone and desktop sizes; real phone not yet checked.",
+          "last_touched": "2026-12-22",
+          "lane": "Booking",
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "completed_on": "2026-12-22",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/533",
+              "label": "Pull request #533"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"
@@ -9276,7 +9296,7 @@
       "mono": "BK",
       "group": "FFA",
       "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and the four faults found were fixed and went live on 22 Dec, along with a staff list of refunds to sort, a way to clear stuck card payments and a check that stops refunds repeating money already given as credit, including when a refund and a resale, or two refunds, happen at the same moment. Player booking stays switched off and Acuity is unchanged.",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and the four faults found were fixed and went live on 22 Dec, along with a staff list of refunds to sort, a way to clear stuck card payments and a check that stops refunds repeating money already given as credit, including when a refund and a resale, or two refunds, happen at the same moment. Off switches for moves, resale, place transfers, waitlist, weekly repeats and memberships are live, so the soft launch can start with simple booking only. Player booking stays switched off and Acuity is unchanged.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -11628,6 +11648,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-103",
+          "name": "Off switches for features outside the soft launch",
+          "status": "done",
+          "owner": null,
+          "note": "Moves, resale, place transfers, waitlist, weekly repeats and memberships stay off for players until switched on one at a time. All six are off on live and on for the test site. Not yet tried on real phones.",
+          "last_touched": "2026-12-22",
+          "lane": "Build",
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "completed_on": "2026-12-22",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/530",
+              "label": "Pull request #530"
             }
           ]
         }
