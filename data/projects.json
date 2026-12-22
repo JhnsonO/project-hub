@@ -14,7 +14,7 @@
       "mono": "FW",
       "group": "FFA",
       "status": "Live · new booking and home pages",
-      "summary": "The new booking page and home page went live on 22 December with the new session list. Bookings still go through Acuity. The Memberships page is ready and waits for the new booking system.",
+      "summary": "The booking page and home page are live, and the home page now has five tabs that swap content in place. Bookings still go through Acuity. The Memberships page is ready and waits for the new booking system.",
       "milestones": [
         {
           "name": "Site + shop live",
@@ -822,6 +822,31 @@
               "label": "Draft PR #513"
             }
           ]
+        },
+        {
+          "id": "web-039",
+          "name": "Home page tabs swap content in place",
+          "status": "done",
+          "owner": null,
+          "note": "Live 22 December with readability, font and venue fixes. Checked on the live page at four screen sizes; not on a real phone.",
+          "last_touched": "2026-12-22",
+          "lane": "Facelift",
+          "depends_on": [
+            "web-035"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift build handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/524",
+              "label": "Draft PR #524"
+            }
+          ],
+          "completed_on": "2026-12-22"
         }
       ],
       "target": "2026-10-30"

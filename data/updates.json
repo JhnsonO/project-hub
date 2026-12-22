@@ -3246,6 +3246,16 @@
         "media"
       ],
       "snapshot_hash": "6a3ee4da4c103c294650099b6a5cbefe7e4d2d139e1b9ec33757ff793c23d557"
+    },
+    {
+      "id": "claude-20261222-web-home-tabs",
+      "fingerprint": "27296604f2435072a83512e5cb7a241af6434d5c47173b00a030dbb97fd516ae",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "7b86b6466d4aa38eeae6b97a9e567265980231b65a5cc1ff24a131328f8fa54b"
     }
   ]
 }
