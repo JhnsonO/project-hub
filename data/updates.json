@@ -3316,6 +3316,17 @@
         "oev"
       ],
       "snapshot_hash": "d5b85b59fc989f9f2eedba0f1d421b150fb37a7f9758d07fec28f9e50ae634a7"
+    },
+    {
+      "id": "claude-20261222-switches-doubles",
+      "fingerprint": "968f717b9d3c1bb55dfc813d3eb1d005c9fa40e5ec854d6f766901dfd58b12b5",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking",
+        "web"
+      ],
+      "snapshot_hash": "59125692a1ed7932f910786a225e2b262b453babc508f2559c6b606b4c1789df"
     }
   ]
 }
