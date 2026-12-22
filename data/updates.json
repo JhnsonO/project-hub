@@ -3367,6 +3367,16 @@
         "cards"
       ],
       "snapshot_hash": "ef4f5085a8f6c9276189f0d4859faf6342a2843243c85257f614f15d76c70a8b"
+    },
+    {
+      "id": "claude-20261222-oev-unit-v0-01",
+      "fingerprint": "b85264c8e88f14ec12440efc76c76f889a4fcb6e43a507ab54ff930c7c0b7bef",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "oev"
+      ],
+      "snapshot_hash": "e4bddc0ec0fc978632eb213c1d93ecb7872a50ec027850d96c6cb550f8024d63"
     }
   ]
 }
