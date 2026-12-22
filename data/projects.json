@@ -11697,11 +11697,11 @@
         {
           "id": "ffa-booking-102",
           "name": "Make booking safe to run before launch",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
           "last_touched": "2026-12-22",
           "lane": "Build",
-          "note": "A separate worker for booking jobs, failure alerts to a phone, a daily check that payments and bookings agree, and a controlled switch for live payments.",
+          "note": "Booking jobs can now run apart from video jobs; the second worker still has to be switched on, test site first. Then failure alerts to a phone, a daily check that payments and bookings agree, and a controlled switch for live payments.",
           "depends_on": [
             "ffa-booking-101"
           ],
@@ -11710,6 +11710,11 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/538",
+              "label": "Pull request #538"
             }
           ]
         },

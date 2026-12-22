@@ -3337,6 +3337,16 @@
         "cards"
       ],
       "snapshot_hash": "a2ae405520c6c5a4ac361be6715dbf44be4a6f847acab2f8f5243c4d138b0bf2"
+    },
+    {
+      "id": "claude-20261222-staging-flow",
+      "fingerprint": "4ff12cdfd9aee0dd1ec0cd891bf65c71d01a8306ea06092e8ce50f6f77be239d",
+      "date": "2026-12-22",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "06c7a72ef6509a8967c5d120952ebe81202de4319274efaca88ced71c5d0347e"
     }
   ]
 }
