@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-22",
-  "updated_by": "claude",
+  "updated": "2026-12-23",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -5173,8 +5173,8 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "Merch priority · quote and proofs pack ready",
-      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff.",
+      "status": "Express order draft prepared · review pending",
+      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff. The combined supplier order workbook and a separate express batch draft were checked on 23 December.",
       "milestones": [
         {
           "name": "Order records established",
@@ -5193,9 +5193,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Review the unresolved garment measurements, colours, artwork and placement proofs, then send the pack for supplier quotation.",
+      "next_step": "Review the express batch artwork and specifications, resolve duplicates and confirm the outstanding fabric weight before requesting a supplier quote.",
       "watch": "The freight split and supplier pack are prepared, but supplier submission, quote approval, payment, production and fulfilment are not verified. Customer and order details remain in the protected source.",
-      "updated": "17 DEC",
+      "updated": "23 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -5246,8 +5246,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "A separate supplier-facing workbook was prepared from the visual order source, with unrelated sections and internal notes removed. Visual image placement, provisional sizes/colours and duplicate risk still need review before supplier quotation; no submission, payment or production approval is claimed.",
-          "last_touched": "2026-12-17",
+          "note": "The combined supplier workbook and a separate express batch workbook are saved. The item totals and separate branding and customisation columns were checked. Review image placement, provisional specifications and duplicate risk before requesting a supplier quote. Submission and production approval remain open.",
+          "last_touched": "2026-12-23",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -5425,7 +5425,14 @@
           "end": "2026-12-15"
         }
       ],
-      "target_asked_on": "2026-10-29"
+      "target_asked_on": "2026-10-29",
+      "questions": [
+        {
+          "id": "merch-confirm-fabric-weight",
+          "text": "What fabric weight did the supplier confirm for the garments?",
+          "asked_on": "2026-12-23"
+        }
+      ]
     },
     {
       "id": "linkedin",
