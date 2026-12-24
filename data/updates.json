@@ -3417,6 +3417,16 @@
         "media"
       ],
       "snapshot_hash": "496b9556772f643e7be089944eb83fa4206f88b3e64d12a8b145e08868cb58ff"
+    },
+    {
+      "id": "claude-20261224-upload-fallback-01",
+      "fingerprint": "7e73babd556d3da318a67bbb6e2c112ba979b325216e7f21edb4bd725f79f70d",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "auto"
+      ],
+      "snapshot_hash": "63ba85ab9d5c26a825c5097bb309f7c34d8cc57f783175812a14bd3d28a2a98c"
     }
   ]
 }
