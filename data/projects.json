@@ -3423,13 +3423,14 @@
           "name": "Switch off the old copy of the app",
           "status": "todo",
           "owner": null,
-          "note": "Three website pages still load from it. Swap their address, see a quiet week, then switch it off with approval.",
+          "note": "The website no longer loads from it. Left: the staff redirect goes live, one quiet week with no visits, then switch it off with approval.",
           "last_touched": "2026-12-24",
           "lane": "One app",
           "start": null,
           "end": null,
           "depends_on": [
-            "media-089"
+            "media-089",
+            "media-092"
           ],
           "evidence": [
             {
@@ -3457,6 +3458,26 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-automations/pull/96",
               "label": "PR #96 job addresses"
+            }
+          ]
+        },
+        {
+          "id": "media-092",
+          "name": "Move the website pages to the live app address",
+          "status": "done",
+          "owner": null,
+          "note": "Players, Game results and the players test page load from the live app. Cards, a profile, results and a goal clip were checked at phone and desktop size in Chrome. Real phones and Safari are not checked.",
+          "last_touched": "2026-12-24",
+          "lane": "One app",
+          "start": null,
+          "end": null,
+          "depends_on": [],
+          "completed_on": "2026-12-24",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
+              "label": "Media current state"
             }
           ]
         }
