@@ -3518,6 +3518,16 @@
         "media"
       ],
       "snapshot_hash": "9c39c43b393f4075a33ad7d1c14d81b5e13140af1db0367d415d329c5ddd2a2c"
+    },
+    {
+      "id": "claude-20261224-old-app-off-01",
+      "fingerprint": "a7d162df901a446f04e0a19b5931109bd940d026f4844db7a782e9f13d3fc4b4",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "63c4cf9f121dc097e2b74c8e8aae2d7da12446ff3b2c3b78980cb5dfe53f8fff"
     }
   ]
 }
