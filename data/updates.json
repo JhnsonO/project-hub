@@ -3397,6 +3397,16 @@
         "auto"
       ],
       "snapshot_hash": "adaf8b3db3ca9c4f42f547dd0d4f921e4ca0de4dc418158535c0b1c2eca146d9"
+    },
+    {
+      "id": "claude-20261224-stop-drive-copies-01",
+      "fingerprint": "54dfc1e53d68c65726c98e2b3cd197f7e23652a160c79d0664e9e9050e1516e5",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "auto"
+      ],
+      "snapshot_hash": "aeeab0fc7d7fb303a3c8eb957b0a361c1beaf2717b78de19dcb69964b0dd932f"
     }
   ]
 }

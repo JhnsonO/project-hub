@@ -3707,6 +3707,26 @@
               "label": "PR #90 Railway test scanner"
             }
           ]
+        },
+        {
+          "id": "auto-021",
+          "name": "Stop copying GoPro originals to Google Drive",
+          "status": "done",
+          "owner": null,
+          "note": "Johnson no longer needs the Drive copy. Uploads still go to YouTube and app storage. Existing Drive files and the XbotGo flow are unchanged. First upload after the change still to be observed.",
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/93",
+              "label": "PR #93 stop Drive copies"
+            }
+          ]
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
