@@ -4009,6 +4009,48 @@
           "lane": "Uploader",
           "start": null,
           "end": null
+        },
+        {
+          "id": "auto-026",
+          "name": "Build the Railway XbotGo scanner in test mode",
+          "status": "done",
+          "note": "Runs the live scanner's own code every 15 minutes and records which clips it would join. It cannot start uploads. 157 tests pass.",
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/98",
+              "label": "PR #98 XbotGo test scanner"
+            }
+          ]
+        },
+        {
+          "id": "auto-027",
+          "name": "Compare both XbotGo scanners, then switch to Railway",
+          "status": "todo",
+          "note": "Needs a few sessions with matching results, then Johnson's go-ahead. Uploads stay where they are.",
+          "completed_on": null,
+          "depends_on": [
+            "auto-026"
+          ],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/98",
+              "label": "PR #98 XbotGo test scanner"
+            }
+          ]
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
