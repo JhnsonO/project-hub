@@ -3407,6 +3407,16 @@
         "auto"
       ],
       "snapshot_hash": "aeeab0fc7d7fb303a3c8eb957b0a361c1beaf2717b78de19dcb69964b0dd932f"
+    },
+    {
+      "id": "claude-20261224-media-speed-release",
+      "fingerprint": "389eef307312cbc72b4148e0493012581c2196c8ca0d7b1f0552c4bfa4432dbe",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "496b9556772f643e7be089944eb83fa4206f88b3e64d12a8b145e08868cb58ff"
     }
   ]
 }
