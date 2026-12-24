@@ -3400,9 +3400,9 @@
         {
           "id": "media-089",
           "name": "Send staff from the old app address to the right one",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "Built, tested and on the test site. It is switched off until the next release, then turned on for the old address only.",
+          "note": "Done by turning the whole old address into a forwarder to the live app.",
           "last_touched": "2026-12-24",
           "lane": "One app",
           "start": null,
@@ -3416,14 +3416,15 @@
               "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
               "label": "Media current state"
             }
-          ]
+          ],
+          "completed_on": "2026-12-24"
         },
         {
           "id": "media-090",
           "name": "Switch off the old copy of the app",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "The website no longer loads from it. Left: the staff redirect goes live, one quiet week with no visits, then switch it off with approval.",
+          "note": "The old copy no longer runs. Its address forwards to the live app, so old bookmarks and shared clip links still work.",
           "last_touched": "2026-12-24",
           "lane": "One app",
           "start": null,
@@ -3438,7 +3439,8 @@
               "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
               "label": "Media current state"
             }
-          ]
+          ],
+          "completed_on": "2026-12-24"
         },
         {
           "id": "media-091",
