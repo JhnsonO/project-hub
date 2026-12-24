@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-24",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -3443,9 +3443,9 @@
         {
           "id": "media-091",
           "name": "Build the To publish page",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "Built and on the test site, not live. Staff check each new video, confirm camera and session, then make it public, with one alert per session. Automated tests pass at phone and tablet size. Real phone alerts and a real publish are not tested. Release needs approval.",
+          "note": "Live. Staff check each new video, confirm camera and session, then make it public. The uploader now tells the app about each new video.",
           "last_touched": "2026-12-24",
           "lane": "Publishing",
           "start": null,
@@ -3456,15 +3456,16 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
-              "label": "Media current state"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/543",
+              "label": "PR #543 release"
             },
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-automations/pull/99",
-              "label": "PR #99 uploader link (draft)"
+              "label": "PR #99 uploader link"
             }
-          ]
+          ],
+          "completed_on": "2026-12-24"
         },
         {
           "id": "media-092",
@@ -3483,6 +3484,27 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
               "label": "Media current state"
+            }
+          ]
+        },
+        {
+          "id": "media-093",
+          "name": "Try To publish with a real video and phone alerts",
+          "status": "todo",
+          "owner": null,
+          "note": "Turn alerts on, send a test alert on each phone, then watch the first real video go public.",
+          "last_touched": "2026-12-24",
+          "lane": "Publishing",
+          "start": null,
+          "end": null,
+          "depends_on": [
+            "media-091"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/543",
+              "label": "PR #543 release"
             }
           ]
         }

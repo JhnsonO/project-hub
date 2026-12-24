@@ -3508,6 +3508,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "ed1b7499cb7018437b98ff4ec7b91425915f4a3181325fbc5c5d687cb3c81d3e"
+    },
+    {
+      "id": "claude-20261224-to-publish-live-01",
+      "fingerprint": "27b847ad42ac1ecd1e0513e002fc0b83eeb219c5aed1feec4978de2e7ec5e341",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "9c39c43b393f4075a33ad7d1c14d81b5e13140af1db0367d415d329c5ddd2a2c"
     }
   ]
 }
