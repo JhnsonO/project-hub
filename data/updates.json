@@ -3528,6 +3528,16 @@
         "media"
       ],
       "snapshot_hash": "63c4cf9f121dc097e2b74c8e8aae2d7da12446ff3b2c3b78980cb5dfe53f8fff"
+    },
+    {
+      "id": "claude-20261224-oswald-preview-01",
+      "fingerprint": "6bbc653b805278362749f4d1accb92cfba494ebf44fcd209c02bd2cb771299b5",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "332b8e05576ae8d458e8405204c51e777770b5941a0e00d9809d25a1bbb81f70"
     }
   ]
 }
