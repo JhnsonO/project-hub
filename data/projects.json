@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-24",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -5629,8 +5629,8 @@
       "name": "FFA Merch & Rewards",
       "mono": "FM",
       "group": "FFA",
-      "status": "Express order draft prepared · review pending",
-      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff. The combined supplier order workbook and a separate express batch draft were checked on 23 December.",
+      "status": "Express supplier quote received · review pending",
+      "summary": "The current shipment is split: paid customer orders and selected pieces are planned for air freight, while the remaining stock is planned for truck freight. A supplier-order PDF and a visual supplier pack were created and verified as saved files; some source images are blurred and need replacement or approval before handoff. The combined supplier order workbook and a separate express batch draft were checked on 23 December. The express supplier quote has been received and is under review.",
       "milestones": [
         {
           "name": "Order records established",
@@ -5649,9 +5649,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Review the express batch artwork and specifications, resolve duplicates and confirm the outstanding fabric weight before requesting a supplier quote.",
-      "watch": "The freight split and supplier pack are prepared, but supplier submission, quote approval, payment, production and fulfilment are not verified. Customer and order details remain in the protected source.",
-      "updated": "23 DEC",
+      "next_step": "Reconcile the express quote against the draft order and confirm artwork, sizing, fabric weight and final terms before approval.",
+      "watch": "Supplier quote received. Final approval, production and fulfilment are not verified.",
+      "updated": "24 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1yO92jAmM0f1sN02165yW_zm1wbE9O8AiN1lNShnVDrI/edit"
@@ -5702,8 +5702,8 @@
           "name": "Confirm final draft items and production details",
           "status": "doing",
           "owner": "chatgpt",
-          "note": "The combined supplier workbook and a separate express batch workbook are saved. The item totals and separate branding and customisation columns were checked. Review image placement, provisional specifications and duplicate risk before requesting a supplier quote. Submission and production approval remain open.",
-          "last_touched": "2026-12-23",
+          "note": "The combined supplier workbook and a separate express batch workbook are saved. The item totals and separate branding and customisation columns were checked. Review image placement, provisional specifications and duplicate risk before requesting a supplier quote. Submission and production approval remain open. An express quote was received on 24 December; the quoted quantity matches the workbook total. Line-by-line review and approval remain open.",
+          "last_touched": "2026-12-24",
           "lane": "Restock",
           "start": null,
           "end": null,
@@ -9839,8 +9839,8 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Player accounts production rollout authorised · setup pending",
-      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and the four faults found were fixed and went live on 22 Dec, along with a staff list of refunds to sort, a way to clear stuck card payments and a check that stops refunds repeating money already given as credit, including when a refund and a resale, or two refunds, happen at the same moment. Off switches for moves, resale, place transfers, waitlist, weekly repeats and memberships are live, so the soft launch can start with simple booking only. Booking jobs now run on their own worker, on the test site and live, so a stuck video job should not hold them up. Player booking stays switched off and Acuity is unchanged.",
+      "status": "Booking release merged · player soft launch pending",
+      "summary": "Booking is switched off in production by flags and payments are in test mode only. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and the four faults found were fixed and went live on 22 Dec, along with a staff list of refunds to sort, a way to clear stuck card payments and a check that stops refunds repeating money already given as credit, including when a refund and a resale, or two refunds, happen at the same moment. Off switches for moves, resale, place transfers, waitlist, weekly repeats and memberships are live, so the soft launch can start with simple booking only. Booking jobs now run on their own worker, on the test site and live, so a stuck video job should not hold them up. Player booking stays switched off and Acuity is unchanged. The first soft-launch release bundle merged on 24 December. Public player booking remains pending; the invite-only session controls are recorded as test-site work.",
       "milestones": [
         {
           "name": "Architecture and system design",
@@ -9903,9 +9903,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Finish making booking safe to run: failure alerts and a controlled switch for live payments (both in progress), then a daily money check. Still to do by hand: re-paste the booking embed and set the proxy header. Mock-up review and player accounts setup continue separately.",
+      "next_step": "Finish the launch checks and confirm the go/no-go before opening public player booking. The first public pilot is one Monday session.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
-      "updated": "22 DEC",
+      "updated": "24 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -12219,6 +12219,36 @@
               "label": "Pull request #530"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-108",
+          "name": "Merge the first soft-launch release bundle",
+          "status": "done",
+          "owner": "claude",
+          "last_touched": "2026-12-24",
+          "completed_on": "2026-12-24",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "Release PR #539 merged on 24 December. CI passed; the separate responsive audit did not pass. The merge did not open public player booking.",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/539",
+              "label": "Merged release bundle"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-109",
+          "name": "Confirm readiness for the public booking pilot",
+          "status": "doing",
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Release",
+          "depends_on": [
+            "ffa-booking-108"
+          ],
+          "note": "One Monday session is in scope for public booking; the earlier session is invite-only. 4 January 2027 is a conditional target, subject to the launch checks and go/no-go."
         }
       ]
     }

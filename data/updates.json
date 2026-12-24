@@ -3497,6 +3497,17 @@
         "media"
       ],
       "snapshot_hash": "103c80218da72b4755b092ddb41af073968ee74f41e9c75cf8228283da8ab904"
+    },
+    {
+      "id": "chatgpt-20261224-merch-booking-reconcile-01",
+      "fingerprint": "5f54c2889153c12ed485f35405cfc53c7271e6a17f27f69be89b9ab970045f4c",
+      "date": "2026-12-24",
+      "editor": "chatgpt",
+      "projects": [
+        "merch",
+        "ffa-booking"
+      ],
+      "snapshot_hash": "ed1b7499cb7018437b98ff4ec7b91425915f4a3181325fbc5c5d687cb3c81d3e"
     }
   ]
 }
