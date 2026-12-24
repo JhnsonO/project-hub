@@ -3403,7 +3403,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Compare the Railway test scanner with the live one after a few days of new footage, then decide on switching over.",
+      "next_step": "Check that the 23 December double session uploads as two videos, then compare the Railway test scanner with the live one.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
       "updated": "24 DEC",
       "workspace": {
@@ -3863,6 +3863,69 @@
               "label": "PR #94 automatic fallback"
             }
           ]
+        },
+        {
+          "id": "auto-023",
+          "name": "Add session times and FOLLOWcam to video titles",
+          "status": "done",
+          "note": "GoPro and XbotGo titles now carry the session time, so 6pm and 7pm sessions stay apart. The XbotGo is called FOLLOWcam in new titles and in the app; the wide angle stays the Main cam. Checked in the live results feed. First upload with a new title still to be observed.",
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/95",
+              "label": "PR #95 titles and clip joining"
+            }
+          ],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "auto-024",
+          "name": "Join XbotGo clips by session, not by clock hour",
+          "status": "done",
+          "note": "Clips that run on from each other become one video; a gap over 8 minutes starts the next. Live, with 149 tests passing and one clean live scan of an empty inbox.",
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/95",
+              "label": "PR #95 titles and clip joining"
+            }
+          ],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "auto-025",
+          "name": "Check the first double session uploads as two videos",
+          "status": "todo",
+          "note": "Wednesday 23 December: five clips should come out as a 7pm and an 8pm video.",
+          "completed_on": null,
+          "depends_on": [
+            "auto-023",
+            "auto-024"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/95",
+              "label": "PR #95 titles and clip joining"
+            }
+          ],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
