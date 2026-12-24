@@ -29,9 +29,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Check the home and booking pages on a real phone.",
+      "next_step": "Check the Oswald preview on a real phone, then approve it to go live.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "22 DEC",
+      "updated": "24 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -865,6 +865,66 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/533",
               "label": "Pull request #533"
+            }
+          ]
+        },
+        {
+          "id": "web-041",
+          "name": "Consistency fixes on live pages",
+          "status": "done",
+          "owner": null,
+          "note": "Ecclesia desktop menu readable, league dates corrected on the FAQs, old venue count removed from Partners, out-of-date offer removed from the Tech Tracksuit, and five old pages switched off (not deleted). Checked on the live site.",
+          "last_touched": "2026-12-24",
+          "lane": "Content",
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift handover"
+            }
+          ]
+        },
+        {
+          "id": "web-042",
+          "name": "Oswald font across the site",
+          "status": "doing",
+          "owner": null,
+          "note": "Oswald headings with Inter paragraphs are in Squarespace as a hidden preview. Visitors still see the old fonts. Checked in Chrome at phone and desktop sizes; not on a real phone. Waits for Johnson's yes.",
+          "last_touched": "2026-12-24",
+          "lane": "Website",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift handover"
+            }
+          ]
+        },
+        {
+          "id": "web-043",
+          "name": "Correct the About Us league dates and venue count",
+          "status": "todo",
+          "owner": null,
+          "note": "About Us still shows the old Season 1 dates and venue count. Needs a manual edit in Squarespace.",
+          "last_touched": "2026-12-24",
+          "lane": "Content",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Facelift handover"
             }
           ]
         }
