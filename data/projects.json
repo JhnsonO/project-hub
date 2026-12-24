@@ -3443,9 +3443,9 @@
         {
           "id": "media-091",
           "name": "Build the To publish page",
-          "status": "todo",
+          "status": "doing",
           "owner": null,
-          "note": "Mock-up made: staff check each new video, confirm the camera and session, then make it public. App alerts, one per session.",
+          "note": "Built and on the test site, not live. Staff check each new video, confirm camera and session, then make it public, with one alert per session. Automated tests pass at phone and tablet size. Real phone alerts and a real publish are not tested. Release needs approval.",
           "last_touched": "2026-12-24",
           "lane": "Publishing",
           "start": null,
@@ -3456,8 +3456,13 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-automations/pull/96",
-              "label": "PR #96 job addresses"
+              "url": "https://github.com/JhnsonO/ffa-media/blob/staging/docs/current-state.md",
+              "label": "Media current state"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/99",
+              "label": "PR #99 uploader link (draft)"
             }
           ]
         },
