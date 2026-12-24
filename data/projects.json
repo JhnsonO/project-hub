@@ -29,7 +29,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Check the Oswald preview on a real phone, then approve it to go live.",
+      "next_step": "Paste the approved Oswald styles into Squarespace and fix the About Us dates in the same login.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
       "updated": "24 DEC",
       "workspace": {
@@ -873,7 +873,7 @@
           "name": "Consistency fixes on live pages",
           "status": "done",
           "owner": null,
-          "note": "Ecclesia desktop menu readable, league dates corrected on the FAQs, old venue count removed from Partners, out-of-date offer removed from the Tech Tracksuit, and five old pages switched off (not deleted). Checked on the live site.",
+          "note": "Ecclesia desktop menu readable, league dates corrected on the FAQs, old venue count removed from Partners, out-of-date offer removed from four shop products, and five old pages switched off (not deleted). Checked on the live site.",
           "last_touched": "2026-12-24",
           "lane": "Content",
           "start": "2026-12-24",
@@ -893,7 +893,7 @@
           "name": "Oswald font across the site",
           "status": "doing",
           "owner": null,
-          "note": "Oswald headings with Inter paragraphs are in Squarespace as a hidden preview. Visitors still see the old fonts. Checked in Chrome at phone and desktop sizes; not on a real phone. Waits for Johnson's yes.",
+          "note": "Approved on 24 December and tested on ten live pages in Chrome at phone and desktop sizes. Not live yet: one paste in Squarespace is left. Not tried on a real phone by the assistant.",
           "last_touched": "2026-12-24",
           "lane": "Website",
           "start": null,
