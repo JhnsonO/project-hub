@@ -3843,6 +3843,26 @@
               "label": "PR #93 stop Drive copies"
             }
           ]
+        },
+        {
+          "id": "auto-022",
+          "name": "Automatic backup machine for GoPro uploads",
+          "status": "done",
+          "owner": null,
+          "note": "If GitHub never starts an upload, it moves to the backup machine by itself. A 21.5 GB match passed a full transfer test on 24 December. The first real YouTube upload through the backup is still to be observed. Full cover needs the Railway scanner switch-over (auto-020).",
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-24",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/94",
+              "label": "PR #94 automatic fallback"
+            }
+          ]
         }
       ],
       "watch": "Evening scheduled tests passed; first daily-run delivery and full upload metadata remain open.",
