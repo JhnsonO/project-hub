@@ -3507,7 +3507,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Check that the 23 December double session uploads as two videos, then compare the Railway test scanner with the live one.",
+      "next_step": "Compare the Railway test scanners with the live ones over the next few sessions, then ask Johnson before switching.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
       "updated": "24 DEC",
       "workspace": {
@@ -4011,9 +4011,9 @@
         {
           "id": "auto-025",
           "name": "Check the first double session uploads as two videos",
-          "status": "todo",
-          "note": "Wednesday 23 December: five clips should come out as a 7pm and an 8pm video.",
-          "completed_on": null,
+          "status": "done",
+          "note": "The five clips from Wednesday 23 December came out as two videos with the right titles: 7pm from two clips and 8pm from three. The Railway test scanner chose the same clips.",
+          "completed_on": "2026-12-24",
           "depends_on": [
             "auto-023",
             "auto-024"
