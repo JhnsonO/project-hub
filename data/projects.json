@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-23",
-  "updated_by": "chatgpt",
+  "updated": "2026-12-24",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -3287,9 +3287,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Watch for the first held-back video picked up by a follow-up scan; renew the timer's GitHub token before 7 Dec 2027.",
+      "next_step": "Compare the Railway test scanner with the live one after a few days of new footage, then decide on switching over.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
-      "updated": "08 DEC",
+      "updated": "24 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1UJB8kzBW1kOBgKizUuaw8we2bPYUqhF6vmeVv6oLPco/edit"
@@ -3661,6 +3661,50 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-automations/pull/80",
               "label": "PR #80 scanner re-check"
+            }
+          ]
+        },
+        {
+          "id": "auto-019",
+          "name": "Build the Railway GoPro scanner in test mode",
+          "status": "done",
+          "owner": null,
+          "note": "Runs every 15 minutes beside the live scanner and records what it would send for upload. It cannot start uploads. Matched the live scanner's decisions in 40 simulated scans, and its first real run completed on 24 December.",
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-24",
+          "depends_on": [
+            "auto-018"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/90",
+              "label": "PR #90 Railway test scanner"
+            }
+          ]
+        },
+        {
+          "id": "auto-020",
+          "name": "Compare both scanners, then switch scanning to Railway",
+          "status": "todo",
+          "owner": null,
+          "note": "Needs a few days of results with new footage, then Johnson's go-ahead. Moves scanning off GitHub Actions; uploads stay where they are.",
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "auto-019"
+          ],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/90",
+              "label": "PR #90 Railway test scanner"
             }
           ]
         }
