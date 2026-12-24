@@ -3437,6 +3437,16 @@
         "auto"
       ],
       "snapshot_hash": "c9b8003cc1f9523ba432f2a54b0c2d8c4138f14ab78e2367bbcea68097824bf7"
+    },
+    {
+      "id": "claude-20261224-one-app-01",
+      "fingerprint": "aa53ac2addf749325b236b02b1d4bd3fc2196aa58a65a729a55e2a996e1c7fc1",
+      "date": "2026-12-24",
+      "editor": "claude",
+      "projects": [
+        "media"
+      ],
+      "snapshot_hash": "059139ec5a7ee19c1fd6de204c464a75b30e873173e16569b21717bb8db68f8b"
     }
   ]
 }
