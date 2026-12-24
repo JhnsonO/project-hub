@@ -3507,7 +3507,7 @@
           "status": "todo"
         }
       ],
-      "next_step": "Compare the Railway test scanners with the live ones over the next few sessions, then ask Johnson before switching.",
+      "next_step": "Check the first XbotGo session started by Railway, then get the GoPro scanner ready to switch.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
       "updated": "24 DEC",
       "workspace": {
@@ -4054,9 +4054,9 @@
         {
           "id": "auto-027",
           "name": "Compare both XbotGo scanners, then switch to Railway",
-          "status": "todo",
-          "note": "Needs a few sessions with matching results, then Johnson's go-ahead. Uploads stay where they are.",
-          "completed_on": null,
+          "status": "done",
+          "note": "Both scanners chose the same clips for two sessions, then Johnson approved the switch. Railway now scans every 15 minutes and starts the uploads; the GitHub scan is a manual backup. 165 tests pass. First live scan was clean, with an empty inbox.",
+          "completed_on": "2026-12-24",
           "depends_on": [
             "auto-026"
           ],
@@ -4068,8 +4068,50 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-automations/pull/98",
-              "label": "PR #98 XbotGo test scanner"
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/100",
+              "label": "PR #100 Railway starts XbotGo uploads"
+            }
+          ]
+        },
+        {
+          "id": "auto-028",
+          "name": "Check the first XbotGo session started by Railway",
+          "note": "The next clips put in the inbox should upload once, with the right time in the title.",
+          "depends_on": [
+            "auto-027"
+          ],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "status": "todo",
+          "completed_on": null,
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/100",
+              "label": "PR #100 Railway starts XbotGo uploads"
+            }
+          ]
+        },
+        {
+          "id": "auto-029",
+          "name": "Get the Railway GoPro scanner ready to switch",
+          "note": "It must renew the GoPro login when it expires, as the live scanner does, and handle a few new videos correctly. Then ask Johnson.",
+          "depends_on": [],
+          "owner": null,
+          "last_touched": "2026-12-24",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "status": "todo",
+          "completed_on": null,
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/pull/100",
+              "label": "PR #100 Railway starts XbotGo uploads"
             }
           ]
         }
