@@ -12476,6 +12476,24 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-118",
+          "name": "Routine software updates",
+          "status": "done",
+          "owner": "claude",
+          "last_touched": "2026-12-25",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "The libraries the app is built on were updated, tested and released to the live app on 25 December.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ],
+          "completed_on": "2026-12-25"
         }
       ]
     }
