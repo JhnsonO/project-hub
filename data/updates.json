@@ -3568,6 +3568,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c363f6c71b455d640e2ed971f719d076e1fa7ac2c0ebe6a769c9b926daeadb7d"
+    },
+    {
+      "id": "claude-20261225-real-payment-test",
+      "fingerprint": "ab9c20fdb3d10f08df9bcc6e8a90fd815cb9d457b65facdbab73fd608a6438cd",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "c62b39def25e7c1e0d6f844e010925d78a3b43d931beed0ad60be37b520d8ae4"
     }
   ]
 }
