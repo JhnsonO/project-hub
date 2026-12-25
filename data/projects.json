@@ -12442,6 +12442,23 @@
             }
           ],
           "completed_on": "2026-12-25"
+        },
+        {
+          "id": "ffa-booking-116",
+          "name": "Round icon buttons for playing level",
+          "status": "doing",
+          "owner": "claude",
+          "last_touched": "2026-12-25",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "Design approved and on the test site. Next: check it on a phone, then release it to the live form.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
