@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-25",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -31,7 +31,7 @@
       ],
       "next_step": "Paste the approved Oswald styles into Squarespace and fix the About Us dates in the same login.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "24 DEC",
+      "updated": "25 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -927,6 +927,29 @@
               "label": "Facelift handover"
             }
           ]
+        },
+        {
+          "id": "web-044",
+          "name": "Fix Midlands Cup gallery thumbnail crops",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Website QA",
+          "depends_on": [],
+          "last_touched": "2026-12-24",
+          "completed_on": "2026-12-24",
+          "note": "The crop correction went live on 24 December. The gallery layout passed emulated phone, tablet and desktop checks; physical-device QA is open."
+        },
+        {
+          "id": "web-045",
+          "name": "Replace three damaged Midlands Cup gallery photos",
+          "status": "todo",
+          "owner": null,
+          "lane": "Website QA",
+          "depends_on": [
+            "web-044"
+          ],
+          "last_touched": "2026-12-24",
+          "note": "Verify source copies, replace the damaged photos in the main and team galleries, then check the result on a phone."
         }
       ],
       "target": "2026-10-30"
@@ -12325,14 +12348,15 @@
         {
           "id": "ffa-booking-109",
           "name": "Confirm readiness for the public booking pilot",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "last_touched": "2026-12-24",
+          "last_touched": "2026-12-25",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-108"
           ],
-          "note": "One Monday session is in scope for public booking; the earlier session is invite-only. 4 January 2027 is a conditional target, subject to the launch checks and go/no-go."
+          "note": "The earlier conditional January target was superseded by the approved limited opening on 25 December. The first real Android booking, cancellation and refund passed. Guest and iPhone checks remain open; this does not establish broader launch readiness.",
+          "completed_on": "2026-12-25"
         },
         {
           "id": "ffa-booking-110",
