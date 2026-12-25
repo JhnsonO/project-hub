@@ -3588,6 +3588,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "daa20692f7f5cd5bb7564685ab42ab067138564f448fce5b6c3d0faa2792d8d8"
+    },
+    {
+      "id": "claude-20261225-week-sessions",
+      "fingerprint": "c28aeddada239d271bf0790016ce8aa704581e385e0ba8c481742393be8c3922",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "31049e3fa516159bc2fd321f036cfefe21e3fc9c8906dc3eef03aa93e46943ac"
     }
   ]
 }
