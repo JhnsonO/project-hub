@@ -3598,6 +3598,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "31049e3fa516159bc2fd321f036cfefe21e3fc9c8906dc3eef03aa93e46943ac"
+    },
+    {
+      "id": "claude-20261225-sat-tue",
+      "fingerprint": "a9302764fe1bd3028a0c54c9d3a687dfad6b480b513723d0996eb1c8c2ddb7bb",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "ef289e832f12ff5d417c7fedd6ca2d245636e9d06ce647b6f14b13db27e26e58"
     }
   ]
 }
