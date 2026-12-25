@@ -3548,6 +3548,16 @@
         "web"
       ],
       "snapshot_hash": "2343aef7fc39cc41314fa45ede8a3853afb57e194e72b051b5465120204d478f"
+    },
+    {
+      "id": "claude-20261225-payments-page",
+      "fingerprint": "63dc1dba041267f003c648ef614269e9524e46ce23b449116fb26e7e9dc5102a",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "4720a2877b1bd0a334672706aa1698d74158e6ad00ead1d56f644e744e3ed22e"
     }
   ]
 }

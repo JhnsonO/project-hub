@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -9989,7 +9989,7 @@
       ],
       "next_step": "Finish the launch checks and confirm the go/no-go before opening public player booking. The first public pilot is one Monday session.",
       "watch": "Player accounts remain disabled in production pending hostname, provider, database-backup and live acceptance checks. Checkout and payments remain disabled; Acuity stays unchanged.",
-      "updated": "24 DEC",
+      "updated": "25 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -12333,6 +12333,23 @@
             "ffa-booking-108"
           ],
           "note": "One Monday session is in scope for public booking; the earlier session is invite-only. 4 January 2027 is a conditional target, subject to the launch checks and go/no-go."
+        },
+        {
+          "id": "ffa-booking-110",
+          "name": "Staff Payments page with refunds",
+          "status": "doing",
+          "owner": "claude",
+          "last_touched": "2026-12-25",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "On the test site, not live. Staff see every payment and refund in one place and can refund from there. Automated checks passed at phone, tablet and desktop sizes; real payments and real phones are untested. Next: Johnson tries it, then decides on release after the sessions of 28 December to 2 January.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
