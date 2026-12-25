@@ -3638,6 +3638,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d4117ef99f5533b7b92d5b485a9b56b7fdaf1cd2ce5d1e4deaaf88f2f47c42d5"
+    },
+    {
+      "id": "claude-20261225-pay-by-card",
+      "fingerprint": "2d498e48f3131de6657a3633d916b9c568cc1f38ca06ecb05fc96943b2240378",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9e1b148e9b7d6ec04544060da26e710ad61fda8b8d81104a9bae7002bef343ae"
     }
   ]
 }
