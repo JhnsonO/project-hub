@@ -12350,6 +12350,40 @@
               "label": "FFA Booking board, roadmap and handover"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-111",
+          "name": "Link-only sessions: release ready",
+          "status": "doing",
+          "owner": "claude",
+          "last_touched": "2026-12-25",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "Release prepared with only the link-only session settings; the Payments page is left out. All automated tests passed locally on 25 December. Not live. Next: Johnson's approval, then the final checks on GitHub.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-112",
+          "name": "Website list: chosen dates from the new booking system",
+          "status": "doing",
+          "owner": "claude",
+          "last_touched": "2026-12-25",
+          "lane": "Release",
+          "depends_on": [],
+          "note": "The website list can show chosen dates from FFA Booking while the rest stay on Acuity, and looks unchanged until booking opens. Tested against copies of the live pages at phone, tablet and desktop sizes. Not live; real phones are untested. Next: Johnson's approval to add it to the website.",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
         }
       ]
     }
