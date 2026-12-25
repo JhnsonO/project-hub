@@ -9987,7 +9987,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Add the new session list to the website, set up the sessions for 28 December to 2 January, then book and cancel one real session before opening to players.",
+      "next_step": "Set up the sessions for 28 December to 2 January, then book and cancel one real session before opening to players.",
       "watch": "Player booking stays closed until a real booking and cancellation have been tested. Acuity stays in use for later dates.",
       "updated": "25 DEC",
       "target": null,
@@ -12372,19 +12372,20 @@
         {
           "id": "ffa-booking-112",
           "name": "Website list: chosen dates from the new booking system",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "last_touched": "2026-12-25",
           "lane": "Release",
           "depends_on": [],
-          "note": "The website list can show chosen dates from FFA Booking while the rest stay on Acuity, and looks unchanged until booking opens. Tested against copies of the live pages at phone, tablet and desktop sizes. Not live; real phones are untested. Next: Johnson's approval to add it to the website.",
+          "note": "Live on the Home and Book pages since 25 December. Dates still go to Acuity until booking opens. Checked at phone, tablet and desktop sizes; real phones are untested.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-25"
         },
         {
           "id": "ffa-booking-113",
