@@ -9923,7 +9923,7 @@
       "name": "FFA Booking",
       "mono": "BK",
       "group": "FFA",
-      "status": "Open to players · first real booking being tested",
+      "status": "Open to players · first real booking passed",
       "summary": "Player booking opened on 25 December for the sessions of 28 December to 2 January, with live payments; later dates stay on Acuity. On 19 Dec the consolidated booking work (pull request #444) and the new Bookings entry in the FFA Media staff app (#445, admin only, in the Sessions switcher) were merged to main and the live services redeployed. Built and tested before the merge: password and Google sign-in alongside email links, the approved player account area, the staff Memberships and Invoices redesigns (full Stripe test-mode run on the test site), a Membership page with a 14-day cancel and refund, and Sessions and My bookings screens with calendar view and per-week skip and move. On the test site Bookings loaded on phone and desktop. A phone fix (#447) stops the booking app's bottom bar being covered, and a test fix (#448) is merged; tablet and the live app's Bookings tab are unchecked. Still open: real-device checks, guest checkout, existing-player acceptance and the hybrid pilot gates (capacity and combined-roster acceptance are gates, not verified capabilities). Account onboarding stays separate from booking cutover, and no cutover date is committed. The mock-up of the wider staff-app wiring (roster, Memberships, Invoices, player booking account) awaits Johnson's review. On 19 Dec Johnson authorised account-only production activation after release checks; the newest main CI passed. Test login worked, but the production account endpoint remains disabled and the dedicated hostname is not configured. On 21 Dec the first batch of audit fixes (five reviewed pull requests covering cancel and refund safety, messages, staff session actions, staff sign-in lockout and late fines) was merged to main, and went live the same day because merges deploy automatically. Wave 2 followed on 21 Dec and is live: waitlist and repeats, memberships, moves and account credit, capacity with Acuity, a 1pm refund cut-off, and waitlist group, repeat and free-place rules. Wave 3 (staff screens, permissions and player merge approval) is also merged. Soft-launch tests for book, pay, cancel, roster and check-in were then written and run: most rules passed, and the four faults found were fixed and went live on 22 Dec, along with a staff list of refunds to sort, a way to clear stuck card payments and a check that stops refunds repeating money already given as credit, including when a refund and a resale, or two refunds, happen at the same moment. Off switches for moves, resale, place transfers, waitlist, weekly repeats and memberships are live, so the soft launch can start with simple booking only. Booking jobs now run on their own worker, on the test site and live, so a stuck video job should not hold them up. The first soft-launch release bundle merged on 24 December.",
       "milestones": [
         {
@@ -9987,8 +9987,8 @@
           "status": "doing"
         }
       ],
-      "next_step": "Book and cancel one real session, then check the payment, refund and emails.",
-      "watch": "The first real booking and cancellation have not been checked yet. Acuity stays in use for later dates.",
+      "next_step": "Share the booking page with players, and confirm Tuesday's pitch.",
+      "watch": "iPhone, typed-in card details and guest booking have not been tried with a real payment. Acuity stays in use for later dates.",
       "updated": "25 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -12426,21 +12426,22 @@
         {
           "id": "ffa-booking-115",
           "name": "Test one real booking and cancellation",
-          "status": "doing",
-          "owner": null,
+          "status": "done",
+          "owner": "claude",
           "last_touched": "2026-12-25",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-114"
           ],
-          "note": "Booking is open. Next: book and cancel one ticket, then check the payment, refund and emails.",
+          "note": "One real booking was paid for on an Android phone, cancelled by the player and refunded in full. Emails were sent and the place reopened. iPhone and guest booking are untested.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-25"
         }
       ]
     }

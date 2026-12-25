@@ -3618,6 +3618,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "32cd9d1684b81233d2ba1cb42053a092259a30d91800337cbd8be1e0967efbb4"
+    },
+    {
+      "id": "claude-20261225-first-booking",
+      "fingerprint": "1bc285b12af0c5143007c9fea71804132e70b429587c787cf2980d37bfeb7394",
+      "date": "2026-12-25",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "5944073197015fd80dfdc45b66158683c230fbcbc26db53dc9cb3113a62f64ae"
     }
   ]
 }
