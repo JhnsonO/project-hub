@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-26",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -12522,19 +12522,20 @@
         {
           "id": "ffa-booking-119",
           "name": "Front desk home page in FFA Media",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Built from an approved mock-up and on the test site: the week's sessions, hold-first reserve, session updates and payment chasing for the bookings staff member. Automated tests and a browser walk passed; real-phone try-out and approval for live remain.",
+          "note": "Live since 26 December on Johnson's yes, released on its own and matched to the look of the booking screens. Automated checks passed; real phones, real messages and payment links are untested. Next: the bookings staff member tries it.",
           "last_touched": "2026-12-26",
-          "lane": "Build",
+          "lane": "Release",
           "depends_on": [],
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/commit/d563d71",
-              "label": "Front desk home page on the test branch"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/550",
+              "label": "Front desk home page released to live"
             }
-          ]
+          ],
+          "completed_on": "2026-12-26"
         }
       ]
     }
