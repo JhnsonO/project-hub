@@ -3669,6 +3669,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "947204ce0ed630405c23e59def200864c1e7549e20913495eee519a0c08b7bd3"
+    },
+    {
+      "id": "claude-20261226-front-desk-home-01",
+      "fingerprint": "0c17fca529bbccc942b71cdb890a308655de442077ec3d39f92a3c17444eea0b",
+      "date": "2026-12-26",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "06b913e52b5b2df1da4a8bbcdad5a2e1201948d304e6da9ce4b7da1ff10e2a2b"
     }
   ]
 }
