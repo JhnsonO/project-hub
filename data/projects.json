@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-26",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -10011,7 +10011,7 @@
         }
       ],
       "next_step": "Share the booking page with players, and confirm Tuesday's pitch.",
-      "watch": "iPhone, typed-in card details and guest booking have not been tried with a real payment. Acuity stays in use for later dates.",
+      "watch": "A real guest Apple Pay booking on iPhone and its staff cancellation and refund passed. Manual card entry remains unverified; Acuity stays in use for later dates.",
       "updated": "26 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
@@ -12288,9 +12288,9 @@
           "name": "Make booking safe to run before launch",
           "status": "doing",
           "owner": "claude",
-          "last_touched": "2026-12-22",
+          "last_touched": "2026-12-25",
           "lane": "Build",
-          "note": "Booking jobs now run apart from video jobs on the test site and the live app (22 Dec). Still to confirm: one live login email through the new worker. In progress: failure alerts and a controlled switch for live payments. Then a daily check that payments and bookings agree.",
+          "note": "Booking jobs now run apart from video jobs on the test site and the live app (22 Dec). Still to confirm: one live login email through the new worker. In progress: failure alerts and a controlled switch for live payments. Then a daily check that payments and bookings agree. On 25 December the production payment reconciliation job ran successfully. Matching a real booking payment was not established by that initial run.",
           "depends_on": [
             "ffa-booking-101"
           ],
@@ -12355,7 +12355,7 @@
           "depends_on": [
             "ffa-booking-108"
           ],
-          "note": "The earlier conditional January target was superseded by the approved limited opening on 25 December. The first real Android booking, cancellation and refund passed. Guest and iPhone checks remain open; this does not establish broader launch readiness.",
+          "note": "The earlier conditional January target was superseded by the approved limited opening on 25 December. The first real Android booking, cancellation and refund passed. A later guest iPhone Apple Pay booking and staff cancellation and refund also passed. Manual card entry and broader launch readiness remain open.",
           "completed_on": "2026-12-25"
         },
         {
@@ -12457,7 +12457,7 @@
           "depends_on": [
             "ffa-booking-114"
           ],
-          "note": "One real booking was paid for on an Android phone, cancelled by the player and refunded in full. Emails were sent and the place reopened. iPhone and guest booking are untested.",
+          "note": "One real booking was paid for on an Android phone, cancelled by the player and refunded in full. Emails were sent and the place reopened. A later real guest booking on iPhone Safari with Apple Pay, followed by staff cancellation and refund, also passed. Manual card entry remains unverified.",
           "evidence": [
             {
               "provider": "Google",
