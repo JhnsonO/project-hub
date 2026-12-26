@@ -3699,6 +3699,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "1d16f1444f32d6c52984ceaa656e51f4d7b3d4ada2b39704e8221317c54c0536"
+    },
+    {
+      "id": "claude-20261226-joy-home-live",
+      "fingerprint": "218dbca3c09a4953268298692b8d1dacbce6cddb71dce3bf0e9b37dda022da11",
+      "date": "2026-12-26",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d691f7d545b3ddd8f3677b183f1cadb17bc622fbf3d28c778291aba8ef711718"
     }
   ]
 }
