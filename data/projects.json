@@ -31,7 +31,7 @@
       ],
       "next_step": "Paste the approved Oswald styles into Squarespace and fix the About Us dates in the same login.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "25 DEC",
+      "updated": "27 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -950,6 +950,16 @@
           ],
           "last_touched": "2026-12-24",
           "note": "Verify source copies, replace the damaged photos in the main and team galleries, then check the result on a phone."
+        },
+        {
+          "id": "web-046",
+          "name": "Add FFA logo animations to the website",
+          "status": "doing",
+          "owner": "claude",
+          "lane": "Website QA",
+          "depends_on": [],
+          "last_touched": "2026-12-27",
+          "note": "Five short animations are installed but switched off for visitors. Emulated phone and desktop checks passed. Next: Johnson tries them on a real phone and picks which stay."
         }
       ],
       "target": "2026-10-30"
