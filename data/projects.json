@@ -954,12 +954,13 @@
         {
           "id": "web-046",
           "name": "Add FFA logo animations to the website",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Website QA",
           "depends_on": [],
           "last_touched": "2026-12-27",
-          "note": "Five short animations are installed but switched off for visitors. Emulated phone and desktop checks passed. Next: Johnson tries them on a real phone and picks which stay."
+          "note": "Five short animations are live on the website and switch themselves off for reduced motion and low-power phones. Emulated phone and desktop checks passed. Safari and a real booking are not tested yet.",
+          "completed_on": "2026-12-27"
         }
       ],
       "target": "2026-10-30"
