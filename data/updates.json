@@ -4029,6 +4029,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "9f1225820c06d35d28ea1b4f30d2b584d2a7927924daa86873a9995ca4e89e8c"
+    },
+    {
+      "id": "claude-20261227-reserved-notice-live",
+      "fingerprint": "c6de932df05b31da484d5b00e6bce0c07b0ad24f0ba668a856c9fd8b55d01277",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "5601eb8882a54699a1a8b07cf7e23c4caacda60c30f84a40335515ef4cfe2ff7"
     }
   ]
 }
