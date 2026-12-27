@@ -6165,7 +6165,7 @@
           "status": "doing"
         }
       ],
-      "next_step": "Check the Game results and Players pages on a real phone, then make clip tags and approved claims agree in the staff app.",
+      "next_step": "Check the Players and Game results pages, and logging in to claim a goal, on a real phone. Then correct the 11 December results.",
       "watch": "The new Players page is live but has not been tried on a real phone or in Safari. Streak lists are empty until players build streaks.",
       "updated": "27 DEC",
       "target_asked_on": "2026-11-06",
@@ -8547,6 +8547,39 @@
             }
           ],
           "note": "Found 27 Dec: one early-December session has a clip with a negative time, so any staff clip list that includes it fails to load. Older problem, not caused by the clip tag release. Not started."
+        },
+        {
+          "id": "cards-customer-audit",
+          "name": "Fix what the customer audit found on Players, Results and Account",
+          "status": "done",
+          "owner": "claude",
+          "last_touched": "2026-12-27",
+          "lane": "Player identity and rewards",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/557",
+              "label": "Customer audit fixes"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "27 December handover"
+            }
+          ],
+          "completed_on": "2026-12-27",
+          "note": "Live 27 Dec. Player pages label the tier bar and both sets of numbers, claiming goals offers log in first, session times are tidy, and log-in links work. Checked at phone and desktop size in a browser, not on a real phone."
+        },
+        {
+          "id": "cards-11-dec-results",
+          "name": "Correct the 11 December results",
+          "status": "todo",
+          "owner": null,
+          "last_touched": "2026-12-27",
+          "lane": "Player identity and rewards",
+          "depends_on": [],
+          "note": "The 7pm game lists more goals than its score, and the 6pm game has no teams or score."
         }
       ]
     },
