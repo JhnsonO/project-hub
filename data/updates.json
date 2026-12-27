@@ -3919,6 +3919,16 @@
         "cards"
       ],
       "snapshot_hash": "4463f0fc976c3f78b26d9e9df8d0dab3f077e1084d17dbc1b65c589279076f1d"
+    },
+    {
+      "id": "claude-20261227-auto-renew-released",
+      "fingerprint": "39b5895a38e96a5345fc2a12017945204f54791bc4fb75f4786ca901ad5c91d1",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "109b6634cfeb8ea7167314c4e7ed155ed7546bb0ab3116a2389f2874abc60fe3"
     }
   ]
 }
