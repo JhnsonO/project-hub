@@ -8535,8 +8535,8 @@
         {
           "id": "cards-clip-negative-time",
           "name": "Fix the session whose clip times stop the staff clip list loading",
-          "status": "todo",
-          "owner": null,
+          "status": "done",
+          "owner": "claude",
           "last_touched": "2026-12-27",
           "lane": "Player identity and rewards",
           "depends_on": [],
@@ -8545,9 +8545,15 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "27 December handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/560",
+              "label": "Camera clock fix"
             }
           ],
-          "note": "Found 27 Dec: one early-December session has a clip with a negative time, so any staff clip list that includes it fails to load. Older problem, not caused by the clip tag release. Not started."
+          "note": "Live 27 Dec. A camera with the wrong date had pushed one session's clips to impossible times. The clips are back in place, that session's two cameras are lined up, and correcting a camera can no longer do this.",
+          "completed_on": "2026-12-27"
         },
         {
           "id": "cards-customer-audit",
