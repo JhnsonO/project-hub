@@ -3849,6 +3849,16 @@
         "cards"
       ],
       "snapshot_hash": "883a43041d18a217f91e491175d66cd43c2d7506e6bdccf6904fd062fed68283"
+    },
+    {
+      "id": "claude-20261227-players-opening-01",
+      "fingerprint": "ec700ebf8dd97b9d72eada1d22403da230dd0b4d05fb50cd5c009f3451c53773",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "3550479600b8ad19b9287a9d450d0a4e30bed150c56606661d931617bf9ca4c2"
     }
   ]
 }
