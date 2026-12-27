@@ -3929,6 +3929,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "109b6634cfeb8ea7167314c4e7ed155ed7546bb0ab3116a2389f2874abc60fe3"
+    },
+    {
+      "id": "claude-20261227-auto-renew-live",
+      "fingerprint": "71b34b33238a71df0b9164a4b5914fff672e6d26890cb8ed1776b58196cd3b94",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9a605610ce5bb5c556a8b400fe5d9390433cba9656a7cb9059b2bfbf4b9f2c9d"
     }
   ]
 }
