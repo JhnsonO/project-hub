@@ -3979,6 +3979,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e9bd0143aafa0200893d8a511a468ef3121f04e96ffa0075929b78c60174391b"
+    },
+    {
+      "id": "claude-20261227-home-plans-live",
+      "fingerprint": "68553fd4510dd3789e2faf319567fd79d400fafbcd44c77cafd4afceaeac0e9b",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "12df028233e76e3fdc60406af15a84c81f34fdba70adf0b57b1798580eb9875a"
     }
   ]
 }

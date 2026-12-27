@@ -983,6 +983,17 @@
           "last_touched": "2026-12-27",
           "note": "Live for everyone. Logged-out visitors see a player card opening that asks them to create an account, once a week, and a JOIN card beside BOOK on every page. Logged-in players see neither. Emulated phone and desktop checks passed. Real iPhones and a real sign-up are not checked yet.",
           "completed_on": "2026-12-27"
+        },
+        {
+          "id": "web-049",
+          "name": "Home page Plans tab matches the new Memberships page",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Website QA",
+          "depends_on": [],
+          "last_touched": "2026-12-27",
+          "note": "Live. The tab now shows the same Starter, Core and Elite cards as the Memberships page, and the old monthly subscription wording is gone. Emulated phone, tablet and desktop checks passed. A real iPhone and a real purchase are not checked yet.",
+          "completed_on": "2026-12-27"
         }
       ],
       "target": "2026-10-30"
