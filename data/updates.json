@@ -3739,6 +3739,16 @@
         "web"
       ],
       "snapshot_hash": "bc0dbc5ad6f867ca54930ffccf9bf542e69858b58ee00ab6496135d69a9aaee1"
+    },
+    {
+      "id": "claude-20261227-results-player-links",
+      "fingerprint": "a1d3e9e40662083932041537b4f77cb8f9d723d8d259f90c1f41c00added3a2d",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "cfc8e9cec3f5e5cec0e2a7a3cddae3e0165851ed03edee3ed4d00eaf68719311"
     }
   ]
 }
