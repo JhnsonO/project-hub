@@ -3999,6 +3999,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "86324a0e5b53f982dffb24b3e250016537d59f60d56bfcd36fbb7da37fef1abf"
+    },
+    {
+      "id": "claude-20261227-account-screens-live",
+      "fingerprint": "5b36ae00bb6be060965b7781407e216aec30330123b62131ddc31ff8ef6537b5",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "59793b35710901fb4c7f70a1b26de4d0cff8e00d1a4ab0fd7f52d52eceb30c98"
     }
   ]
 }
