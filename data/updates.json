@@ -3989,6 +3989,16 @@
         "web"
       ],
       "snapshot_hash": "12df028233e76e3fdc60406af15a84c81f34fdba70adf0b57b1798580eb9875a"
+    },
+    {
+      "id": "claude-20261227-booking-alerts-live",
+      "fingerprint": "6dbafd2a04fe08ecc34c8f429fbd72099789a38e4705afa254d953b513e36fd2",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "86324a0e5b53f982dffb24b3e250016537d59f60d56bfcd36fbb7da37fef1abf"
     }
   ]
 }
