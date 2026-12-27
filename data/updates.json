@@ -3859,6 +3859,16 @@
         "web"
       ],
       "snapshot_hash": "3550479600b8ad19b9287a9d450d0a4e30bed150c56606661d931617bf9ca4c2"
+    },
+    {
+      "id": "claude-20261227-auto-renew-14-days",
+      "fingerprint": "82284f88709c6feb9189b30d6a4c471946771e7e4b835c55726f1006fb115928",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "68f463c459362534d799d9b877b44e545d7843c36e61465fb683e6e1d5aa7914"
     }
   ]
 }
