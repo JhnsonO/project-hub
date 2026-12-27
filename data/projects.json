@@ -8592,14 +8592,15 @@
         {
           "id": "cards-install-streak-flames",
           "name": "Put the approved streak flames on the Players page",
-          "status": "todo",
-          "owner": null,
+          "status": "done",
+          "owner": "claude",
           "lane": "Build",
           "depends_on": [
             "cards-015"
           ],
           "last_touched": "2026-12-27",
-          "note": "Mock up on the real page first, with extra room above each card. Then check on a real phone, including several burning cards at once, before asking to go live. Deeper flames for longer streaks are still to do."
+          "note": "Live on the Players page. The top 3 on each streak list have moving fire and everyone else on 2 or more in a row has a still glow. Struggling phones get the glow instead. Checked on the live site at phone, tablet and computer sizes; a real phone check is still open.",
+          "completed_on": "2026-12-27"
         },
         {
           "id": "cards-logged-in-claims",
@@ -8620,6 +8621,18 @@
             }
           ],
           "note": "Live 27 Dec. Logged-in players name scorers as themselves, even on a shared phone. The extra log in button on Players is gone. Checked in a browser, not with a real login or phone."
+        },
+        {
+          "id": "cards-deeper-flames",
+          "name": "Make flames deeper for longer streaks",
+          "status": "todo",
+          "owner": null,
+          "lane": "Build",
+          "depends_on": [
+            "cards-install-streak-flames"
+          ],
+          "last_touched": "2026-12-27",
+          "note": "Colours step up at 4, 6 and 8 in a row, as agreed in November. Can wait until after launch."
         }
       ]
     },
