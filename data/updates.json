@@ -3749,6 +3749,16 @@
         "cards"
       ],
       "snapshot_hash": "cfc8e9cec3f5e5cec0e2a7a3cddae3e0165851ed03edee3ed4d00eaf68719311"
+    },
+    {
+      "id": "claude-20261227-memberships-live",
+      "fingerprint": "b2d645289f9c4bf5510070620055ed47147862f9bb5ddea61111211ece055290",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d6a09607297c237dc8697e000b111acc40e92b7f2a3a8230de72fa69948303aa"
     }
   ]
 }
