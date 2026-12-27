@@ -972,6 +972,17 @@
           "lane": "Website QA",
           "depends_on": [],
           "completed_on": "2026-12-27"
+        },
+        {
+          "id": "web-048",
+          "name": "Home page: join opening and a JOIN button in the header",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Website QA",
+          "depends_on": [],
+          "last_touched": "2026-12-27",
+          "note": "Live for everyone. Logged-out visitors see a player card opening that asks them to create an account, once a week, and a JOIN card beside BOOK on every page. Logged-in players see neither. Emulated phone and desktop checks passed. Real iPhones and a real sign-up are not checked yet.",
+          "completed_on": "2026-12-27"
         }
       ],
       "target": "2026-10-30"

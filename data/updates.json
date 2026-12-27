@@ -3959,6 +3959,16 @@
         "cards"
       ],
       "snapshot_hash": "95cdcdcfb4bbdbd915bf4bfcb7bc0e00fee24f7d4c88dc83d959bb00a73b6819"
+    },
+    {
+      "id": "claude-20261227-home-join-live",
+      "fingerprint": "9979566683e4cfdbd56a91c7727f5dd0b800696396fca77c564957d46f5cd1a1",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "82bc67e2195f0c56010c129c9aa84a87f757470eea4e75141ece2daa8a82d9b1"
     }
   ]
 }
