@@ -3889,6 +3889,16 @@
         "web"
       ],
       "snapshot_hash": "22b6724a1cbf7965fcc0abf29585efafcff774888bbe6c053ec54a8d50f9c4d0"
+    },
+    {
+      "id": "claude-20261227-clip-times-live-01",
+      "fingerprint": "80f1da68f4eeae4535417c02efd747b8d21bab03b5cb39065ebe41b93300350a",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "5ae252f430bb2f6bc305518f2b9f9ecac8b40b8b360ab0aac51e47f467f94302"
     }
   ]
 }
