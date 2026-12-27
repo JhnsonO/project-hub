@@ -3939,6 +3939,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "9a605610ce5bb5c556a8b400fe5d9390433cba9656a7cb9059b2bfbf4b9f2c9d"
+    },
+    {
+      "id": "claude-20261227-3d-card-speed-live",
+      "fingerprint": "fd52855949b588367845f932de50b63f6a69146da9cd72595b4af4b5d3da633e",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "555272b1b455b68592e5b39aa5d87860038fff33e5d418aa9c690c3f2e316019"
     }
   ]
 }
