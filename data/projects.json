@@ -8501,6 +8501,29 @@
         {
           "id": "cards-clip-tag-credit",
           "name": "Make clip player tags and approved claims agree in the staff app",
+          "status": "done",
+          "owner": "claude",
+          "last_touched": "2026-12-27",
+          "lane": "Player identity and rewards",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "27 December handover"
+            },
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/556",
+              "label": "Clip tags credit goals"
+            }
+          ],
+          "note": "Live 27 Dec. Tagging a player on a goal clip credits the goal, approved claims name the clip, and credited goals no longer show Needs a player. A tag never replaces a scorer or counts a goal twice. Clips with no team still need the team picked first. Past clips were not changed.",
+          "completed_on": "2026-12-27"
+        },
+        {
+          "id": "cards-clip-negative-time",
+          "name": "Fix the session whose clip times stop the staff clip list loading",
           "status": "todo",
           "owner": null,
           "last_touched": "2026-12-27",
@@ -8513,7 +8536,7 @@
               "label": "27 December handover"
             }
           ],
-          "note": "Found 27 Dec: tagging a player on a goal clip does not credit their card, and an approved claim does not name the clip. Not started."
+          "note": "Found 27 Dec: one early-December session has a clip with a negative time, so any staff clip list that includes it fails to load. Older problem, not caused by the clip tag release. Not started."
         }
       ]
     },
