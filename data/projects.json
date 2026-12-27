@@ -12855,6 +12855,16 @@
           "depends_on": [
             "ffa-booking-126"
           ]
+        },
+        {
+          "id": "ffa-booking-128",
+          "name": "Phone alerts for staff when a player books, cancels or moves",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Built and on the test site on 27 December, not live. Each staff member turns it on per device; quiet overnight with one morning summary. Next: try it on a real phone, then go live on approval.",
+          "depends_on": [],
+          "lane": "Release",
+          "last_touched": "2026-12-27"
         }
       ]
     }
