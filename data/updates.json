@@ -3829,6 +3829,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "ccfd3f47cb678088538a690144f1eea51bd26857ad8c8ae86d80340eacf8d668"
+    },
+    {
+      "id": "claude-20261227-memberships-public",
+      "fingerprint": "22c946f0676c512b0c690040fedf39b3f8eb113993ed30d4c3e955c78ed34c9b",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "93c8314e13108be1578ec9fa22f157813c747dfe0732a4f3ad466e367ca124ea"
     }
   ]
 }
