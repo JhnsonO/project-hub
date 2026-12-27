@@ -3769,6 +3769,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "76fda9ac1c3686daa3482752620c9be70f9d968461d21b7faf263a7680d510ea"
+    },
+    {
+      "id": "claude-20261227-lead-space",
+      "fingerprint": "2b4969df554b4bc457b09a0ab2cfd7bb67c525c03b70313ebcfd46b2ef7eb7c3",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d4fc7eb1f71fea82f3ef1f034c6d068fda13934c5884f2a909b10d62d068f008"
     }
   ]
 }

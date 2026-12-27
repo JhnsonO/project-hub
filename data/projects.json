@@ -12634,6 +12634,23 @@
               "label": "Release that included memberships"
             }
           ]
+        },
+        {
+          "id": "ffa-booking-123",
+          "name": "A space kept for the session lead",
+          "status": "doing",
+          "owner": "claude",
+          "note": "On the test site only since 27 December. A space is held even with no lead assigned; staff can pick the lead or open it to players. Nearby automated checks passed. Waiting for Johnson to try it and decide on live.",
+          "last_touched": "2026-12-27",
+          "lane": "Release",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/commit/6047bb3",
+              "label": "On the test site"
+            }
+          ]
         }
       ]
     }
