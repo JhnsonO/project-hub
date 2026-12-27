@@ -8600,6 +8600,26 @@
           ],
           "last_touched": "2026-12-27",
           "note": "Mock up on the real page first, with extra room above each card. Then check on a real phone, including several burning cards at once, before asking to go live. Deeper flames for longer streaks are still to do."
+        },
+        {
+          "id": "cards-logged-in-claims",
+          "name": "Stop asking logged-in players for a Player ID",
+          "status": "done",
+          "owner": "claude",
+          "last_touched": "2026-12-27",
+          "lane": "Player identity and rewards",
+          "depends_on": [
+            "cards-customer-audit"
+          ],
+          "completed_on": "2026-12-27",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
+              "label": "27 December handover"
+            }
+          ],
+          "note": "Live 27 Dec. Logged-in players name scorers as themselves, even on a shared phone. The extra log in button on Players is gone. Checked in a browser, not with a real login or phone."
         }
       ]
     },

@@ -3909,6 +3909,16 @@
         "cards"
       ],
       "snapshot_hash": "983f8fffc2ea10f6861cd977aa3f3e2c48d95ac923d7571c911a4214f8799b10"
+    },
+    {
+      "id": "claude-20261227-logged-in-claims-live",
+      "fingerprint": "f6895a224867eae0e0be8e8ca1f331327c3548184e348964d9572368168304f7",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "4463f0fc976c3f78b26d9e9df8d0dab3f077e1084d17dbc1b65c589279076f1d"
     }
   ]
 }
