@@ -3799,6 +3799,16 @@
         "web"
       ],
       "snapshot_hash": "928919962ac80e6138c716650a4f15c5b8037a3aa335381678babd333290e0aa"
+    },
+    {
+      "id": "claude-20261227-results-links-live",
+      "fingerprint": "15d14f1e1a120033dfe3f2cc8175919d52e813fce1551b4e5e3d8fd6ccda3e33",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "c32e19a4d348c9db10b15cdcc2dcc731af34bfdb64afcfb409a5dde4462b088b"
     }
   ]
 }
