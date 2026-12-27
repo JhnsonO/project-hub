@@ -3759,6 +3759,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d6a09607297c237dc8697e000b111acc40e92b7f2a3a8230de72fa69948303aa"
+    },
+    {
+      "id": "claude-20261227-membership-pay-test",
+      "fingerprint": "2434de896e0d1726df5f562fa0111226e9a2c2a1d6bbac973945d7d76539a902",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "76fda9ac1c3686daa3482752620c9be70f9d968461d21b7faf263a7680d510ea"
     }
   ]
 }
