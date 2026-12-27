@@ -965,12 +965,13 @@
         {
           "id": "web-047",
           "name": "Players page: login on, and a dust opening with the FFA logo",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Log in is live on the Players page. The opening (dust makes the FFA logo, then the player card, then the cards deal out) is installed on the site but switched off. Next: release its clips, try it on a phone, then switch it on.",
+          "note": "Live for everyone: log in on the Players page, and an opening where dust makes the FFA logo, then a player card, then the cards deal out. Plays once per visit and skips weak phones. Safari and a real login are not checked yet.",
           "last_touched": "2026-12-27",
           "lane": "Website QA",
-          "depends_on": []
+          "depends_on": [],
+          "completed_on": "2026-12-27"
         }
       ],
       "target": "2026-10-30"
