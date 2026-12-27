@@ -6472,10 +6472,10 @@
         {
           "id": "cards-015",
           "name": "Rebuild cinematic flames and obtain visual approval",
-          "status": "doing",
-          "owner": "chatgpt",
-          "note": "Current prototype direction: separate five-second scoring, winning and mixed orange-blue-purple loops with magical diagonal streams and layered middle curls, while card size, framing and camera stay fixed. Earlier perimeter-only simplification remains a fallback. Bronze is the current best still reference; full motion attachment, seamless looping, real-phone performance and production approval remain open.",
-          "last_touched": "2026-11-11",
+          "status": "done",
+          "owner": "claude",
+          "note": "Johnson approved the look and slower speed on 27 Dec. Amber for scoring, blue for winning, and half and half for both. The same looping clips fit all eight tiers. Preview only: not installed on the Players page.",
+          "last_touched": "2026-12-27",
           "lane": "Design",
           "depends_on": [
             "cards-016"
@@ -6486,7 +6486,8 @@
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "8 November visual acceptance audit and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-27"
         },
         {
           "id": "cards-016",
@@ -8587,6 +8588,18 @@
           "lane": "Player identity and rewards",
           "depends_on": [],
           "note": "The 7pm game lists more goals than its score, and the 6pm game has no teams or score."
+        },
+        {
+          "id": "cards-install-streak-flames",
+          "name": "Put the approved streak flames on the Players page",
+          "status": "todo",
+          "owner": null,
+          "lane": "Build",
+          "depends_on": [
+            "cards-015"
+          ],
+          "last_touched": "2026-12-27",
+          "note": "Mock up on the real page first, with extra room above each card. Then check on a real phone, including several burning cards at once, before asking to go live. Deeper flames for longer streaks are still to do."
         }
       ]
     },
