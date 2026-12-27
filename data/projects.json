@@ -1005,6 +1005,21 @@
           "last_touched": "2026-12-27",
           "note": "Live. My bookings, Goals, Membership and Account now fill the Book page, with one tab bar and no session list underneath. Emulated phone and desktop checks passed. Real phones and Safari are not checked yet.",
           "completed_on": "2026-12-27"
+        },
+        {
+          "id": "web-051",
+          "name": "Player account page live",
+          "status": "done",
+          "owner": "claude",
+          "lane": "Website QA",
+          "depends_on": [
+            "web-050"
+          ],
+          "last_touched": "2026-12-27",
+          "note": "Players have their own account page with a greeting, recent form, player card, countdown to the next game, bookings, goals and membership. The site menu and old links go to it, and the shop login has its own link. Checked on the live site logged out and logged in, at desktop and phone width. A real phone, Safari and a real payment from this page are still to be tried.",
+          "completed_on": "2026-12-27",
+          "start": "2026-12-27",
+          "end": "2026-12-27"
         }
       ],
       "target": "2026-10-30"
