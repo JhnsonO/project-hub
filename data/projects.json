@@ -12914,19 +12914,20 @@
         {
           "id": "ffa-booking-129",
           "name": "Tell players by email and banner when FFA reserves them a space",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Built on the test site, not live. Includes a hold-until time for spaces reserved after 1pm. Needs a try on the test site, then approval to release.",
+          "note": "Live on 27 December: email and banner when staff reserve a space, and a hold-until time after 1pm. The first real reservation email is still to be watched.",
           "depends_on": [],
           "lane": "Release",
           "last_touched": "2026-12-27",
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-media/commit/3c2c723eccd824ef6d0bdad371d7acaa313a48ae",
-              "label": "Test site commit"
+              "url": "https://github.com/JhnsonO/ffa-media/pull/566",
+              "label": "Reserved-space release"
             }
-          ]
+          ],
+          "completed_on": "2026-12-27"
         }
       ]
     }
