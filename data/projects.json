@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -10012,7 +10012,7 @@
       ],
       "next_step": "Share the booking page with players, and confirm Tuesday's pitch.",
       "watch": "A real guest Apple Pay booking on iPhone and its staff cancellation and refund passed. Manual card entry remains unverified; Acuity stays in use for later dates.",
-      "updated": "26 DEC",
+      "updated": "27 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -12536,6 +12536,24 @@
             }
           ],
           "completed_on": "2026-12-26"
+        },
+        {
+          "id": "ffa-booking-120",
+          "name": "Session leads booked in automatically",
+          "status": "done",
+          "owner": "claude",
+          "note": "Live since 27 December on Johnson's yes. A lead takes a free place; one removed by staff stays removed. Automated checks passed; the live session count has not been checked by eye.",
+          "last_touched": "2026-12-27",
+          "completed_on": "2026-12-27",
+          "lane": "Release",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/551",
+              "label": "Session lead booking released to live"
+            }
+          ]
         }
       ]
     }

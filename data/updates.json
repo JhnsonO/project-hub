@@ -3709,6 +3709,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d691f7d545b3ddd8f3677b183f1cadb17bc622fbf3d28c778291aba8ef711718"
+    },
+    {
+      "id": "claude-20261227-booking-lead",
+      "fingerprint": "34edae475419ef8da559a4bfe5ee872c6f8711fa71a964c100fc20e43d21f4cb",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "2b0ad4c09fdba4c3d6962e140a02b18b0f72843503fe47c32504b57fe56c10de"
     }
   ]
 }
