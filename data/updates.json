@@ -3809,6 +3809,16 @@
         "cards"
       ],
       "snapshot_hash": "c32e19a4d348c9db10b15cdcc2dcc731af34bfdb64afcfb409a5dde4462b088b"
+    },
+    {
+      "id": "claude-20261227-release-554",
+      "fingerprint": "d00e6bf21d10170cfb137aff236df1c0e3261e3a5b5a002b1413595b31b0350f",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9262e30417c531995315a6afa91db57f90faa0e5104ab37978861719260b8ee9"
     }
   ]
 }
