@@ -3789,6 +3789,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "8e0098d90492ce64af919a0753e8dc2f986131438715f891cae09b5526dd356f"
+    },
+    {
+      "id": "claude-20261227-website-logo-animations-02",
+      "fingerprint": "fea50a76f09cb3a6d3a412aadab0981feaefd2ce352d3e8c9855f658d54bcf6b",
+      "date": "2026-12-27",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "928919962ac80e6138c716650a4f15c5b8037a3aa335381678babd333290e0aa"
     }
   ]
 }
