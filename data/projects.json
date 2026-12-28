@@ -1062,6 +1062,26 @@
               "label": "Website facelift handover"
             }
           ]
+        },
+        {
+          "id": "web-054",
+          "name": "New Year openings for the home page",
+          "status": "doing",
+          "owner": null,
+          "note": "Four openings that take turns are on the website, switched off. Once switched on they run from 6pm on 31 December to the end of 3 January, then stop by themselves. Next: Johnson tries them on his phone. Not yet checked on an iPhone.",
+          "last_touched": "2026-12-28",
+          "lane": "Website",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Website facelift handover"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"

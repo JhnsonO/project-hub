@@ -4059,6 +4059,16 @@
         "web"
       ],
       "snapshot_hash": "d72c743ca1c3136703d15af983d8bf29bf37b89a91afa5d30d21ba57fa794a2c"
+    },
+    {
+      "id": "claude-20261228-new-year-installed-off",
+      "fingerprint": "9faf24410448bb32f838a91c41d9c8a26caaec79a883860565e60a936f2690ad",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "f610b34147d1d75c59b6dde8457e6f5ec0939fb7ae5662640ce09be818e159d4"
     }
   ]
 }
