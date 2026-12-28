@@ -1082,6 +1082,26 @@
               "label": "Website facelift handover"
             }
           ]
+        },
+        {
+          "id": "web-055",
+          "name": "Player home opening for each card tier",
+          "status": "done",
+          "owner": null,
+          "note": "Live. Opening the player account page plays a three second film: your card unlocks a door made of your tier, wood to legend, and your own room opens. Once per visit, tap to skip. Not yet checked on a real phone or in Safari.",
+          "last_touched": "2026-12-28",
+          "lane": "Website",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-28",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Website facelift handover"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"
