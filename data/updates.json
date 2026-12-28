@@ -4079,6 +4079,16 @@
         "web"
       ],
       "snapshot_hash": "c55ea9be9101ee4481ec012562c545e9792d7cedea00e2f8991e9e23ea249c02"
+    },
+    {
+      "id": "claude-20261228-nearly-new-year-live",
+      "fingerprint": "42b0bdf9f60f7ee306a0ff1c40bbb8ca6b4e1636f0b4bf548739c1b73b6183a4",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "4d6ef2aec471d22e4ba7bd595f6d0793a3af755d994ae4c5fcd09b5599a2be52"
     }
   ]
 }
