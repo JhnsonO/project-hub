@@ -4129,6 +4129,16 @@
         "web"
       ],
       "snapshot_hash": "fc43a2d2de845f2d471e514b676be4d34ad49cfa873a96a449f15b81be0f7f08"
+    },
+    {
+      "id": "claude-20261228-tournament-web-01",
+      "fingerprint": "abc42096698aaa70639bcea2fc5cc6204d6c30b4e937455cd456436247e4dd69",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "ffa-tournaments-2027"
+      ],
+      "snapshot_hash": "3b83f2ece584bca4c31d1f68faf108648037ff20dfe731f874c886b31278a367"
     }
   ]
 }
