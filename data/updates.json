@@ -4109,6 +4109,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b9cc481be2181626fcf84aaa29bcf0e008e89487fcedf13cc5cf1e47aca10c36"
+    },
+    {
+      "id": "claude-20261228-merge-carries-login-01",
+      "fingerprint": "74c02721d080b9b8375a9cb4161214df213b17bb6ef4e56ec6eeef3d1ce3e66e",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "80e79ded5f122bb5235b96fea820e5240bdf4e25efa966723f8ac449a09a505f"
     }
   ]
 }
