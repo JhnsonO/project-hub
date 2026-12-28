@@ -4089,6 +4089,16 @@
         "web"
       ],
       "snapshot_hash": "4d6ef2aec471d22e4ba7bd595f6d0793a3af755d994ae4c5fcd09b5599a2be52"
+    },
+    {
+      "id": "claude-20261228-fire-strengths-live",
+      "fingerprint": "78ee2fcd596781ce101dbdd675cbd8f36d2cf1ff602acf52bee9db4c2ba0476a",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "4eddb39aec8d7d60f031f2e4687a6339c7b5275b9c5d692e793c270c7ddb4604"
     }
   ]
 }
