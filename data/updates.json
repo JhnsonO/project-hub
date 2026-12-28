@@ -4119,6 +4119,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "80e79ded5f122bb5235b96fea820e5240bdf4e25efa966723f8ac449a09a505f"
+    },
+    {
+      "id": "claude-20261228-tier-entrances-live",
+      "fingerprint": "a3251f998d7dbe378b7aedb6da4fb00060cd48c26ef50ef6f3e3da8051f4b4d5",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "fc43a2d2de845f2d471e514b676be4d34ad49cfa873a96a449f15b81be0f7f08"
     }
   ]
 }
