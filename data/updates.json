@@ -4099,6 +4099,16 @@
         "cards"
       ],
       "snapshot_hash": "4eddb39aec8d7d60f031f2e4687a6339c7b5275b9c5d692e793c270c7ddb4604"
+    },
+    {
+      "id": "claude-20261228-player-id-live",
+      "fingerprint": "e2c2924d9fbbc16740dd457f636e50f86d02ebbbebc906d2d820391d3b43814c",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "b9cc481be2181626fcf84aaa29bcf0e008e89487fcedf13cc5cf1e47aca10c36"
     }
   ]
 }
