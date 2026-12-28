@@ -13048,6 +13048,24 @@
             }
           ],
           "completed_on": "2026-12-28"
+        },
+        {
+          "id": "ffa-booking-131",
+          "name": "Merge duplicate player records that hold a website login",
+          "status": "done",
+          "owner": "claude",
+          "note": "Live on 28 December. A login, payment links and messages now move to the kept record. The first real merge using it is still to be done.",
+          "depends_on": [],
+          "lane": "Release",
+          "last_touched": "2026-12-28",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/572",
+              "label": "Player merge release"
+            }
+          ],
+          "completed_on": "2026-12-28"
         }
       ]
     }
