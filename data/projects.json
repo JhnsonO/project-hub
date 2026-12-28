@@ -1066,14 +1066,14 @@
         {
           "id": "web-054",
           "name": "New Year openings for the home page",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "Four openings that take turns are on the website and start by themselves on 1 January, stopping at the end of 3 January. Three more for the days before are on the site, switched off, until Johnson has seen them. Not yet checked on an iPhone.",
+          "note": "Live. Three openings for the last days of 2026 take turns with the winter one, then four New Year ones take over on 1 January. They stop by themselves at the end of 3 January. Not yet checked on an iPhone.",
           "last_touched": "2026-12-28",
           "lane": "Website",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-28",
           "depends_on": [],
           "evidence": [
             {
