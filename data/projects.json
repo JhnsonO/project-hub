@@ -9772,8 +9772,8 @@
       "name": "FFA 2027 Tournament Programme",
       "mono": "FT",
       "group": "FFA",
-      "status": "March selected · exact date and venue open",
-      "summary": "March 2027 is selected for the ACS tournament within the existing 2027 programme. Website features for players, teams, staff and match day are now planned; mock-ups come before any build. The exact date, venue and public launch remain unapproved.",
+      "status": "20 March target · venue open",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament, with the venue still to be confirmed. The website will take team entries and kit choices first, and flag kit colour clashes on match day. Mock-ups come before any build.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9792,15 +9792,15 @@
           "status": "todo"
         }
       ],
-      "next_step": "Mock up the tournament website screens for review, and approve the March date and venue direction.",
+      "next_step": "Mock up team entry for Johnson to review, and confirm the venue for 20 March.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
       "updated": "28 DEC",
       "target_asked_on": "2026-11-28",
       "questions": [
         {
-          "id": "ffa-tournaments-2027-acs-date",
-          "text": "Which March weekend should the ACS tournament use?",
-          "asked_on": "2026-12-21"
+          "id": "ffa-tournaments-2027-venue",
+          "text": "Which venue should host the tournament on 20 March?",
+          "asked_on": "2026-12-28"
         }
       ],
       "workspace": {
@@ -9857,10 +9857,10 @@
         {
           "id": "ffa-tournaments-2027-003",
           "name": "Confirm the exact ACS tournament date",
-          "status": "doing",
-          "owner": null,
-          "note": "March 2027 is selected. The exact weekend remains unapproved pending venue, calendar and demand checks.",
-          "last_touched": "2026-12-21",
+          "status": "done",
+          "owner": "claude",
+          "note": "Johnson chose Saturday 20 March 2027. Venue booking and public launch are still to be confirmed.",
+          "last_touched": "2026-12-28",
           "lane": "ACS feasibility",
           "depends_on": [
             "ffa-tournaments-2027-001"
@@ -9871,7 +9871,8 @@
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "2027 tournament board and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-28"
         },
         {
           "id": "ffa-tournaments-2027-004",
@@ -9995,7 +9996,7 @@
           "name": "Plan and mock up the tournament website",
           "status": "doing",
           "owner": "claude",
-          "note": "Website features for sign-up, team pages, staff tools and live match day are listed, using Tournify as the closest comparison. Mock-ups are next, for review before any build.",
+          "note": "Team entry with kit choice comes first, with the structure built before theme and logo. Colour clash checks, match day, venue and shop ideas are recorded. Mock-ups are next, for review before any build.",
           "last_touched": "2026-12-28",
           "lane": "ACS preparation",
           "depends_on": [],
@@ -10008,7 +10009,7 @@
           ]
         }
       ],
-      "blocker": "Exact date, venue, demand and current supplier quote are unconfirmed."
+      "blocker": "Venue, demand and current supplier quote are unconfirmed."
     },
     {
       "id": "ffa-social",
