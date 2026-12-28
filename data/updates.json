@@ -4039,6 +4039,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "5601eb8882a54699a1a8b07cf7e23c4caacda60c30f84a40335515ef4cfe2ff7"
+    },
+    {
+      "id": "claude-20261228-streaks-from-two",
+      "fingerprint": "9daa42ed945a327b16079e13a744469846d05970f8b3e3784aabb18c038f794c",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "635e3cb16bdb1b04d7effebfba51fb3fe445a84bdc0f2bb367c1a183f8562154"
     }
   ]
 }
