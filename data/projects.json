@@ -31,7 +31,7 @@
       ],
       "next_step": "Paste the approved Oswald styles into Squarespace and fix the About Us dates in the same login.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "27 DEC",
+      "updated": "28 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -1020,6 +1020,48 @@
           "completed_on": "2026-12-27",
           "start": "2026-12-27",
           "end": "2026-12-27"
+        },
+        {
+          "id": "web-052",
+          "name": "Winter versions of the website animations",
+          "status": "done",
+          "owner": null,
+          "note": "Snow and frost versions of the logo and card animations are live for everyone. They stop by themselves after 31 January 2027. Not yet checked on an iPhone.",
+          "last_touched": "2026-12-28",
+          "lane": "Website",
+          "start": null,
+          "end": null,
+          "completed_on": "2026-12-28",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Website facelift handover"
+            }
+          ]
+        },
+        {
+          "id": "web-053",
+          "name": "Tidy away the winter animation code",
+          "status": "todo",
+          "owner": null,
+          "note": "After 31 January 2027. Visitors go back to the normal animations without this; it only clears out unused code.",
+          "last_touched": "2026-12-28",
+          "lane": "Website",
+          "start": null,
+          "end": null,
+          "completed_on": null,
+          "depends_on": [
+            "web-052"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1YJUjg6gP8ds-kxgyBmFUDvl_1FwNuqJqNLFqyoaihF4/edit",
+              "label": "Website facelift handover"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"

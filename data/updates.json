@@ -4049,6 +4049,16 @@
         "cards"
       ],
       "snapshot_hash": "635e3cb16bdb1b04d7effebfba51fb3fe445a84bdc0f2bb367c1a183f8562154"
+    },
+    {
+      "id": "claude-20261228-winter-animations-live",
+      "fingerprint": "3d42fd0ba146d2f6d64e397bc41ed0316d2dcc3e518e11e6148c5d11164f37a7",
+      "date": "2026-12-28",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "d72c743ca1c3136703d15af983d8bf29bf37b89a91afa5d30d21ba57fa794a2c"
     }
   ]
 }
