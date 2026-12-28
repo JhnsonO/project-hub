@@ -10326,7 +10326,7 @@
       ],
       "next_step": "Email existing members about the new system.",
       "watch": "A real guest Apple Pay booking on iPhone and its staff cancellation and refund passed. Manual card entry remains unverified; Acuity stays in use for later dates.",
-      "updated": "27 DEC",
+      "updated": "28 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -13030,6 +13030,24 @@
             }
           ],
           "completed_on": "2026-12-27"
+        },
+        {
+          "id": "ffa-booking-130",
+          "name": "Give every player with an account a Player ID",
+          "status": "done",
+          "owner": "claude",
+          "note": "Live on 28 December. Players FFA already knew now get their Player ID when they open the site logged in. A check with a player who reported it is still to do.",
+          "depends_on": [],
+          "lane": "Release",
+          "last_touched": "2026-12-28",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/571",
+              "label": "Player ID release"
+            }
+          ],
+          "completed_on": "2026-12-28"
         }
       ]
     }
