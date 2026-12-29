@@ -4229,6 +4229,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "98ef5b9b8634cc65e06a368eef3af61959e1cac51c941d1635c73c860ccbc011"
+    },
+    {
+      "id": "claude-20261229-logged-home-preview",
+      "fingerprint": "73b66f96c39aadb4b12abf5bef6bdebb92418dfa90b2cede6ee1c5edbecac1b8",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e48573fa80bd89150d4948e1a2204200380e6b4774c2e52d1264c39e64e7ac98"
     }
   ]
 }
