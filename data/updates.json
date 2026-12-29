@@ -4169,6 +4169,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "ef4afc1508b87b0c7984bbb83ab91a1d2ed344fdd26cdfdda88761cad21ec74f"
+    },
+    {
+      "id": "claude-20261229-booking-home-lead-tools-01",
+      "fingerprint": "7e60316cac57776e373df598bb6c0c5da9d1689a8a93a9bcdf30138b01c05246",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "52c59bd061fcce0d3a44fb768adccfa999533d1f5ca9aae6856709f095baac05"
     }
   ]
 }
