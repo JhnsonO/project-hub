@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -9772,8 +9772,8 @@
       "name": "FFA 2027 Tournament Programme",
       "mono": "FT",
       "group": "FFA",
-      "status": "20 March target · venue open",
-      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament, with the venue still to be confirmed. The website will take team entries and kit choices first, and flag kit colour clashes on match day. Mock-ups come before any build.",
+      "status": "20 March target · site built, not live",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament, with the venue still to be confirmed. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9792,9 +9792,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Mock up team entry for Johnson to review, and confirm the venue for 20 March.",
+      "next_step": "Johnson to review the screens and answer the open rules questions; confirm the venue for 20 March.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
-      "updated": "28 DEC",
+      "updated": "29 DEC",
       "target_asked_on": "2026-11-28",
       "questions": [
         {
@@ -9993,11 +9993,11 @@
         },
         {
           "id": "ffa-tournaments-2027-010",
-          "name": "Plan and mock up the tournament website",
+          "name": "Build the tournament website",
           "status": "doing",
           "owner": "claude",
-          "note": "Team entry with kit choice comes first, with the structure built before theme and logo. Colour clash checks, match day, venue and shop ideas are recorded. Mock-ups are next, for review before any build.",
-          "last_touched": "2026-12-28",
+          "note": "Team entry, player details, staff setup, fixtures, live tables, check-in and match day screens are built and passed an independent check with test data. Waiting on review, rules wording and real-device and payment testing. Not merged or live; venue map and vendor shop not built.",
+          "last_touched": "2026-12-29",
           "lane": "ACS preparation",
           "depends_on": [],
           "evidence": [
