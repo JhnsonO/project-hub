@@ -4209,6 +4209,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "99b96a1444ec1698ddb74b2274916457ca625235f99abd947d4b60061cbbe8c5"
+    },
+    {
+      "id": "claude-20261229-discount-fixes",
+      "fingerprint": "c9ddaf9d75713ba5bb2010d0c043047e23b61be7592a34bdc2f57745c9266175",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "4e48d81c1e67aa62f24d91c47b54396118458afe975498348e52fa36a8e9e5f7"
     }
   ]
 }
