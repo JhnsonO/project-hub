@@ -4199,6 +4199,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "de38d8001b6a1eebdc7ddffc9960281a618a0b1d89f1193263ee2281f3267945"
+    },
+    {
+      "id": "claude-20261229-booking-charges-01",
+      "fingerprint": "f41f6ec57327b89d8dcee6f9e353496810923da6f8740158c6ddec339867eba0",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "99b96a1444ec1698ddb74b2274916457ca625235f99abd947d4b60061cbbe8c5"
     }
   ]
 }
