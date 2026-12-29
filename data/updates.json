@@ -4319,6 +4319,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "a2f0d5332a6d59ec22c8397bfc85ce410451e6ebfa54ce10a30841b841d48b8d"
+    },
+    {
+      "id": "claude-20261229-swap-player-staging",
+      "fingerprint": "59de2f02af1ea1f09481d6810644baf8c5959d0035c9f212deb93abd1950b537",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "49ad12f90767e13eaf4815ab8367f88197aed84be7c8ab2d94ea5bec52a99335"
     }
   ]
 }
