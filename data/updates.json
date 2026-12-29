@@ -4279,6 +4279,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "52284f1808d468134c68a889b1bd90d74ee12e30cb5bf2048d51c6b5c30cea90"
+    },
+    {
+      "id": "claude-20261229-all-sessions-new-system",
+      "fingerprint": "33dcdfd838c241dbc09fbc69cc3e2488571d0009ab03fc8a3a10340efac71da3",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "eb9bc5c04e07a6d691a2e2a97594b5b0c2f875e6da67ab32e0e0b35fcc0b5b7f"
     }
   ]
 }
