@@ -4249,6 +4249,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "55c6305c04a8271bdd4f7705709900f101c2d95aa8a38c0154ce841c01e35740"
+    },
+    {
+      "id": "claude-20261229-logged-home-card",
+      "fingerprint": "1ef3f4c1c70cebc7b28d46390229a4d2bddeb820dc509910bf932575a3246ed3",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "521e483e860dfee868715a117a29db040feecc6b1fcdc12fea5e162d910e2f88"
     }
   ]
 }
