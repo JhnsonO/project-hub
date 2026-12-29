@@ -4189,6 +4189,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "b7fccdfbc7bedd5c733d50364d46ca91c21b2255cc45f89afb019e9a2cc36726"
+    },
+    {
+      "id": "claude-20261229-booking-waitlist",
+      "fingerprint": "bafbdd525554ce2f020039489fa0155351ce67a2ab6f32fa978c64609a66f2cc",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "de38d8001b6a1eebdc7ddffc9960281a618a0b1d89f1193263ee2281f3267945"
     }
   ]
 }
