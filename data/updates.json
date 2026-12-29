@@ -4219,6 +4219,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "4e48d81c1e67aa62f24d91c47b54396118458afe975498348e52fa36a8e9e5f7"
+    },
+    {
+      "id": "claude-20261229-reserved-lock-cancel",
+      "fingerprint": "93706c841d05a3ce446f533d92af7e36a047ddd3203c3315f86196f0fd4383b8",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "98ef5b9b8634cc65e06a368eef3af61959e1cac51c941d1635c73c860ccbc011"
     }
   ]
 }
