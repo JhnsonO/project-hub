@@ -4309,6 +4309,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "fb1abf1b80a27aa422f2ed3c7e618dd630819d79b8435959ff020ac0aa819cc6"
+    },
+    {
+      "id": "claude-20261229-cutover-task",
+      "fingerprint": "6f2a029f9615a823f14304d8ce17f7e38bbe225685e2ed5602991786641713e3",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "a2f0d5332a6d59ec22c8397bfc85ce410451e6ebfa54ce10a30841b841d48b8d"
     }
   ]
 }

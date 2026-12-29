@@ -10589,10 +10589,10 @@
         {
           "id": "ffa-booking-011",
           "name": "Run in parallel and switch from Acuity",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "The guarded /book page runs on the test project and returns 200. Finish test worker/webhook and payment, phone and Acuity acceptance before any production parallel run or switch. Proposed next phase after acceptance: small selected-player pilot with separate platform allocations and combined roster reconciliation, then gradual expansion; no live pilot approved.",
-          "last_touched": "2026-12-18",
+          "note": "Switched on Johnson's decision: the booking system holds the weekly sessions, the old system's session classes are closed and the Home and Book pages no longer link to it. No separate pilot run was done.",
+          "last_touched": "2026-12-29",
           "lane": "Release",
           "depends_on": [
             "ffa-booking-005",
@@ -10614,7 +10614,8 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/285",
               "label": "Acuity bridge draft PR"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-012",
