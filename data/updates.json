@@ -4269,6 +4269,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "c24f274c48b38b4740f89ccc8fcbf967a681640b2675967411f55cdee0e5ab7e"
+    },
+    {
+      "id": "claude-20261229-logged-home-live",
+      "fingerprint": "18c707048181088e1741d025739169856031e7a166f29d18a5f84316275432d2",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "52284f1808d468134c68a889b1bd90d74ee12e30cb5bf2048d51c6b5c30cea90"
     }
   ]
 }
