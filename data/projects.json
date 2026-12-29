@@ -9772,8 +9772,8 @@
       "name": "FFA 2027 Tournament Programme",
       "mono": "FT",
       "group": "FFA",
-      "status": "20 March target · site built, not live",
-      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament, with the venue still to be confirmed. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet.",
+      "status": "20 March · venue chosen · site not live",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9792,17 +9792,11 @@
           "status": "todo"
         }
       ],
-      "next_step": "Johnson to review the screens and answer the open rules questions; confirm the venue for 20 March.",
+      "next_step": "Johnson to review the screens and answer the open entry and rules questions.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
       "updated": "29 DEC",
       "target_asked_on": "2026-11-28",
-      "questions": [
-        {
-          "id": "ffa-tournaments-2027-venue",
-          "text": "Which venue should host the tournament on 20 March?",
-          "asked_on": "2026-12-28"
-        }
-      ],
+      "questions": [],
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit"
@@ -10009,7 +10003,7 @@
           ]
         }
       ],
-      "blocker": "Venue, demand and current supplier quote are unconfirmed."
+      "blocker": "Demand, venue booking and current supplier quote are not yet confirmed."
     },
     {
       "id": "ffa-social",

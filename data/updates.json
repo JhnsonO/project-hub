@@ -4179,6 +4179,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "52c59bd061fcce0d3a44fb768adccfa999533d1f5ca9aae6856709f095baac05"
+    },
+    {
+      "id": "claude-20261229-tournament-venue-01",
+      "fingerprint": "0432d76c2908e920ffaf41e07358f23fc9617d8f2bcd737240bd341997fffede",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-tournaments-2027"
+      ],
+      "snapshot_hash": "b7fccdfbc7bedd5c733d50364d46ca91c21b2255cc45f89afb019e9a2cc36726"
     }
   ]
 }
