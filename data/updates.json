@@ -4289,6 +4289,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "eb9bc5c04e07a6d691a2e2a97594b5b0c2f875e6da67ab32e0e0b35fcc0b5b7f"
+    },
+    {
+      "id": "claude-20261229-acuity-closed",
+      "fingerprint": "fc7a066973625e00a03c27ba241185a0e2f51a821f02385d3860b3c81945c6ae",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "d462f3d31495761e6d42a64d41aa0a3cb15d6f7e4802bc8e8c97adb514d2a1b7"
     }
   ]
 }
