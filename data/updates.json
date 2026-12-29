@@ -4159,6 +4159,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "c13155fe53273b15ef261f65f3708df9becf9ee1851681df001b71550a0aa8dd"
+    },
+    {
+      "id": "claude-20261229-tournament-build-01",
+      "fingerprint": "6ce0de7b3da09f00eefae694d438b3d0108e98b9dee802499dd1c39947947aaa",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-tournaments-2027"
+      ],
+      "snapshot_hash": "ef4afc1508b87b0c7984bbb83ab91a1d2ed344fdd26cdfdda88761cad21ec74f"
     }
   ]
 }
