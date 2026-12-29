@@ -4299,6 +4299,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "d462f3d31495761e6d42a64d41aa0a3cb15d6f7e4802bc8e8c97adb514d2a1b7"
+    },
+    {
+      "id": "claude-20261229-later-weeks-live",
+      "fingerprint": "cb6813745693839e3870f6b3ab96119cf3cd5f18c1d3218c15dbde0a15add0f4",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "fb1abf1b80a27aa422f2ed3c7e618dd630819d79b8435959ff020ac0aa819cc6"
     }
   ]
 }
