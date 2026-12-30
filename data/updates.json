@@ -4339,6 +4339,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "83e400d32ca833712aa73eb6b57d097ce78535d3f4a9a7bb7cb19950e16a45e8"
+    },
+    {
+      "id": "claude-20261229-booking-switches-on",
+      "fingerprint": "09ec808dad7cb57be05483c3ea5df220a882c7dee6580fbf3c237b4c2d578d0e",
+      "date": "2026-12-29",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "809dece428101e0e9dd49f4449cbb2e5f2d2790441c66723d6da07c3dfbaee8e"
     }
   ]
 }
