@@ -4399,6 +4399,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b7a7066d1a9df87ff3f7f7b0e3496698eda841991c272a27629413d943a56fd0"
+    },
+    {
+      "id": "claude-20261230-staff-app-removals",
+      "fingerprint": "2ccc3e35f7098bea3973a05f71e5ff6def1f64cf32d4f65691c26c112cf44da7",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "5a9f72fcd1eb555870469be92598886f694726fc4e5274b2eb5c2d3d63b78ab0"
     }
   ]
 }
