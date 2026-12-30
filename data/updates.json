@@ -4439,6 +4439,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e4621b7c2f9808f62db9f88d89429b06a73e533ee3a8e761ea9bdb1fdb7d3724"
+    },
+    {
+      "id": "claude-20261230-signup-mobile",
+      "fingerprint": "75be08b8b45643303756195a6894ddd8e97e458098c72115dbc0ccb428f27cbc",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "58fe68cb347d0476b3152edfb42df9ee0dc85062e742dda86b8c58a940a1a797"
     }
   ]
 }
