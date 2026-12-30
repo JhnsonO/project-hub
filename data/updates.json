@@ -4459,6 +4459,16 @@
         "auto"
       ],
       "snapshot_hash": "18304cf0c2fcafb1db2a9f8f84a4e43298b23f63f845081588828659c5126c39"
+    },
+    {
+      "id": "claude-20261230-fair-teams-on-test",
+      "fingerprint": "554b76b80fd0b9b8fd8526cb5a12124a39d70b1005732cde1ab7533441c82230",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "cfafb239a5d5e22a2630cd5f40a8f6aa44d19354963766624d5755cf895ad128"
     }
   ]
 }
