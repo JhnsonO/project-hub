@@ -4349,6 +4349,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "809dece428101e0e9dd49f4449cbb2e5f2d2790441c66723d6da07c3dfbaee8e"
+    },
+    {
+      "id": "claude-20261230-ffa-booking-pay-later",
+      "fingerprint": "e74576e9414d184fa6a8773aa9c3ec2099687b3ab71efff13eb62639f8c7ba10",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "453635852878c34d37b81694d104e6d06d0442cd078d58289c0464fbf1f9dc2f"
     }
   ]
 }
