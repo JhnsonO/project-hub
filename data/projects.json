@@ -3756,7 +3756,7 @@
       "mono": "FA",
       "group": "FFA",
       "status": "Validation",
-      "summary": "Uploader and runner fixes are recorded; direct ChatGPT check-in tests passed. Unattended and live uploader acceptance remain open.",
+      "summary": "GoPro and XbotGo scanning now run on Railway. First GoPro upload started by Railway and older live-uploader checks remain open.",
       "milestones": [
         {
           "name": "Runner fix + handoff",
@@ -3771,9 +3771,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Check the first XbotGo session started by Railway, then get the GoPro scanner ready to switch.",
+      "next_step": "Check the first GoPro upload and the first XbotGo session started by Railway.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
-      "updated": "24 DEC",
+      "updated": "30 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1UJB8kzBW1kOBgKizUuaw8we2bPYUqhF6vmeVv6oLPco/edit"
@@ -4173,22 +4173,22 @@
         {
           "id": "auto-020",
           "name": "Compare both scanners, then switch scanning to Railway",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Needs a few days of results with new footage, then Johnson's go-ahead. Moves scanning off GitHub Actions; uploads stay where they are.",
-          "last_touched": "2026-12-24",
+          "note": "Test mode matched all four videos of 29–30 December; GoPro scanning switched to Railway with the old scanner kept as a backup.",
+          "last_touched": "2026-12-30",
           "lane": "Uploader",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-30",
           "depends_on": [
             "auto-019"
           ],
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-automations/pull/90",
-              "label": "PR #90 Railway test scanner"
+              "url": "https://github.com/JhnsonO/ffa-automations/blob/main/docs/current-state.md",
+              "label": "Automation current state"
             }
           ]
         },
@@ -4362,10 +4362,32 @@
         {
           "id": "auto-029",
           "name": "Get the Railway GoPro scanner ready to switch",
-          "note": "It must renew the GoPro login when it expires, as the live scanner does, and handle a few new videos correctly. Then ask Johnson.",
+          "note": "Done as part of the switch: queue, retries and GoPro login renewal are handled by the Railway scanner.",
           "depends_on": [],
           "owner": null,
-          "last_touched": "2026-12-24",
+          "last_touched": "2026-12-30",
+          "lane": "Uploader",
+          "start": null,
+          "end": null,
+          "status": "done",
+          "completed_on": "2026-12-30",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-automations/blob/main/docs/current-state.md",
+              "label": "Automation current state"
+            }
+          ]
+        },
+        {
+          "id": "auto-030",
+          "name": "Check the first GoPro upload started by Railway",
+          "note": "Scanner is live; no new video has arrived since the switch.",
+          "depends_on": [
+            "auto-020"
+          ],
+          "owner": null,
+          "last_touched": "2026-12-30",
           "lane": "Uploader",
           "start": null,
           "end": null,
@@ -4374,8 +4396,8 @@
           "evidence": [
             {
               "provider": "GitHub",
-              "url": "https://github.com/JhnsonO/ffa-automations/pull/100",
-              "label": "PR #100 Railway starts XbotGo uploads"
+              "url": "https://github.com/JhnsonO/ffa-automations/blob/main/docs/current-state.md",
+              "label": "Automation current state"
             }
           ]
         }
