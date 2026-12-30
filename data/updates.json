@@ -4389,6 +4389,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "60cb7128fcc82cec81dec58c5028bb7ca44b343e843c3e4080ac6467f22b4346"
+    },
+    {
+      "id": "claude-20261230-auto-cards",
+      "fingerprint": "e3f96654ace6dac446c26a5ecc700413e3a555671ed83552b041ea97fa6b568f",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "b7a7066d1a9df87ff3f7f7b0e3496698eda841991c272a27629413d943a56fd0"
     }
   ]
 }
