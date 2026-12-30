@@ -4359,6 +4359,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "453635852878c34d37b81694d104e6d06d0442cd078d58289c0464fbf1f9dc2f"
+    },
+    {
+      "id": "claude-20261230-booking-paylinks-01",
+      "fingerprint": "e885257f58d109e030127989cd7b966db6c577a888eb87c7f8f2fde8f0c192e8",
+      "date": "2026-12-30",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9d38dea83de3781e60ccb1aef03ca169eedc1a1ddaddb4160444b86fca928073"
     }
   ]
 }
