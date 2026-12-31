@@ -4569,6 +4569,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e384c6578f5b3d498c2721d5db52ba2b37e7cdd392fbdcce8b87f85fc44b9ea9"
+    },
+    {
+      "id": "claude-20261231-release-602",
+      "fingerprint": "9bf47a9f5c2d71627f969b92dddf41c92ed192b86b82905e7377f53233f7c73f",
+      "date": "2026-12-31",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "30f21cea4415c8fd708487bed6bb05ec23cd9e40dedb4a4a26150ace2ea77c2d"
     }
   ]
 }
