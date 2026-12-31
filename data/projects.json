@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -14,7 +14,7 @@
       "mono": "FW",
       "group": "FFA",
       "status": "Live · new booking and home pages",
-      "summary": "The booking page and home page are live, and the home page now has five tabs that swap content in place. The session list shows both sessions on double days. Bookings still go through Acuity. The Memberships page is ready and waits for the new booking system.",
+      "summary": "The booking page and home page are live with tabs, and Oswald fonts are now on every page. The session list shows both sessions on double days.",
       "milestones": [
         {
           "name": "Site + shop live",
@@ -29,9 +29,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Paste the approved Oswald styles into Squarespace and fix the About Us dates in the same login.",
+      "next_step": "Change the Saturday time on About Us and confirm the Memberships page is published.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "28 DEC",
+      "updated": "31 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -491,9 +491,9 @@
         {
           "id": "web-023",
           "name": "Improve page metadata and image alt text",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "On 29 October, metadata for the Privacy Policy and Terms and Conditions pages was added and read back from live page settings. The last dashboard read showed 23/26 pages with metadata and 160 images missing alt text; the legal-page edits did not change the displayed count. Squarespace bulk actions prompted for AI Terms, which were not accepted; no AI credits were used. Remaining page gaps and alt text work remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. On 29 October, metadata for the Privacy Policy and Terms and Conditions pages was added and read back from live page settings. The last dashboard read showed 23/26 pages with metadata and 160 images missing alt text; the legal-page edits did not change the displayed count. Squarespace bulk actions prompted for AI Terms, which were not accepted; no AI credits were used. Remaining page gaps and alt text work remain open.",
           "last_touched": "2026-10-29",
           "lane": "SEO",
           "start": null,
@@ -637,9 +637,9 @@
         {
           "id": "web-030",
           "name": "Finish Partners page mobile and logo-quality acceptance",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "The mobile heading correction to 19px was reported saved but was not rechecked live after the browser disconnected. Verify phone-width headings, spacing, arrows and overflow; replace the Priintt source only if a sharper logo is available.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. The mobile heading correction to 19px was reported saved but was not rechecked live after the browser disconnected. Verify phone-width headings, spacing, arrows and overflow; replace the Priintt source only if a sharper logo is available.",
           "last_touched": "2026-11-14",
           "lane": "Website QA",
           "depends_on": [
@@ -656,9 +656,9 @@
         {
           "id": "web-031",
           "name": "Reconcile MNL results with the public table and stats",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Live desktop standings populated on 30 November. Reconcile individual fixture contributions before closing.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Live desktop standings populated on 30 November. Reconcile individual fixture contributions before closing.",
           "last_touched": "2026-11-30",
           "lane": "Monday league",
           "depends_on": [],
@@ -760,9 +760,9 @@
         {
           "id": "web-036",
           "name": "Publish the new Memberships page",
-          "status": "blocked",
+          "status": "todo",
           "owner": null,
-          "note": "Built. Buying happens in the booking account, so it waits for the new booking system.",
+          "note": "No longer waiting on the booking system, which is live with memberships. Publication of this page is not confirmed in the tracker: check it.",
           "last_touched": "2026-12-22",
           "lane": "Facelift",
           "depends_on": [],
@@ -777,8 +777,7 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/513",
               "label": "Draft PR #513"
             }
-          ],
-          "blocked_reason": "New booking system not switched on"
+          ]
         },
         {
           "id": "web-037",
@@ -891,14 +890,14 @@
         {
           "id": "web-042",
           "name": "Oswald font across the site",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "Approved on 24 December and tested on ten live pages in Chrome at phone and desktop sizes. Not live yet: one paste in Squarespace is left. Not tried on a real phone by the assistant.",
-          "last_touched": "2026-12-24",
+          "note": "Oswald headings with Inter body text are live on every page.",
+          "last_touched": "2026-12-26",
           "lane": "Website",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-26",
           "depends_on": [],
           "evidence": [
             {
@@ -911,14 +910,14 @@
         {
           "id": "web-043",
           "name": "Correct the About Us league dates and venue count",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "About Us still shows the old Season 1 dates and venue count. Needs a manual edit in Squarespace.",
-          "last_touched": "2026-12-24",
+          "note": "League dates corrected and the venue count removed on the live About Us page.",
+          "last_touched": "2026-12-26",
           "lane": "Content",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-26",
           "depends_on": [],
           "evidence": [
             {
@@ -1102,6 +1101,16 @@
               "label": "Website facelift handover"
             }
           ]
+        },
+        {
+          "id": "web-056",
+          "name": "Change the Saturday time on About Us",
+          "status": "todo",
+          "owner": null,
+          "note": "Added 31 December. The last tracker check showed 9am; it should be 9:15.",
+          "last_touched": "2026-12-26",
+          "lane": "Content",
+          "depends_on": []
         }
       ],
       "target": "2026-10-30"
@@ -1149,7 +1158,7 @@
       ],
       "next_step": "Play a website goal on a real phone on mobile data. Use the new Watch screen on a real phone with a real match. Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "24 DEC",
+      "updated": "31 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -2025,9 +2034,9 @@
         {
           "id": "media-036",
           "name": "Play saved game copies when YouTube is down",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Built and tested locally; PR open with CI green but not merged. Not yet tried in a real browser or on a phone. Needs Johnson's go to merge.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Built and tested locally; PR open with CI green but not merged. Not yet tried in a real browser or on a phone. Needs Johnson's go to merge.",
           "last_touched": "2026-11-01",
           "lane": "Existing app",
           "start": null,
@@ -2668,9 +2677,9 @@
         {
           "id": "media-064",
           "name": "Who signed up button and per-weekday player list",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Merged to ffa-media main and deployed (PRs 145 to 149, 16 Nov; CI green on SQLite). Who is playing today now opens with the people booked on Acuity for that session, then the weekday regulars (most frequent first), then search. A day with two Acuity sessions has a session picker (start times round to the hour, so 6:45 is 7pm). No player record is created automatically: a similar or unknown name stays unlinked until staff choose. Right-click or long-press a name to link it to a player, fix a spelling, unlink or move it. The Acuity calendar is cached for 60 seconds. Checked live with read-only calls only (right session picked, 18:00 and 19:00 found, speed fixed). Not yet tried by staff on a real session or phone; link, rename and unlink were not run live. Two people with one first name cannot both be placed in one session yet.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Merged to ffa-media main and deployed (PRs 145 to 149, 16 Nov; CI green on SQLite). Who is playing today now opens with the people booked on Acuity for that session, then the weekday regulars (most frequent first), then search. A day with two Acuity sessions has a session picker (start times round to the hour, so 6:45 is 7pm). No player record is created automatically: a similar or unknown name stays unlinked until staff choose. Right-click or long-press a name to link it to a player, fix a spelling, unlink or move it. The Acuity calendar is cached for 60 seconds. Checked live with read-only calls only (right session picked, 18:00 and 19:00 found, speed fixed). Not yet tried by staff on a real session or phone; link, rename and unlink were not run live. Two people with one first name cannot both be placed in one session yet.",
           "last_touched": "2026-11-19",
           "lane": "Players",
           "depends_on": [
@@ -3230,9 +3239,9 @@
         {
           "id": "media-sessions-tabs-dec11",
           "name": "Replace Active with five stage-specific Sessions tabs",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Built and pushed on feature/sessions-tabs-dec11 with responsive stage tabs, stage-aware defaults, search counts and empty-session controls. Automated tests and 34 screenshot states are recorded; no PR, merge or live deployment yet.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Built and pushed on feature/sessions-tabs-dec11 with responsive stage tabs, stage-aware defaults, search counts and empty-session controls. Automated tests and 34 screenshot states are recorded; no PR, merge or live deployment yet.",
           "last_touched": "2026-12-11",
           "lane": "Sessions",
           "completed_on": null,
@@ -3373,14 +3382,14 @@
         {
           "id": "media-retention-30d-dec21",
           "name": "Delete stored full matches after 30 days",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "lane": "Operations",
           "depends_on": [],
-          "note": "Switched on 21 December with Johnson’s approval. All 49 approved recordings and 43 older leftovers were cleared the same day (about 1.5 TB) with no errors. New recordings now go at 30 days, up to 10 a day. YouTube videos and cut clips are not touched. Still to see: a first re-fetch.",
+          "note": "Switched on. Stored full matches are deleted after 30 days. A first re-fetch is still to be seen.",
           "start": null,
           "end": null,
-          "completed_on": null,
+          "completed_on": "2026-12-21",
           "last_touched": "2026-12-21",
           "evidence": [
             {
@@ -3756,7 +3765,7 @@
       "mono": "FA",
       "group": "FFA",
       "status": "Validation",
-      "summary": "GoPro and XbotGo scanning now run on Railway. First GoPro upload started by Railway and older live-uploader checks remain open.",
+      "summary": "GoPro and XbotGo scanning run on Railway, and the first uploads it started have succeeded. Older live-uploader checks remain open.",
       "milestones": [
         {
           "name": "Runner fix + handoff",
@@ -3771,9 +3780,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Check the first GoPro upload and the first XbotGo session started by Railway.",
+      "next_step": "Finish the older upload and GoPro resume checks.",
       "blocker": "Live uploader/resume evidence and the first unattended ChatGPT run are still unverified.",
-      "updated": "30 DEC",
+      "updated": "31 DEC",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1UJB8kzBW1kOBgKizUuaw8we2bPYUqhF6vmeVv6oLPco/edit"
@@ -4340,17 +4349,17 @@
         {
           "id": "auto-028",
           "name": "Check the first XbotGo session started by Railway",
-          "note": "The next clips put in the inbox should upload once, with the right time in the title.",
+          "note": "An XbotGo join-and-upload run started by Railway succeeded and the upload record was updated.",
           "depends_on": [
             "auto-027"
           ],
           "owner": null,
-          "last_touched": "2026-12-24",
+          "last_touched": "2026-12-31",
           "lane": "Uploader",
           "start": null,
           "end": null,
-          "status": "todo",
-          "completed_on": null,
+          "status": "done",
+          "completed_on": "2026-12-31",
           "evidence": [
             {
               "provider": "GitHub",
@@ -4382,7 +4391,7 @@
         {
           "id": "auto-030",
           "name": "Check the first GoPro upload started by Railway",
-          "note": "Scanner is live; no new video has arrived since the switch.",
+          "note": "The first 30 December GoPro upload started by Railway succeeded. A later run uploaded the second video but failed at tidying the queue.",
           "depends_on": [
             "auto-020"
           ],
@@ -4391,8 +4400,8 @@
           "lane": "Uploader",
           "start": null,
           "end": null,
-          "status": "todo",
-          "completed_on": null,
+          "status": "done",
+          "completed_on": "2026-12-30",
           "evidence": [
             {
               "provider": "GitHub",
@@ -5141,7 +5150,7 @@
         }
       ],
       "next_step": "Start the private containment review of ffa-automations and map deployments and dependencies before changing visibility or archiving anything.",
-      "updated": "16 DEC",
+      "updated": "31 DEC",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/4/views/2"
@@ -5669,9 +5678,9 @@
         {
           "id": "ai-025",
           "name": "Audit shared-context architecture and normal account access",
-          "status": "doing",
+          "status": "todo",
           "owner": "chatgpt",
-          "note": "New Claude account bootstrap saved; Drive/GitHub connectors show connected. One-time read access to JhnsonO/project-hub was authorized and Claude reported reading main at 057e218. GitHub settings say its app is installed and Claude Code cloud sessions can work here. Claude-specific write/PR access, private Markdown and mobile behavior remain unverified.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. New Claude account bootstrap saved; Drive/GitHub connectors show connected. One-time read access to JhnsonO/project-hub was authorized and Claude reported reading main at 057e218. GitHub settings say its app is installed and Claude Code cloud sessions can work here. Claude-specific write/PR access, private Markdown and mobile behavior remain unverified.",
           "last_touched": "2026-11-15",
           "lane": "Natural conversation",
           "start": null,
@@ -5887,9 +5896,9 @@
         {
           "id": "ai-036",
           "name": "Restructure GitHub repositories and runner policy",
-          "status": "doing",
+          "status": "todo",
           "owner": "chatgpt",
-          "note": "A read-only audit covered 16 owned repositories and defined the target structure: private FFA platform, private production automation, private OEV R&D and project-hub as the public directory. Routine scanners should run on Vultr with GitHub-hosted execution as outage fallback. No visibility, archive, rename, transfer or deployment change is yet claimed.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. A read-only audit covered 16 owned repositories and defined the target structure: private FFA platform, private production automation, private OEV R&D and project-hub as the public directory. Routine scanners should run on Vultr with GitHub-hosted execution as outage fallback. No visibility, archive, rename, transfer or deployment change is yet claimed.",
           "last_touched": "2026-12-15",
           "lane": "Repository governance",
           "depends_on": [],
@@ -6320,7 +6329,7 @@
       ],
       "next_step": "Check the new fires on a real iPad and iPhone, then give the player home page the same iPad fix. Check the Players and Game results pages, and logging in to claim a goal, on a real phone. Then correct the 11 December results.",
       "watch": "The new Players page is live but has not been tried on a real phone or in Safari. A streak does not end when a player stops coming.",
-      "updated": "28 DEC",
+      "updated": "31 DEC",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -6356,9 +6365,9 @@
         {
           "id": "cards-001",
           "name": "Verify attendance sources and deduplication rules",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Reconcile booking aliases, substitutions and shared contacts against the permanent player identity. The 30 Nov audit confirmed that display names cannot be the identity key and Acuity bookings do not alone prove attendance.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Reconcile booking aliases, substitutions and shared contacts against the permanent player identity. The 30 Nov audit confirmed that display names cannot be the identity key and Acuity bookings do not alone prove attendance.",
           "last_touched": "2026-11-30",
           "lane": "Data",
           "depends_on": [],
@@ -6373,9 +6382,9 @@
         {
           "id": "cards-002",
           "name": "Define baby-card maturity, Regular status and permanent progression",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson confirmed full maturity equals Regular. The latest canonical direction uses bronze, silver and gold as the base progression, but thresholds and its relationship to baby/junior/Regular maturity remain unresolved. First baby card must be earned after several verified sessions, not the first attendance. Eight-tier ladder wood, stone, bronze, silver, gold, diamond, obsidian, legend: diamond 500, obsidian 750, legend 1,000 sessions confirmed; lower five thresholds are suggestions only. Suggestion awaiting decision: tiers earned by verified sessions and never lost. 21 Nov: Johnson confirmed Regular requires attendance in 8 of the last 12 weeks; how weeks are counted is not yet specified. Reconciled 21 Nov: first card suggested at 5 attended sessions and made by staff (19 Nov); tiers come from Tier Points with no inactivity demotion; pilot cutoffs 0/4/12/28/52/88/132/200 approved.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson confirmed full maturity equals Regular. The latest canonical direction uses bronze, silver and gold as the base progression, but thresholds and its relationship to baby/junior/Regular maturity remain unresolved. First baby card must be earned after several verified sessions, not the first attendance. Eight-tier ladder wood, stone, bronze, silver, gold, diamond, obsidian, legend: diamond 500, obsidian 750, legend 1,000 sessions confirmed; lower five thresholds are suggestions only. Suggestion awaiting decision: tiers earned by verified sessions and never lost. 21 Nov: Johnson confirmed Regular requires attendance in 8 of the last 12 weeks; how weeks are counted is not yet specified. Reconciled 21 Nov: first card suggested at 5 attended sessions and made by staff (19 Nov); tiers come from Tier Points with no inactivity demotion; pilot cutoffs 0/4/12/28/52/88/132/200 approved.",
           "last_touched": "2026-11-21",
           "lane": "Rules",
           "depends_on": [],
@@ -6390,9 +6399,9 @@
         {
           "id": "cards-003",
           "name": "Define temporary form and streak signals",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson locked the scoring and winning flame palettes: scoring amber→orange→crimson→deep red for 2–3/4–5/6–7/8+ consecutive scored-in games; winning cyan→electric blue→royal blue→indigo for the same win ranges. Both colours mix dynamically. Three-goal stars, 4–5 goal lightning, 6+ goal crown last 48 hours. Actual verified event linkage and edge-case rules remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson locked the scoring and winning flame palettes: scoring amber→orange→crimson→deep red for 2–3/4–5/6–7/8+ consecutive scored-in games; winning cyan→electric blue→royal blue→indigo for the same win ranges. Both colours mix dynamically. Three-goal stars, 4–5 goal lightning, 6+ goal crown last 48 hours. Actual verified event linkage and edge-case rules remain open.",
           "last_touched": "2026-11-08",
           "lane": "Rules",
           "depends_on": [
@@ -6565,10 +6574,10 @@
         {
           "id": "cards-012",
           "name": "Design the player cards page (own page, separate from results)",
-          "status": "doing",
+          "status": "done",
           "owner": "chatgpt",
-          "note": "Black page/header and public streak-led hierarchy prototyped: hero, contenders and searchable directory. No accounts or overlapping form/milestone filters. Functional offline HTML delivered; production page address, navigation integration, data feeds and acceptance remain open.",
-          "last_touched": "2026-11-09",
+          "note": "The new Players page is live on the website.",
+          "last_touched": "2026-12-22",
           "lane": "Design",
           "depends_on": [
             "cards-002"
@@ -6579,7 +6588,8 @@
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "Player cards board and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-22"
         },
         {
           "id": "cards-013",
@@ -6792,9 +6802,9 @@
         {
           "id": "cards-024",
           "name": "Define and implement Player of the Month rules",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Confirmed primary rule: most verified session wins in the calendar month, with a maximum of one qualifying win per session including Saturday winner-stays-on. Exact career POTM count/history stays on the profile; the reigning winner gets a temporary hero treatment without changing tier. Tie-breaks, eligibility, forfeits/short appearances and verified source data remain open; no winner calculation is implemented.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Confirmed primary rule: most verified session wins in the calendar month, with a maximum of one qualifying win per session including Saturday winner-stays-on. Exact career POTM count/history stays on the profile; the reigning winner gets a temporary hero treatment without changing tier. Tie-breaks, eligibility, forfeits/short appearances and verified source data remain open; no winner calculation is implemented.",
           "last_touched": "2026-11-10",
           "lane": "Rules",
           "depends_on": [
@@ -6848,9 +6858,9 @@
         {
           "id": "cards-027",
           "name": "Add textured card plates for the eight-tier ladder",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "All eight textured plates are wired into the card and tiers-board mockups. Separate moving-flame review renders now cover all eight plates; visual acceptance and integration with the working page remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. All eight textured plates are wired into the card and tiers-board mockups. Separate moving-flame review renders now cover all eight plates; visual acceptance and integration with the working page remain open.",
           "last_touched": "2026-11-10",
           "lane": "Design",
           "depends_on": [
@@ -6986,9 +6996,9 @@
         {
           "id": "cards-034",
           "name": "Select and validate mobile flame delivery",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Animated WebP stuttered on Johnson’s phone. Use one approved tier/populated card to compare practical loop delivery and visibility behaviour before scaling. MP4/WebM/static fallback are proposals; no production format or real-phone acceptance has been chosen.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Animated WebP stuttered on Johnson’s phone. Use one approved tier/populated card to compare practical loop delivery and visibility behaviour before scaling. MP4/WebM/static fallback are proposals; no production format or real-phone acceptance has been chosen.",
           "last_touched": "2026-11-11",
           "lane": "Build",
           "depends_on": [
@@ -7110,9 +7120,9 @@
         {
           "id": "cards-040",
           "name": "Reconcile three-month players and verified goals",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Private roster now contains 75 draft card identities: 45 prior Stripe-supported seeds, 29 repeated Acuity candidates reclassified from the review queue, plus Taofeek identified by Johnson. One Mitchel spelling is an alias; duplicate Alex and Joseph Iyamu names across separate contacts remain held. Draft stats and Media links are pending; bookings are not attendance.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Private roster now contains 75 draft card identities: 45 prior Stripe-supported seeds, 29 repeated Acuity candidates reclassified from the review queue, plus Taofeek identified by Johnson. One Mitchel spelling is an alias; duplicate Alex and Joseph Iyamu names across separate contacts remain held. Draft stats and Media links are pending; bookings are not attendance.",
           "last_touched": "2026-11-18",
           "lane": "Identity",
           "depends_on": [
@@ -7410,10 +7420,10 @@
         {
           "id": "cards-054",
           "name": "Build the read-only public player-card directory",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "Public feed, eight tier plates and the Players page embed are built. The embed is live on the unlinked /players Squarespace page, showing nine starter cards (approved display names and starting tiers) while the backend feed has no published cards. No contact data. Backend publication pending.",
-          "last_touched": "2026-11-21",
+          "note": "The public Players directory is live on the website.",
+          "last_touched": "2026-12-22",
           "lane": "Build",
           "depends_on": [
             "cards-044",
@@ -7435,7 +7445,8 @@
               "url": "https://docs.google.com/document/d/1gK-9LTlzwRgICGJxByerjpr_Dq3cx0BRHQElXdLfuHA/edit",
               "label": "21 Nov 2026 Players page live from the design"
             }
-          ]
+          ],
+          "completed_on": "2026-12-22"
         },
         {
           "id": "cards-055",
@@ -7796,9 +7807,9 @@
         {
           "id": "cards-074",
           "name": "Integrate and verify the 3D badge inspector",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "360 profile badge with etched details, grid hover sweep and the Players page design update are merged to ffa-media main (PR 193, 25 Nov). A follow-up (PR 194) makes the profile Matches W/D/L count only the month shown. Checked in headless browsers with sample data; the live /players Code Block has not been re-pasted yet and no real-phone check has been done.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. 360 profile badge with etched details, grid hover sweep and the Players page design update are merged to ffa-media main (PR 193, 25 Nov). A follow-up (PR 194) makes the profile Matches W/D/L count only the month shown. Checked in headless browsers with sample data; the live /players Code Block has not been re-pasted yet and no real-phone check has been done.",
           "last_touched": "2026-11-25",
           "lane": "Build",
           "depends_on": [
@@ -7825,9 +7836,9 @@
         {
           "id": "cards-075",
           "name": "Design verified contribution rewards",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson confirmed real prizes tied to levels as the participation direction. Model incremental cost, eligibility, fulfilment, redemption and seeded-tier treatment before approving values or publishing promises.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson confirmed real prizes tied to levels as the participation direction. Model incremental cost, eligibility, fulfilment, redemption and seeded-tier treatment before approving values or publishing promises.",
           "last_touched": "2026-11-30",
           "lane": "Product",
           "depends_on": [],
@@ -8020,9 +8031,9 @@
         {
           "id": "cards-new-flame-reference",
           "name": "Rebuild the interactive streak flames from the new animation reference",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson selected a gold/amber full-rim ribbon with a violet-tipped top-centre wisp and required the flame to wrap consistently across front, sides and rear. A text-free multi-angle source pack and updated interactive HTML exist. An earlier derivative was rejected; final visual approval, independent browser verification, real-phone performance and live integration remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson selected a gold/amber full-rim ribbon with a violet-tipped top-centre wisp and required the flame to wrap consistently across front, sides and rear. A text-free multi-angle source pack and updated interactive HTML exist. An earlier derivative was rejected; final visual approval, independent browser verification, real-phone performance and live integration remain open.",
           "last_touched": "2026-11-26",
           "lane": "Streak effects",
           "depends_on": [
@@ -8102,9 +8113,9 @@
         {
           "id": "cards-082",
           "name": "Activate Tier Points-driven tiers from 4 January",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "ffa-media PR #208 merged on 1 Dec. Admins save reviewed session credits; points replay from 4 Jan plus manual adjustments, with the reviewed starting tier as a floor. Production Acuity save, Postgres and real-phone acceptance remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. ffa-media PR #208 merged on 1 Dec. Admins save reviewed session credits; points replay from 4 Jan plus manual adjustments, with the reviewed starting tier as a floor. Production Acuity save, Postgres and real-phone acceptance remain open.",
           "last_touched": "2026-12-01",
           "lane": "Tier Points",
           "depends_on": [
@@ -8139,9 +8150,9 @@
         {
           "id": "cards-084",
           "name": "Unify player identity and booking review in staff Cards",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson wants a seamless player database and management page. Staff profile controls now exist, but booking links, alias confirmation and duplicate review still span other workflows. Consolidate them without auto-merging uncertain people.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson wants a seamless player database and management page. Staff profile controls now exist, but booking links, alias confirmation and duplicate review still span other workflows. Consolidate them without auto-merging uncertain people.",
           "last_touched": "2026-12-01",
           "lane": "Player identity",
           "depends_on": [
@@ -8169,9 +8180,9 @@
         {
           "id": "cards-086",
           "name": "Build goal claims v2 with Player ID and contributor points",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Live (ffa-media PRs #216-#223): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player. Claiming lives on the Results page under My sessions: after the Player ID it lists both teams' goals needing a scorer from the sessions you played in, with clips; you can name anyone, and I scored it shows only on your own team's goals. Players not on the team sheet have their own route. Staff reject reasons and false-claim bans are live. Contributor points are live: 1/8 point for each correct scorer or assist named (max 1/2 per session, none for yourself, counted from 4 Jan); 3 wrong in the last 10 costs 1 point and a 30-day suggestion ban, a second strike bans until lifted. Still to build: missing-goal claims, Not mine, staff Skip/Change decision. Open: false-claim ban length.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Live (ffa-media PRs #216-#223): claims, suggestions, confirmations and backing all need the FFA Player ID and count once per player. Claiming lives on the Results page under My sessions: after the Player ID it lists both teams' goals needing a scorer from the sessions you played in, with clips; you can name anyone, and I scored it shows only on your own team's goals. Players not on the team sheet have their own route. Staff reject reasons and false-claim bans are live. Contributor points are live: 1/8 point for each correct scorer or assist named (max 1/2 per session, none for yourself, counted from 4 Jan); 3 wrong in the last 10 costs 1 point and a 30-day suggestion ban, a second strike bans until lifted. Still to build: missing-goal claims, Not mine, staff Skip/Change decision. Open: false-claim ban length.",
           "last_touched": "2026-12-02",
           "lane": "Product",
           "depends_on": [
@@ -8188,9 +8199,9 @@
         {
           "id": "cards-087",
           "name": "Merge and deploy contributor points and strike enforcement",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "ffa-media PR #222 was merged and deployed on 3 Dec. It replays verified scorer/assist suggestions into Tier Points from 4 Jan 2027, caps rewards per session, and adds strike deductions and suggestion bans. Controlled production and real-phone acceptance remain pending.",
+          "note": "Merged and deployed. Real-phone acceptance remains.",
           "last_touched": "2026-12-03",
           "lane": "Tier Points",
           "depends_on": [
@@ -8203,14 +8214,15 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/222",
               "label": "Contributor points and strikes PR (merged)"
             }
-          ]
+          ],
+          "completed_on": "2026-12-03"
         },
         {
           "id": "cards-088",
           "name": "Player ID sent/used ticks, card requests and who-scored asks",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Live since 3 Dec (ffa-media PR #224, deployed; Players and Game results embeds re-pasted). Staff tick who has been sent their Player ID; an ID ticks itself as used the first time a booking or the website uses it. Returning players can request a card from the Players page (session count shown only when name and email both match); staff make a draft card from Cards > Requests. When two players claim one goal, staff send the session lead or a trusted helper a one-time link to say who scored; staff still approve. Checked live: the request form answers from the server and an invalid link shows its error. Nine trusted helpers were added on 3 Dec and can be asked (ffa-media #225); each still needs their phone set-up link. Not yet: a real request, a real two-claim ask, a real phone.",
+          "note": "Live. Real-phone checks remain.",
           "last_touched": "2026-12-03",
           "lane": "Product",
           "depends_on": [
@@ -8227,14 +8239,15 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/225",
               "label": "Ask helpers before phone set-up (merged)"
             }
-          ]
+          ],
+          "completed_on": "2026-12-03"
         },
         {
           "id": "cards-089",
           "name": "Simplify to one Player ID, two card stages, incomplete-team scorer picking",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Live since 3 Dec (ffa-media PRs #228 and #229, deployed; both embeds re-pasted and checked against the repo). One key: the Player ID; the private card link is gone from messages and staff screens. Card stages are Draft and Published; admins can issue a new ID. The Results 'Who scored?' sheet offers everyone who booked when teams are incomplete, with an option to suggest teams that staff can apply. A saved ID shows 'Welcome back' with 'Not you?' on the Players page and 'Claiming as … · Not you?' on Results. Checked live: new code served on both pages, new endpoints respond. Not yet: a real incomplete-teams session, a real phone. On 3 Dec evening (ffa-media #230) returning players got separate My card and My sessions buttons, plus a NEW tag and a 'New session' strip for sessions they haven't opened yet; no goal count is shown.",
+          "note": "Live. Real-phone checks remain.",
           "last_touched": "2026-12-03",
           "lane": "Product",
           "depends_on": [
@@ -8256,7 +8269,8 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/230",
               "label": "My card, My sessions, NEW (merged)"
             }
-          ]
+          ],
+          "completed_on": "2026-12-03"
         },
         {
           "id": "cards-registration-reward-design",
@@ -8304,14 +8318,14 @@
         {
           "id": "cards-attendance-claims",
           "name": "Extend Results review to missing attendance",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
           "lane": "Player identity and rewards",
           "last_touched": "2026-12-03",
           "depends_on": [
             "cards-public-registration-build"
           ],
-          "note": "Partly built: in My sessions, 'I played in a session that's not here' lets a player claim from a session they aren't listed on; staff check they played and add them. Bookings are now stored per session (#228). Not yet: a plain 'I was there' request without a goal, and replaying points after a correction.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Partly built: in My sessions, 'I played in a session that's not here' lets a player claim from a session they aren't listed on; staff check they played and add them. Bookings are now stored per session (#228). Not yet: a plain 'I was there' request without a goal, and replaying points after a correction.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -8391,14 +8405,14 @@
         {
           "id": "cards-self-edit-nickname-photo",
           "name": "Players add a nickname or photo to their card",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
           "lane": "Player identity and rewards",
           "last_touched": "2026-12-06",
           "depends_on": [
             "cards-ready-counts-bookings"
           ],
-          "note": "Built and shipped on 6 Dec in the Players redesign (ffa-media #251): players send a nickname or photo with Player ID plus booking email; staff approve in Needs you. Live in the app; the website form goes live once the embed is re-pasted. The older PR #241 overlaps and is still open for a decision.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Built and shipped on 6 Dec in the Players redesign (ffa-media #251): players send a nickname or photo with Player ID plus booking email; staff approve in Needs you. Live in the app; the website form goes live once the embed is re-pasted. The older PR #241 overlaps and is still open for a decision.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -8497,9 +8511,9 @@
         {
           "id": "cards-players-facelift-v2",
           "name": "Build and review the Players v2 facelift",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "A separate unlinked /players-v2 preview and branch include the Tier Points contract fix, refreshed layout, quick view and per-camera match links. The live /players page is unchanged. Open: PR, backend deploy, signed-out and phone/tablet checks, remaining Highlights/claim styling and approval before any live replacement.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. A separate unlinked /players-v2 preview and branch include the Tier Points contract fix, refreshed layout, quick view and per-camera match links. The live /players page is unchanged. Open: PR, backend deploy, signed-out and phone/tablet checks, remaining Highlights/claim styling and approval before any live replacement.",
           "last_touched": "2026-12-15",
           "lane": "Player identity and rewards",
           "depends_on": [
@@ -8543,14 +8557,14 @@
         {
           "id": "cards-players-redesign-build-handoff",
           "name": "Hand the approved Players redesign to ChatGPT for an unlinked preview build",
-          "status": "doing",
+          "status": "done",
           "owner": "chatgpt",
           "lane": "Player identity and rewards",
-          "last_touched": "2026-12-18",
+          "last_touched": "2026-12-22",
           "depends_on": [
             "cards-players-facelift-v2"
           ],
-          "note": "Build package sent 17 Dec and updated 18 Dec with booking and staff-backend boundaries. Preview-only UI fixes published; browser-width checks at 390, 820 and 1440px completed. Before/after evidence saved privately. No live /players edit or data logic change; final visual acceptance and physical handset test outstanding. Source PR remains open. Latest preview patch: collapsed tier stepper with real shield badges, inline sorting, ID auto-lookup, month picker, six-card paging and grouped race rows. Responsive browser checks passed; physical drag, valid test ID, populated award states and visual approval remain pending. No invented stats or production edits. Simulated pointer hold-and-slide and pagination drag passed at phone/tablet widths. Subsequent preview-only removal of pre-season masking makes public historical card stats, sorting, profiles, matches and highlights visible; live browser verified. Actual finger-touch, valid test ID, confirmed winner and visual approval remain pending.",
+          "note": "The preview design became the live Players page.",
           "evidence": [
             {
               "provider": "Google",
@@ -8562,7 +8576,8 @@
               "url": "https://github.com/JhnsonO/ffa-media/pull/437",
               "label": "Preview-only source and smoke-test updates (open)"
             }
-          ]
+          ],
+          "completed_on": "2026-12-22"
         },
         {
           "id": "cards-players-page-live",
@@ -9327,7 +9342,7 @@
       ],
       "next_step": "Finish the two-version morning ball-mastery and mobility baseline plus the Monday and Friday finishing sessions, then record simple starting tests before beginning the focused block.",
       "watch": "The exact block duration, gym load, return date and club pathway are not confirmed. The assistant-proposed six-week schedule is not an agreed deadline or programme rule.",
-      "updated": "23 NOV",
+      "updated": "31 DEC",
       "target_asked_on": "2026-11-22",
       "questions": [
         {
@@ -9366,9 +9381,9 @@
         {
           "id": "football-development-002",
           "name": "Design the specific pre-return training block",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Turn the confirmed environments and work constraints into a specific programme. Duration and loads remain open until Johnson confirms them.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Turn the confirmed environments and work constraints into a specific programme. Duration and loads remain open until Johnson confirms them.",
           "last_touched": "2026-11-22",
           "lane": "Programme",
           "depends_on": [
@@ -9385,9 +9400,9 @@
         {
           "id": "football-development-003",
           "name": "Define the daily ball-mastery and mobility baseline",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Define two ADHD-friendly morning versions: a short daily baseline and a fuller option. Keep ball mastery and mobility specific, repeatable and uncrowded.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Define two ADHD-friendly morning versions: a short daily baseline and a fuller option. Keep ball mastery and mobility specific, repeatable and uncrowded.",
           "last_touched": "2026-11-23",
           "lane": "Daily routine",
           "depends_on": [
@@ -9509,7 +9524,7 @@
       ],
       "next_step": "Refresh the surviving Audi Sportback leads, monitor suitable Mercedes EQC 400 alternatives and verify history, battery or usable-range evidence and warranty wording before arranging a viewing.",
       "watch": "No candidate is approved. The 5 Dec scan still found no verified Sportback within the private main budget; the cheapest surviving cars remained stretch leads, and coolant-related motor warranty coverage was not verified. Budget and finance details remain private.",
-      "updated": "06 DEC",
+      "updated": "31 DEC",
       "target_asked_on": "2026-11-26",
       "questions": [
         {
@@ -9548,9 +9563,9 @@
         {
           "id": "car-purchase-002",
           "name": "Build a fresh shortlist of live cars",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Search UK-wide and count an Audi lead only when photos confirm the Sportback roof/deck and the specification confirms the 55 drivetrain. A fresh 5 Dec scan found no verified candidate within the private main budget. The EQC 400 is now monitored as a serious fallback; no car is approved.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Search UK-wide and count an Audi lead only when photos confirm the Sportback roof/deck and the specification confirms the 55 drivetrain. A fresh 5 Dec scan found no verified candidate within the private main budget. The EQC 400 is now monitored as a serious fallback; no car is approved.",
           "last_touched": "2026-12-06",
           "lane": "Search",
           "depends_on": [
@@ -10054,7 +10069,7 @@
       ],
       "next_step": "Run the Monday post-and-interact cycle, record cross-platform results, confirm the collaborator follow-up and complete a practical Buffer keep-or-reject test.",
       "watch": "The approximately 3,000-view result is meeting evidence, not a guaranteed baseline. The collaborator follow-up, Buffer adoption and equipment work are not complete. No camera purchase is approved.",
-      "updated": "30 NOV",
+      "updated": "31 DEC",
       "target": null,
       "target_asked_on": "2026-11-30",
       "questions": [
@@ -10076,9 +10091,9 @@
         {
           "id": "ffa-social-001",
           "name": "Test content formats across TikTok and Instagram",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Continue cross-platform tests and record which formats repeat the recent improvement rather than relying on one result.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Continue cross-platform tests and record which formats repeat the recent improvement rather than relying on one result.",
           "last_touched": "2026-11-30",
           "lane": "Content",
           "depends_on": []
@@ -10086,9 +10101,9 @@
         {
           "id": "ffa-social-002",
           "name": "Post and interact on Mondays",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Weekly operating cadence agreed on 30 Nov.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Weekly operating cadence agreed on 30 Nov.",
           "last_touched": "2026-11-30",
           "lane": "Cadence",
           "depends_on": []
@@ -10096,9 +10111,9 @@
         {
           "id": "ffa-social-003",
           "name": "Complete the agreed collaborator follow-up",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Johnson committed to the follow-up on 30 Nov; completion has not been verified.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson committed to the follow-up on 30 Nov; completion has not been verified.",
           "last_touched": "2026-11-30",
           "lane": "Coordination",
           "depends_on": []
@@ -10106,9 +10121,9 @@
         {
           "id": "ffa-social-004",
           "name": "Test Buffer and decide whether to adopt it",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Run a practical scheduling/workflow test and record a keep-or-reject decision.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Run a practical scheduling/workflow test and record a keep-or-reject decision.",
           "last_touched": "2026-11-30",
           "lane": "Workflow",
           "depends_on": []
@@ -10152,7 +10167,7 @@
       ],
       "next_step": "Confirm FFA’s legal structure, responsible entity, accounting periods, prior filings and accountant involvement before auditing evidence.",
       "watch": "Keep transactions, bank details, tax identifiers, customer information, financial values and evidence out of the public hub. Personal-account purchases require private review and must not be assumed deductible.",
-      "updated": "04 DEC",
+      "updated": "31 DEC",
       "target": null,
       "target_asked_on": "2026-12-04",
       "questions": [
@@ -10196,9 +10211,9 @@
         {
           "id": "ffa-tax-002",
           "name": "Confirm legal structure and filing context",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Verify the responsible entity, accounting periods, prior filings, accountant involvement and exact obligations before reviewing financial evidence.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Verify the responsible entity, accounting periods, prior filings, accountant involvement and exact obligations before reviewing financial evidence.",
           "last_touched": "2026-12-04",
           "lane": "Compliance context",
           "depends_on": [
@@ -10378,9 +10393,9 @@
           "status": "doing"
         }
       ],
-      "next_step": "Try the new features, including the watch bell, signed in on a real phone.",
+      "next_step": "Try the new features signed in on a real phone, and review the front desk design on the test site.",
       "watch": "A real guest Apple Pay booking on iPhone and its staff cancellation and refund passed. Manual card entry remains unverified; Acuity stays in use for later dates.",
-      "updated": "30 DEC",
+      "updated": "31 DEC",
       "target": null,
       "target_asked_on": "2026-12-08",
       "questions": [],
@@ -10474,9 +10489,9 @@
         {
           "id": "ffa-booking-005",
           "name": "Review design set and confirm acceptance criteria",
-          "status": "doing",
+          "status": "todo",
           "owner": null,
-          "note": "Phase 1 moved into a guarded modular build after architecture, mock-up and cross-module review. Typography, remaining screens, real-device checks and full release acceptance remain open.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Phase 1 moved into a guarded modular build after architecture, mock-up and cross-module review. Typography, remaining screens, real-device checks and full release acceptance remain open.",
           "last_touched": "2026-12-11",
           "lane": "Decision",
           "depends_on": [
@@ -10544,10 +10559,10 @@
         {
           "id": "ffa-booking-008",
           "name": "Build player website booking (M6)",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "The /book test page is running with email login, account controls, card checkout, leave-waitlist and repeat controls. Terms re-agree, narrow-phone tabs and full test-mode payment/device acceptance remain open.",
-          "last_touched": "2026-12-11",
+          "note": "Website booking is open to players. Real-phone checks are tracked separately.",
+          "last_touched": "2026-12-29",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-002"
@@ -10568,15 +10583,16 @@
               "url": "https://github.com/JhnsonO/ffa-media/commit/d23de1d1001346e5eb8708b59971dde13271eb7d",
               "label": "Latest repeat-booking UI fix on main"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-009",
           "name": "Build payments, messaging, waitlist and repeats",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Money, waitlist, reminders and worker hooks are merged, and player waitlist/repeat controls are on the test page. Staff Reports plus the test worker/webhook and end-to-end acceptance remain open.",
-          "last_touched": "2026-12-11",
+          "note": "Payments, waiting list and weekly repeats are switched on live. Real-phone checks are tracked separately.",
+          "last_touched": "2026-12-29",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-004"
@@ -10587,15 +10603,16 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-010",
           "name": "Integrate memberships and prompts",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Membership-credit and prompt foundations are merged but production configuration, final membership pricing and real acceptance remain open.",
-          "last_touched": "2026-12-11",
+          "note": "Memberships are switched on live.",
+          "last_touched": "2026-12-29",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-003"
@@ -10606,7 +10623,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-011",
@@ -10681,9 +10699,9 @@
         {
           "id": "ffa-booking-014",
           "name": "Finalise professional booking typography",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Option A chosen on 12 Dec. It will be applied with darker input and checkbox borders after the mock-ups are approved; real-device checks remain.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Option A chosen on 12 Dec. It will be applied with darker input and checkbox borders after the mock-ups are approved; real-device checks remain.",
           "last_touched": "2026-12-12",
           "lane": "Design",
           "depends_on": [
@@ -10705,10 +10723,10 @@
         {
           "id": "ffa-booking-015",
           "name": "Confirm officialffa customer account and membership route",
-          "status": "doing",
+          "status": "done",
           "owner": null,
-          "note": "One FFA Media-owned customer login on officialffa.co.uk and guest shop checkout at cutover are recorded. M1/M6 implementation is active; final membership and live-login acceptance remain. January onboarding is separate from the booking cutover; confirm standalone identity linkage and account activation.",
-          "last_touched": "2026-12-18",
+          "note": "The player account and membership route is live on the website.",
+          "last_touched": "2026-12-29",
           "lane": "Decision",
           "depends_on": [
             "ffa-booking-002"
@@ -10719,7 +10737,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-016",
@@ -10744,9 +10763,9 @@
         {
           "id": "ffa-booking-017",
           "name": "Coordinate integration and independent acceptance reviews",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Round 3 QA composed all ten current heads on SQLite and PostgreSQL 16; Security found no open Critical or High issues. Medium scheduler, migration and composition work remains, with re-tests after head changes.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Round 3 QA composed all ten current heads on SQLite and PostgreSQL 16; Security found no open Critical or High issues. Medium scheduler, migration and composition work remains, with re-tests after head changes.",
           "last_touched": "2026-12-10",
           "lane": "Release",
           "depends_on": [
@@ -11266,9 +11285,9 @@
         {
           "id": "ffa-booking-045",
           "name": "Validate the three booking drafts on the test site",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "15 Dec: the test site was redeployed from main and independently tested on desktop with Stripe test cards and fake email. Player booking, saved card, decline, 3D Secure, refunds, moves, resale, repeat stop, membership, guest booking and waitlist passed. Failed: saved-card change, Thursday-only lift, member one-tap, confirmation emails for credit bookings. Staff screens, phone and tablet sizes are still to test.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. 15 Dec: the test site was redeployed from main and independently tested on desktop with Stripe test cards and fake email. Player booking, saved card, decline, 3D Secure, refunds, moves, resale, repeat stop, membership, guest booking and waitlist passed. Failed: saved-card change, Thursday-only lift, member one-tap, confirmation emails for credit bookings. Staff screens, phone and tablet sizes are still to test.",
           "last_touched": "2026-12-15",
           "lane": "Verify",
           "depends_on": [
@@ -11655,7 +11674,7 @@
         {
           "id": "ffa-booking-060",
           "name": "Build slice 7: profile and results",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [
@@ -11681,7 +11700,7 @@
               "label": "PR 412: My profile and Settings (draft)"
             }
           ],
-          "note": "Results and Players merged (PR 399). My profile and Settings were not included; ported to draft PR 412 on 15 Dec with tests passing. Needs independent review before merge."
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Results and Players merged (PR 399). My profile and Settings were not included; ported to draft PR 412 on 15 Dec with tests passing. Needs independent review before merge."
         },
         {
           "id": "ffa-booking-061",
@@ -11810,9 +11829,9 @@
         {
           "id": "ffa-booking-066",
           "name": "Apply the confirmed lift availability and refund rules",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Lifts are now offered on Thursday sessions only and members book in one tap on other days; refund amounts unchanged. Merged to main and running on the test site (PR 404). Not yet retested there.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Lifts are now offered on Thursday sessions only and members book in one tap on other days; refund amounts unchanged. Merged to main and running on the test site (PR 404). Not yet retested there.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11854,9 +11873,9 @@
         {
           "id": "ffa-booking-068",
           "name": "Fix changing a saved card on the Account page",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Changing a saved card was refused by the payment provider. Fixed, merged and running on the test site (PR 402). Not yet retested there with Stripe test cards.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Changing a saved card was refused by the payment provider. Fixed, merged and running on the test site (PR 402). Not yet retested there with Stripe test cards.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11878,9 +11897,9 @@
         {
           "id": "ffa-booking-070",
           "name": "Add a test-only role switcher for staff testing",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Merged in pull request 410 and deployed to the test site, where it is switched on; checked that it is off in production. Waiting for Johnson to set the test sign-in, then the four roles get checked on the test site.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Merged in pull request 410 and deployed to the test site, where it is switched on; checked that it is off in production. Waiting for Johnson to set the test sign-in, then the four roles get checked on the test site.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [],
@@ -11900,9 +11919,9 @@
         {
           "id": "ffa-booking-071",
           "name": "Fix stale My bookings, waitlist and Move list wording",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Pricier moves show the right price with no extra Cancelled row, paid waitlist offers leave the list at once, the Move list shows names and price changes, and guests are no longer offered Repeat. Merged and on the test site (PR 406); retest needed.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Pricier moves show the right price with no extra Cancelled row, paid waitlist offers leave the list at once, the Move list shows names and price changes, and guests are no longer offered Repeat. Merged and on the test site (PR 406); retest needed.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11924,9 +11943,9 @@
         {
           "id": "ffa-booking-072",
           "name": "Send confirmation emails for credit bookings and memberships",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Bookings paid with membership credits and membership purchases now queue one confirmation email each. Merged and on the test site (PR 403); retest needed.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Bookings paid with membership credits and membership purchases now queue one confirmation email each. Merged and on the test site (PR 403); retest needed.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11948,9 +11967,9 @@
         {
           "id": "ffa-booking-073",
           "name": "Settle expired waitlist offers",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Expired offers had been silently failing to close because the offer-ended email was missing details; fixed, and the sweep now logs what it does. Merged and on the test site (PR 405); retest needed.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Expired offers had been silently failing to close because the offer-ended email was missing details; fixed, and the sweep now logs what it does. Merged and on the test site (PR 405); retest needed.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11972,9 +11991,9 @@
         {
           "id": "ffa-booking-074",
           "name": "Keep sign-in links out of logs and limit lead roster access",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Sign-in tokens are redacted from logs. Session leads see only their own sessions and no payment details; the card manager revenue view is confirmed as intended. Merged and on the test site (PR 407); retest needed.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Sign-in tokens are redacted from logs. Session leads see only their own sessions and no payment details; the card manager revenue view is confirmed as intended. Merged and on the test site (PR 407); retest needed.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -11996,9 +12015,9 @@
         {
           "id": "ffa-booking-075",
           "name": "Make test seed session times distinct",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Seeded test sessions no longer share start times and rerunning the seed adds nothing. Merged and on the test site (PR 408); confirm there.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Seeded test sessions no longer share start times and rerunning the seed adds nothing. Merged and on the test site (PR 408); confirm there.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -12020,9 +12039,9 @@
         {
           "id": "ffa-booking-076",
           "name": "Explain Player ID lookup with a small hint",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Johnson chose a small question-mark hint on Account: friends can find a Player ID once the player card is published. Merged (PR 409); not yet deployed to the test site.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Johnson chose a small question-mark hint on Account: friends can find a Player ID once the player card is published. Merged (PR 409); not yet deployed to the test site.",
           "last_touched": "2026-12-15",
           "lane": "Build",
           "depends_on": [
@@ -12217,9 +12236,9 @@
         {
           "id": "ffa-booking-085",
           "name": "Review and test the new Sessions and My bookings screens",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
-          "note": "Booked dropdown, calendar view, and recurring and single bookings with per-week skip, reinstate and move. Built to the approved mockups and tested locally in draft PR 425. Not merged or deployed; test site and real-device checks remain.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Booked dropdown, calendar view, and recurring and single bookings with per-week skip, reinstate and move. Built to the approved mockups and tested locally in draft PR 425. Not merged or deployed; test site and real-device checks remain.",
           "last_touched": "2026-12-17",
           "lane": "Build",
           "depends_on": [],
@@ -12234,12 +12253,12 @@
         {
           "id": "ffa-booking-086",
           "name": "Fix the problems found in the 17 Dec test-site retest",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
           "lane": "Build",
           "depends_on": [],
           "last_touched": "2026-12-17",
-          "note": "Recurring-booking fixes, membership-refund handling and checkout screen changes are built and tested locally in draft PR 426. Not merged or deployed; test site, Postgres and real-device checks remain.",
+          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Recurring-booking fixes, membership-refund handling and checkout screen changes are built and tested locally in draft PR 426. Not merged or deployed; test site, Postgres and real-device checks remain.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -12730,19 +12749,20 @@
         {
           "id": "ffa-booking-110",
           "name": "Staff Payments page with refunds",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "last_touched": "2026-12-25",
+          "last_touched": "2026-12-27",
           "lane": "Release",
           "depends_on": [],
-          "note": "On the test site, not live. Staff see every payment and refund in one place and can refund from there. Automated checks passed at phone, tablet and desktop sizes; real payments and real phones are untested. Next: Johnson tries it, then decides on release after the sessions of 28 December to 2 January.",
+          "note": "The staff Payments page with refunds went live with release 552.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-27"
         },
         {
           "id": "ffa-booking-111",
@@ -12839,36 +12859,38 @@
         {
           "id": "ffa-booking-116",
           "name": "Round icon buttons for playing level",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "last_touched": "2026-12-25",
+          "last_touched": "2026-12-26",
           "lane": "Release",
           "depends_on": [],
-          "note": "Approved by Johnson after trying it on the test site. Goes live with the next booking release.",
+          "note": "Live with the new booking page in release 548.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-26"
         },
         {
           "id": "ffa-booking-117",
           "name": "Simpler payment step",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "last_touched": "2026-12-25",
+          "last_touched": "2026-12-26",
           "lane": "Release",
           "depends_on": [],
-          "note": "On the test site: Apple Pay or Google Pay first, and the card form opens only when asked for. Next: check it on a phone.",
+          "note": "Live with the new booking page in release 548. Real Apple Pay and Google Pay are still untested.",
           "evidence": [
             {
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-26"
         },
         {
           "id": "ffa-booking-118",
@@ -13161,19 +13183,20 @@
         {
           "id": "ffa-booking-134",
           "name": "Lead-added reduced-price plus ones",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "depends_on": [],
           "lane": "Release",
           "last_touched": "2026-12-29",
-          "note": "Released switched off on 29 December. A real payment check and one small fix come before it is switched on.",
+          "note": "Lead-added plus ones are switched on live. A real payment check is still to do.",
           "evidence": [
             {
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/579",
               "label": "Plus ones release, switched off"
             }
-          ]
+          ],
+          "completed_on": "2026-12-29"
         },
         {
           "id": "ffa-booking-135",
@@ -13189,19 +13212,20 @@
         {
           "id": "ffa-booking-136",
           "name": "Swap a player, player details and short payment links",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
           "depends_on": [],
           "lane": "Release",
-          "last_touched": "2026-12-29",
-          "note": "On the test site, not live. Johnson checks it and makes two decisions before release."
+          "last_touched": "2026-12-30",
+          "note": "Swap a player, player details and short payment links are live.",
+          "completed_on": "2026-12-30"
         },
         {
           "id": "ffa-booking-137",
           "name": "Pay later for chosen players",
-          "status": "doing",
+          "status": "done",
           "owner": "claude",
-          "note": "Built and on the test site: booking on a tab, pay-by date, booking pause when missed and staff controls. Automated tests and browser walk done; real phone, real email and go-live approval remain.",
+          "note": "Pay later is live. Real-phone and real-email checks are still to do.",
           "last_touched": "2026-12-30",
           "lane": "Build",
           "depends_on": [],
@@ -13211,7 +13235,8 @@
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
             }
-          ]
+          ],
+          "completed_on": "2026-12-30"
         },
         {
           "id": "ffa-booking-138",
@@ -13230,6 +13255,81 @@
             }
           ],
           "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-139",
+          "name": "Watch a session, with website bell",
+          "status": "done",
+          "owner": null,
+          "note": "Added 31 December. Live. The bell has not been tapped on a real phone.",
+          "last_touched": "2026-12-30",
+          "lane": "Booking",
+          "depends_on": [],
+          "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-140",
+          "name": "Fair teams with position and level",
+          "status": "done",
+          "owner": null,
+          "note": "Added 31 December. Live.",
+          "last_touched": "2026-12-30",
+          "lane": "Booking",
+          "depends_on": [],
+          "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-141",
+          "name": "Automatic player cards",
+          "status": "done",
+          "owner": null,
+          "note": "Added 31 December. Live.",
+          "last_touched": "2026-12-30",
+          "lane": "Booking",
+          "depends_on": [],
+          "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-142",
+          "name": "Player notification choices",
+          "status": "done",
+          "owner": null,
+          "note": "Added 31 December. Live. Real push and email are untested.",
+          "last_touched": "2026-12-30",
+          "lane": "Booking",
+          "depends_on": [],
+          "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-143",
+          "name": "Staff waiting list controls",
+          "status": "done",
+          "owner": null,
+          "note": "Added 31 December. Live.",
+          "last_touched": "2026-12-30",
+          "lane": "Booking",
+          "depends_on": [],
+          "completed_on": "2026-12-30"
+        },
+        {
+          "id": "ffa-booking-144",
+          "name": "New front desk screen design",
+          "status": "doing",
+          "owner": null,
+          "note": "Added 31 December. On the test site, not live.",
+          "last_touched": "2026-12-31",
+          "lane": "Staff",
+          "depends_on": []
+        },
+        {
+          "id": "ffa-booking-145",
+          "name": "Check the new booking features on a real phone",
+          "status": "todo",
+          "owner": null,
+          "note": "Added 31 December. Includes the watch bell, payments and notifications.",
+          "last_touched": "2026-12-31",
+          "lane": "Booking QA",
+          "depends_on": []
         }
       ]
     }
