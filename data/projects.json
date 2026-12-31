@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-31",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -9635,7 +9635,7 @@
       "mono": "FT",
       "group": "FFA",
       "status": "20 March · venue chosen · site not live",
-      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet.",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet. A standalone venue planning visualisation prototype has also been implemented and tested locally; onsite and device validation remain open.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9654,9 +9654,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Johnson to review the screens and answer the open entry and rules questions.",
+      "next_step": "Johnson to review the screens and answer the open entry and rules questions. Review the venue prototype on iPad and confirm facility assumptions.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
-      "updated": "29 DEC",
+      "updated": "31 DEC",
       "target_asked_on": "2026-11-28",
       "questions": [],
       "workspace": {
@@ -9861,6 +9861,43 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "28 December website features handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-011",
+          "name": "Implement venue digital twin V2 prototype",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Standalone visualisation and simulation prototype implemented, core scenarios and browser controls tested; no capacity or operational approval.",
+          "last_touched": "2026-12-31",
+          "completed_on": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December digital twin implementation handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-012",
+          "name": "Validate venue prototype on physical device and onsite",
+          "status": "todo",
+          "owner": null,
+          "note": "Review on iPad, confirm venue geometry and operating assumptions, and repeat validation before relying on the prototype.",
+          "last_touched": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December digital twin implementation handover"
             }
           ]
         }
