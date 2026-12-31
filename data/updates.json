@@ -4649,6 +4649,16 @@
         "cards"
       ],
       "snapshot_hash": "0355b912e91f769b3408611bd781ef2f201663c3811871f14ca0c707bd510983"
+    },
+    {
+      "id": "chatgpt-20261231-card-artwork-fidelity",
+      "fingerprint": "a28e3de77a53e51630a4d4ba9d9e07f99287bdfc2fdf47b045f54f98b1a4e5e0",
+      "date": "2026-12-31",
+      "editor": "chatgpt",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "9649f9826e9ac60e992c96056a712f19acd6fa5d02e80fc7a6bbc43bc9fc17e7"
     }
   ]
 }
