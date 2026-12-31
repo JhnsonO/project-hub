@@ -9635,7 +9635,7 @@
       "mono": "FT",
       "group": "FFA",
       "status": "20 March · venue chosen · site not live",
-      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet. A standalone venue planning visualisation prototype has also been implemented and tested locally, including a rendering compatibility repair; onsite and physical-device validation remain open.",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet. A standalone venue planning visualisation prototype has also been implemented and tested locally, including a rendering compatibility repair and later reliability and speed improvements; onsite and physical-device validation remain open.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9918,6 +9918,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "31 December digital twin V2.1 rendering repair handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-014",
+          "name": "Improve venue prototype reliability and speed",
+          "status": "done",
+          "owner": "claude",
+          "note": "Narrow gate jam and a recalculation crash fixed, and the day calculation made several times faster with the same look. Tested in browser emulation; physical device and site checks remain open.",
+          "last_touched": "2026-12-31",
+          "completed_on": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December digital twin V3.2.1 handover"
             }
           ]
         }
