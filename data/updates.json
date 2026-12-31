@@ -4589,6 +4589,16 @@
         "cards"
       ],
       "snapshot_hash": "cb11418a14ba459045a4ed2124aef11afa29a06efe2d28d5ed72cbc832073090"
+    },
+    {
+      "id": "claude-20261231-twin-v321-01",
+      "fingerprint": "1cb7394cd6d8dff8f53f53b771487c1373b7bbf93c88b4a6bf1ac56ae43d6bfd",
+      "date": "2026-12-31",
+      "editor": "claude",
+      "projects": [
+        "ffa-tournaments-2027"
+      ],
+      "snapshot_hash": "2e519361ca3bef69a14dde4dc9290e0933dc00f165bb6c5e21f2805f19540b18"
     }
   ]
 }
