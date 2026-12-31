@@ -9635,7 +9635,7 @@
       "mono": "FT",
       "group": "FFA",
       "status": "20 March · venue chosen · site not live",
-      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet. A standalone venue planning visualisation prototype has also been implemented and tested locally; onsite and device validation remain open.",
+      "summary": "Saturday 20 March 2027 is the chosen date for the ACS tournament and a venue has been chosen. A first version of the tournament website (team entry, staff tools and match day screens) is built and tested locally. It is not live yet. A standalone venue planning visualisation prototype has also been implemented and tested locally, including a rendering compatibility repair; onsite and physical-device validation remain open.",
       "milestones": [
         {
           "name": "Define the 2027 programme",
@@ -9887,7 +9887,7 @@
           "name": "Validate venue prototype on physical device and onsite",
           "status": "todo",
           "owner": null,
-          "note": "Review on iPad, confirm venue geometry and operating assumptions, and repeat validation before relying on the prototype.",
+          "note": "Review repaired prototype on physical iPad, confirm venue geometry and operating assumptions, and repeat validation before relying on the prototype.",
           "last_touched": "2026-12-31",
           "lane": "ACS feasibility",
           "depends_on": [
@@ -9898,6 +9898,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "31 December digital twin implementation handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-013",
+          "name": "Repair prototype tablet rendering and compatibility fallback",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Standalone rendering repair and simplified fallback implemented; visual checks passed in Chromium and Linux WebKit tablet emulation. Physical iPad acceptance remains open.",
+          "last_touched": "2026-12-31",
+          "completed_on": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December digital twin V2.1 rendering repair handover"
             }
           ]
         }
