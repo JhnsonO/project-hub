@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2026-12-31",
-  "updated_by": "claude",
+  "updated_by": "chatgpt",
   "groups": [
     "FFA",
     "OEV",
@@ -8840,6 +8840,16 @@
           ],
           "last_touched": "2026-12-28",
           "note": "The player home page draws its fire the old way, so an iPad could show a black box over the card."
+        },
+        {
+          "id": "cards-studio-lighting",
+          "name": "Refine reflections and engraving on 3D cards",
+          "status": "doing",
+          "owner": null,
+          "lane": "Build",
+          "depends_on": [],
+          "last_touched": "2026-12-31",
+          "note": "Staged sharper resting frames, angled reflections and soft shadows. Gold checked locally at three angles. Player and phone review pending before publication."
         }
       ]
     },
