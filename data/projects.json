@@ -9920,6 +9920,26 @@
               "label": "31 December digital twin V2.1 rendering repair handover"
             }
           ]
+        },
+        {
+          "id": "ffa-tournaments-2027-014",
+          "name": "Upgrade venue prototype graphics",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Added articulated crowd figures, surface textures, lighting and three quality settings. WebKit visual review complete. Physical device checks remain open.",
+          "last_touched": "2026-12-31",
+          "completed_on": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-013"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December graphics handover"
+            }
+          ]
         }
       ],
       "blocker": "Demand, venue booking and current supplier quote are not yet confirmed."
