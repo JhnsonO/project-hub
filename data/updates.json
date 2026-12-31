@@ -4559,6 +4559,16 @@
         "ffa-tournaments-2027"
       ],
       "snapshot_hash": "9f8e9738ac0b4b9e7cd2faab9a4c9e74acf9de973a6803b28f35e195ed0b4bfb"
+    },
+    {
+      "id": "claude-20261231-booking-two-fixes",
+      "fingerprint": "e34d480a0dc99b423bee2072fb3c0f8a0d7f6bb1136da2939db7a03e03d207af",
+      "date": "2026-12-31",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e384c6578f5b3d498c2721d5db52ba2b37e7cdd392fbdcce8b87f85fc44b9ea9"
     }
   ]
 }
