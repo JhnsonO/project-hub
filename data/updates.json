@@ -685,16 +685,6 @@
       "snapshot_hash": "351ccd4133a84cccd34b016d602fffaf61dd86ee8379c8e32f4b3bcaf6a91b3e"
     },
     {
-      "id": "chatgpt-20261112-ulaw-ip-daily-catchup-01",
-      "fingerprint": "879fb6f42df9b9da6587322c5b9a09bcef1c7a5e0d26a28c53841bdc1f1ef277",
-      "date": "2026-11-12",
-      "editor": "chatgpt",
-      "projects": [
-        "law-ip"
-      ],
-      "snapshot_hash": "4366c22ca8c1b075bf734a08cdd688bcd5c1756ad0e00360267d969b43ac373a"
-    },
-    {
       "id": "claude-20261113-media-claim-sheet-01",
       "fingerprint": "be165155ca93c4af73982f295e3752bfd075446b2d2b1b0b80049c3b24507682",
       "date": "2026-11-13",
@@ -4538,6 +4528,17 @@
         "ffa-tax"
       ],
       "snapshot_hash": "215a0a7ebbbb2c5ee9a9539df506f593e7617dda898464707cd85508abe83d85"
+    },
+    {
+      "id": "claude-20261231-ownership-confirmed",
+      "fingerprint": "91a36cd3035444488a8e3fe040334c04797bbcca83a90f9814aa87d664bc2eab",
+      "date": "2026-12-31",
+      "editor": "claude",
+      "projects": [
+        "family-history",
+        "classic-african-foods"
+      ],
+      "snapshot_hash": "2d89bf981ef9c12b09b5fbb5957f00539c3c9e8b934e2bf767332fe15cac7f8d"
     }
   ]
 }
