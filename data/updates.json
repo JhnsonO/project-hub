@@ -4579,6 +4579,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "30f21cea4415c8fd708487bed6bb05ec23cd9e40dedb4a4a26150ace2ea77c2d"
+    },
+    {
+      "id": "claude-20261231-3d-card-player",
+      "fingerprint": "cdbc59f7a794eb8dbc64deb1ecafd5f4893de436203765b3eb5617a40d7bc8ed",
+      "date": "2026-12-31",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "cb11418a14ba459045a4ed2124aef11afa29a06efe2d28d5ed72cbc832073090"
     }
   ]
 }
