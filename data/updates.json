@@ -4711,6 +4711,16 @@
         "cards"
       ],
       "snapshot_hash": "45cdefb6a0e3839f16b9d15772e9aa139ba282210ec009479810984cf72ddc6e"
+    },
+    {
+      "id": "claude-20270101-football-cm-programme-01",
+      "fingerprint": "4b7a7250dd9079fb18aa2dd8f5fcc295e0c012189bb9ebb8c45ba8a012d8d07c",
+      "date": "2027-01-01",
+      "editor": "claude",
+      "projects": [
+        "football-development"
+      ],
+      "snapshot_hash": "208721236667254abee461a5c56fb850047b88400723ede22748e2ea4cc15bf0"
     }
   ]
 }
