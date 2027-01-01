@@ -4689,6 +4689,18 @@
         "cards"
       ],
       "snapshot_hash": "8b70666baa440c0f312e2ad35cd07ecec60a65e38af2a3094e0490e9ebccc846"
+    },
+    {
+      "id": "claude-20270101-daily-review",
+      "fingerprint": "7a53662ca3218878ce0d088c491eee7552d51fb5615766ee479a31fb229962d1",
+      "date": "2027-01-01",
+      "editor": "claude",
+      "projects": [
+        "cards",
+        "ffa-tournaments-2027",
+        "web"
+      ],
+      "snapshot_hash": "581f60c8f114671cc65d4be1ac1c12c1108861e1501b11b187749414ba5214fe"
     }
   ]
 }
