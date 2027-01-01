@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2027-01-01",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -9293,8 +9293,8 @@
       "name": "Johnson Football Development",
       "mono": "FD",
       "group": "Personal",
-      "status": "Programme definition in progress",
-      "summary": "Johnson is defining a structured return to competitive 11-a-side football, with a long-term Step 1 ambition and an immediate focus on becoming more clinical. The plan uses indoor ball work, structured Monday and Friday pitch sessions, and an ADHD-friendly morning routine with a short and fuller version.",
+      "status": "Programme written; starts 4 January",
+      "summary": "A January to July 2027 development programme towards competitive 11-a-side football as a central midfielder, with a long-term Step 1 ambition and finishing and first touch as the first priorities. It is laid out week by week with an ADHD-friendly routine.",
       "milestones": [
         {
           "name": "Define goal and training constraints",
@@ -9302,31 +9302,24 @@
         },
         {
           "name": "Build the specific pre-return programme",
-          "status": "doing"
+          "status": "done"
         },
         {
           "name": "Complete the block and readiness review",
           "status": "todo"
         }
       ],
-      "next_step": "Finish the two-version morning ball-mastery and mobility baseline plus the Monday and Friday finishing sessions, then record simple starting tests before beginning the focused block.",
-      "watch": "The exact block duration, gym load, return date and club pathway are not confirmed. The assistant-proposed six-week schedule is not an agreed deadline or programme rule.",
-      "updated": "31 DEC",
+      "next_step": "Start week 1 on 4 January and record the first starting tests in week 6.",
+      "watch": "Trial dates and club pathway are not confirmed.",
+      "updated": "01 JAN",
       "target_asked_on": "2026-11-22",
-      "questions": [
-        {
-          "id": "football-development-return-date",
-          "text": "When should the first 11-a-side return or trial happen?",
-          "asked_on": "2026-11-22"
-        }
-      ],
       "workspace": {
         "provider": "Google",
-        "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit"
+        "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit"
       },
       "roadmap": {
         "provider": "Google",
-        "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit"
+        "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit"
       },
       "tasks": [
         {
@@ -9350,10 +9343,10 @@
         {
           "id": "football-development-002",
           "name": "Design the specific pre-return training block",
-          "status": "todo",
-          "owner": null,
-          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Turn the confirmed environments and work constraints into a specific programme. Duration and loads remain open until Johnson confirms them.",
-          "last_touched": "2026-11-22",
+          "status": "done",
+          "owner": "claude",
+          "note": "Week-by-week January to July programme written.",
+          "last_touched": "2027-01-01",
           "lane": "Programme",
           "depends_on": [
             "football-development-001"
@@ -9363,16 +9356,22 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit",
               "label": "Football development board and handover"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit",
+              "label": "Central midfield programme"
             }
-          ]
+          ],
+          "completed_on": "2027-01-01"
         },
         {
           "id": "football-development-003",
           "name": "Define the daily ball-mastery and mobility baseline",
-          "status": "todo",
-          "owner": null,
-          "note": "Moved back to To do on 31 December: no recorded activity for 14 or more days. Define two ADHD-friendly morning versions: a short daily baseline and a fuller option. Keep ball mastery and mobility specific, repeatable and uncrowded.",
-          "last_touched": "2026-11-23",
+          "status": "done",
+          "owner": "claude",
+          "note": "Short and full morning versions written.",
+          "last_touched": "2027-01-01",
           "lane": "Daily routine",
           "depends_on": [
             "football-development-002"
@@ -9382,16 +9381,22 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit",
               "label": "Football development board and handover"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit",
+              "label": "Central midfield programme"
             }
-          ]
+          ],
+          "completed_on": "2027-01-01"
         },
         {
           "id": "football-development-004",
           "name": "Build structured Monday and Friday finishing sessions",
-          "status": "todo",
-          "owner": null,
-          "note": "Use the practical pitch access before kickabouts for highly structured work focused on finishing and match-relevant technique.",
-          "last_touched": "2026-11-22",
+          "status": "done",
+          "owner": "claude",
+          "note": "Monday and Friday finishing session and progression written.",
+          "last_touched": "2027-01-01",
           "lane": "Pitch",
           "depends_on": [
             "football-development-002"
@@ -9401,16 +9406,22 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit",
               "label": "Football development board and handover"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit",
+              "label": "Central midfield programme"
             }
-          ]
+          ],
+          "completed_on": "2027-01-01"
         },
         {
           "id": "football-development-005",
           "name": "Set measurable starting technical tests",
-          "status": "todo",
-          "owner": null,
-          "note": "Choose simple repeatable measures for finishing, first touch and movement before the training block begins.",
-          "last_touched": "2026-11-22",
+          "status": "done",
+          "owner": "claude",
+          "note": "Repeatable starting tests and review weeks set.",
+          "last_touched": "2027-01-01",
           "lane": "Baseline",
           "depends_on": [
             "football-development-002"
@@ -9420,16 +9431,22 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit",
               "label": "Football development board and handover"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit",
+              "label": "Central midfield programme"
             }
-          ]
+          ],
+          "completed_on": "2027-01-01"
         },
         {
           "id": "football-development-006",
           "name": "Set the weekly gym and recovery load",
-          "status": "todo",
-          "owner": null,
-          "note": "Fit gym and recovery around the football work after the core technical sessions are fixed.",
-          "last_touched": "2026-11-22",
+          "status": "done",
+          "owner": "claude",
+          "note": "Weekly gym and rest pattern set in the programme.",
+          "last_touched": "2027-01-01",
           "lane": "Physical",
           "depends_on": [
             "football-development-003",
@@ -9440,8 +9457,14 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1Oe0f-pQVOWrLjUIYYyDifOXyLAkfuAyyI2nflGKhHnw/edit",
               "label": "Football development board and handover"
+            },
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1lmeynN8JPzWJqyWOLxQn-KS1KVnpdJuCE9FR8z-L_6c/edit",
+              "label": "Central midfield programme"
             }
-          ]
+          ],
+          "completed_on": "2027-01-01"
         },
         {
           "id": "football-development-007",
