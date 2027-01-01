@@ -4751,6 +4751,16 @@
         "cards"
       ],
       "snapshot_hash": "867b1eb27a13a04bf87f83940b0787e2e50ad0e671aad270e5621afe52e4bb2d"
+    },
+    {
+      "id": "claude-20270101-booking-freeze-fix",
+      "fingerprint": "adca9634e308c2c2a6eee5f8055a1c818fbfe9b691626e8a87f41c6d129624ac",
+      "date": "2027-01-01",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "e6dda2e1cdb70ee65c85f61163a0cadbc4c7e0bc7ffa624bf3ae863b3cb2c45e"
     }
   ]
 }
