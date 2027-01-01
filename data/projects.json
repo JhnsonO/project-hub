@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "updated": "2027-01-01",
-  "updated_by": "chatgpt",
+  "updated_by": "claude",
   "groups": [
     "FFA",
     "OEV",
@@ -1175,7 +1175,7 @@
       ],
       "next_step": "Play a website goal on a real phone on mobile data. Use the new Watch screen on a real phone with a real match. Approve or revise the five-stage Sessions-tab mockup, then open and test its PR; separately decide whether the remaining auto-binned sessions stay binned, and complete the real-session and real-phone checks.",
       "blocker": "The five-stage Sessions-tab work is on a pushed branch with no PR or merge. Real-session Acuity output and physical-phone acceptance also remain open.",
-      "updated": "31 DEC",
+      "updated": "01 JAN",
       "workspace": {
         "provider": "GitHub",
         "url": "https://github.com/users/JhnsonO/projects/5/views/"
@@ -3768,6 +3768,25 @@
               "provider": "GitHub",
               "url": "https://github.com/JhnsonO/ffa-media/pull/543",
               "label": "PR #543 release"
+            }
+          ]
+        },
+        {
+          "id": "media-094",
+          "name": "Build the session history screen",
+          "status": "todo",
+          "owner": null,
+          "note": "Design approved: who did what and when on each session, visible to two people only. Planned, not built.",
+          "last_touched": "2027-01-01",
+          "lane": "Publishing",
+          "start": null,
+          "end": null,
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/issues/607",
+              "label": "Issue #607"
             }
           ]
         }
