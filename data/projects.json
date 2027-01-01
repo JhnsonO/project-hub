@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "updated_by": "claude",
   "groups": [
     "FFA",
@@ -31,7 +31,7 @@
       ],
       "next_step": "Change the Saturday time on About Us and confirm the Memberships page is published.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "31 DEC",
+      "updated": "01 JAN",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -1111,6 +1111,23 @@
           "last_touched": "2026-12-26",
           "lane": "Content",
           "depends_on": []
+        },
+        {
+          "id": "web-058",
+          "name": "Save the two home page fixes to the site source",
+          "status": "todo",
+          "owner": null,
+          "note": "Added 1 January. The phone bell and week label fixes are live but not yet in the saved page code, so a rebuild would undo them.",
+          "last_touched": "2026-12-31",
+          "lane": "Facelift",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "31 December home page fix handover"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"
@@ -6329,7 +6346,7 @@
       ],
       "next_step": "Check a few player profiles on your own iPad and phone. Then improve the Stone rear and sides and the Legend rock texture, keeping its gold rim and molten logo. Also still open: check the Players and Game results pages and goal claiming on a real phone, give the player home page the iPad fire fix, and correct the 11 December results.",
       "watch": "The 3D cards are live but have not been tried on a real iPhone, iPad or Android phone; speed and battery use are not measured. A streak does not end when a player stops coming.",
-      "updated": "31 DEC",
+      "updated": "01 JAN",
       "target_asked_on": "2026-11-06",
       "questions": [
         {
@@ -8535,9 +8552,9 @@
         {
           "id": "cards-account-migration-plan",
           "name": "Agree the Player Accounts migration and phased launch",
-          "status": "doing",
+          "status": "todo",
           "owner": "chatgpt",
-          "note": "January 2027 is account creation, existing-card linking and identity issue resolution. Gradually introduce booking and Player of the Month after January; booking remains readiness-gated. Exact dates, claim rules and the competition scoring period remain open. No January Player of the Month competition; start after onboarding.",
+          "note": "January 2027 is account creation, existing-card linking and identity issue resolution. Gradually introduce booking and Player of the Month after January; booking remains readiness-gated. Exact dates, claim rules and the competition scoring period remain open. No January Player of the Month competition; start after onboarding. Moved back to To do on 1 January: no recorded activity since 18 December.",
           "last_touched": "2026-12-18",
           "lane": "Launch planning",
           "depends_on": [],
@@ -9758,7 +9775,7 @@
       ],
       "next_step": "Johnson to review the screens and answer the open entry and rules questions. Review the venue prototype on iPad and confirm facility assumptions.",
       "watch": "The shortlist is visual and provisional. Availability, sizing, personalisation, proofs, pricing, order deadline and pairwise clash checks are not final.",
-      "updated": "31 DEC",
+      "updated": "01 JAN",
       "target_asked_on": "2026-11-28",
       "questions": [],
       "workspace": {
@@ -10040,6 +10057,26 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
               "label": "31 December digital twin V3.2.1 handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-tournaments-2027-015",
+          "name": "Upgrade venue prototype graphics",
+          "status": "done",
+          "owner": "chatgpt",
+          "note": "Added crowd figures, surface textures, lighting and quality settings. Checked in browser emulation only. Added 1 January.",
+          "last_touched": "2026-12-31",
+          "completed_on": "2026-12-31",
+          "lane": "ACS feasibility",
+          "depends_on": [
+            "ffa-tournaments-2027-011"
+          ],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/13d1_Ijw9G_Or4H1Harwrcuhrg3P5k5dfp4k4u7zCwqs/edit",
+              "label": "31 December graphics handover"
             }
           ]
         }
