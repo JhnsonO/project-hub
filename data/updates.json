@@ -4761,6 +4761,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "e6dda2e1cdb70ee65c85f61163a0cadbc4c7e0bc7ffa624bf3ae863b3cb2c45e"
+    },
+    {
+      "id": "claude-20270101-switched-team-goals",
+      "fingerprint": "88d466c10fcf77c558c1ba8041fa0a6bc6c0fa25f700e777bb86a9540ee85c3f",
+      "date": "2027-01-01",
+      "editor": "claude",
+      "projects": [
+        "web"
+      ],
+      "snapshot_hash": "f39bd9abf37608f9495f5ee1a0810b28f6754caedf15f16fd7e910c02721d011"
     }
   ]
 }

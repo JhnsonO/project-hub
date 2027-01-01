@@ -1128,6 +1128,28 @@
               "label": "31 December home page fix handover"
             }
           ]
+        },
+        {
+          "id": "web-059",
+          "name": "Let players who switch teams be named for goals",
+          "status": "done",
+          "owner": null,
+          "note": "Released to the app and the Game results page; button checked live, no test goal submitted.",
+          "last_touched": "2027-01-01",
+          "lane": "Website",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "completed_on": "2027-01-01",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/612",
+              "label": "Release pull request"
+            }
+          ],
+          "date_basis": "observed",
+          "date_note": "Released and checked on 1 January 2027."
         }
       ],
       "target": "2026-10-30"
