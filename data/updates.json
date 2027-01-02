@@ -4791,6 +4791,16 @@
         "cards"
       ],
       "snapshot_hash": "1e6858403069c0c6174d985af2db6215cdfffa650269b23cf1abd5a027d70373"
+    },
+    {
+      "id": "claude-20270102-full-test",
+      "fingerprint": "a501a72939d50dd2ad8232d1ae71f3941d62609784d640247b1f1d49c2bdf997",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "912f97efb7172605a2da05b1764307ab045b7f789f22ad264675ed65a905ca3d"
     }
   ]
 }
