@@ -14,7 +14,7 @@
       "mono": "FW",
       "group": "FFA",
       "status": "Live · new booking and home pages",
-      "summary": "The booking page and home page are live with tabs, and Oswald fonts are now on every page. The session list shows both sessions on double days.",
+      "summary": "The booking page and home page are live with tabs, and Oswald fonts are now on every page. The session list shows both sessions on double days. On 2 January the Saturday time and other out-of-date wording were corrected, layout faults fixed and two old sign-up forms switched off.",
       "milestones": [
         {
           "name": "Site + shop live",
@@ -29,9 +29,9 @@
           "status": "todo"
         }
       ],
-      "next_step": "Change the Saturday time on About Us and confirm the Memberships page is published.",
+      "next_step": "Confirm the Memberships page is published and save the live page fixes to the site source.",
       "watch": "Do not treat the conversation's completion claim as verified: the live result panels were present while the leaderboard and season totals remained at zero. Most 16 November scorer and assist fields are unresolved and must not be inferred.",
-      "updated": "01 JAN",
+      "updated": "02 JAN",
       "workspace": {
         "provider": "Google",
         "url": "https://docs.google.com/document/d/1Ai973jkiOD_3WvG1ra2sFiIzPO3F3R1AlGIvKzZWWXA/edit"
@@ -1105,20 +1105,28 @@
         {
           "id": "web-056",
           "name": "Change the Saturday time on About Us",
-          "status": "todo",
+          "status": "done",
           "owner": null,
-          "note": "Added 31 December. The last tracker check showed 9am; it should be 9:15.",
-          "last_touched": "2026-12-26",
+          "note": "Saturday 9:15am wording corrected live on 2 January and checked in a test browser. Not checked on a real phone.",
+          "last_touched": "2027-01-02",
           "lane": "Content",
-          "depends_on": []
+          "depends_on": [],
+          "completed_on": "2027-01-02",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "2 January Booking tracker entries"
+            }
+          ]
         },
         {
           "id": "web-058",
           "name": "Save the two home page fixes to the site source",
           "status": "todo",
           "owner": null,
-          "note": "Added 1 January. The phone bell and week label fixes are live but not yet in the saved page code, so a rebuild would undo them.",
-          "last_touched": "2026-12-31",
+          "note": "Added 1 January. Live page fixes, including the 2 January layout and wording edits, are not all in the saved page code, so a rebuild could undo them.",
+          "last_touched": "2027-01-02",
           "lane": "Facelift",
           "depends_on": [],
           "evidence": [
@@ -1150,6 +1158,78 @@
           ],
           "date_basis": "observed",
           "date_note": "Released and checked on 1 January 2027."
+        },
+        {
+          "id": "web-060",
+          "name": "Fix layout faults and out-of-date wording on live pages",
+          "status": "done",
+          "owner": null,
+          "note": "Live on 2 January: button, footer and iPad layout fixes, plus FAQ, Terms and product wording, including how renewal works. Checked in a test browser; not on a real phone or Safari.",
+          "last_touched": "2027-01-02",
+          "lane": "Content",
+          "depends_on": [],
+          "completed_on": "2027-01-02",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "2 January Booking tracker entries"
+            }
+          ]
+        },
+        {
+          "id": "web-061",
+          "name": "Switch off the old sign-up forms",
+          "status": "done",
+          "owner": null,
+          "note": "Two old public sign-up pages switched off, not deleted, on 2 January.",
+          "last_touched": "2027-01-02",
+          "lane": "Content",
+          "depends_on": [],
+          "completed_on": "2027-01-02",
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "2 January Booking tracker entries"
+            }
+          ]
+        },
+        {
+          "id": "web-062",
+          "name": "Let lead and staff change teams set by FFA",
+          "status": "done",
+          "owner": null,
+          "note": "Released on 1 January from the goal confirmation step.",
+          "last_touched": "2027-01-01",
+          "lane": "Website",
+          "depends_on": [],
+          "completed_on": "2027-01-01",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/610",
+              "label": "Release pull request"
+            }
+          ]
+        },
+        {
+          "id": "web-063",
+          "name": "Raise the daily goal claim limits",
+          "status": "done",
+          "owner": null,
+          "note": "Released on 1 January so more claims can be made in a day.",
+          "last_touched": "2027-01-01",
+          "lane": "Website",
+          "depends_on": [],
+          "completed_on": "2027-01-01",
+          "evidence": [
+            {
+              "provider": "GitHub",
+              "url": "https://github.com/JhnsonO/ffa-media/pull/611",
+              "label": "Release pull request"
+            }
+          ]
         }
       ],
       "target": "2026-10-30"
@@ -4495,7 +4575,7 @@
       ],
       "next_step": "Build Mercy's working ball-check screen, then show a before and after video.",
       "blocker": "Match-ball evaluation and the M1/hardware acceptance evidence are still unresolved.",
-      "updated": "22 DEC",
+      "updated": "02 JAN",
       "featured": true,
       "workspace": {
         "provider": "GitHub",
@@ -4825,8 +4905,8 @@
           "name": "Specify and accept Mercy's pre-render correction workflow",
           "status": "doing",
           "owner": null,
-          "note": "22 Dec: Johnson tested the ball-check mockup with real video and answered all 12 moments; his answers moved the wrong moments he could judge close to the right view. The still-object option was tested on two pitches and built on a branch, off by default. Nothing rendered or live. Still open: moment finder, the working screen, Mercy's check. OEV issue #18.",
-          "last_touched": "2026-12-22",
+          "note": "22 Dec: Johnson tested the ball-check mockup with real video and answered all 12 moments; his answers moved the wrong moments he could judge close to the right view. The still-object option was tested on two pitches and built on a branch, off by default. Nothing rendered or live. Still open: moment finder, the working screen, Mercy's check. OEV issue #18. 2 January: a later match replay idea was parked on the issue; no build change.",
+          "last_touched": "2027-01-02",
           "lane": "Corrections",
           "start": null,
           "end": null,
@@ -12527,14 +12607,14 @@
         {
           "id": "ffa-booking-091",
           "name": "Implement player password and Google sign-in",
-          "status": "doing",
+          "status": "todo",
           "owner": "chatgpt",
           "lane": "Build",
           "depends_on": [
             "ffa-booking-090"
           ],
           "last_touched": "2026-12-19",
-          "note": "Authentication code is merged in #444; current main CI green. Real Google test login worked. Account-only production release authorised but not activated: dedicated hostname, provider configuration, backup, full link redemption and existing-player acceptance remain pending.",
+          "note": "Authentication code is merged in #444; current main CI green. Real Google test login worked. Account-only production release authorised but not activated: dedicated hostname, provider configuration, backup, full link redemption and existing-player acceptance remain pending. Moved back to To do on 2 January: no activity recorded on this task for 14 days.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -12551,14 +12631,14 @@
         {
           "id": "ffa-booking-092",
           "name": "Build approved player account area and Players chip",
-          "status": "doing",
+          "status": "todo",
           "owner": "chatgpt",
           "lane": "Build",
           "last_touched": "2026-12-19",
           "depends_on": [
             "ffa-booking-090"
           ],
-          "note": "Account area merged in #444; staging new-account flow worked. Production player access remains disabled; existing-player linking, final device and account-area acceptance pending.",
+          "note": "Account area merged in #444; staging new-account flow worked. Production player access remains disabled; existing-player linking, final device and account-area acceptance pending. Moved back to To do on 2 January: no activity recorded on this task for 14 days.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -12575,14 +12655,14 @@
         {
           "id": "ffa-booking-093",
           "name": "Wire booking into the FFA Media staff app and Players link-up",
-          "status": "doing",
+          "status": "todo",
           "owner": "claude",
           "lane": "Design",
           "depends_on": [
             "ffa-booking-092"
           ],
           "last_touched": "2026-12-19",
-          "note": "Bookings entry (#445), consolidated booking work (#444), the phone frame fix (#447) and a membership refund test fix (#448) are merged to main; live services redeployed with booking off by flags. Test site shows Bookings on phone and desktop; tablet and live app unchecked. Wiring mock-up awaits review.",
+          "note": "Bookings entry (#445), consolidated booking work (#444), the phone frame fix (#447) and a membership refund test fix (#448) are merged to main; live services redeployed with booking off by flags. Test site shows Bookings on phone and desktop; tablet and live app unchecked. Wiring mock-up awaits review. Moved back to To do on 2 January: no activity recorded on this task for 14 days.",
           "evidence": [
             {
               "provider": "GitHub",
@@ -13583,6 +13663,23 @@
               "provider": "Google",
               "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
               "label": "FFA Booking board, roadmap and handover"
+            }
+          ]
+        },
+        {
+          "id": "ffa-booking-151",
+          "name": "Players page tabs for accounts, guests and no login",
+          "status": "doing",
+          "owner": "claude",
+          "note": "Built and on the test site on 2 January, not live. Waiting for the owner to look; not checked signed in or on a real phone.",
+          "last_touched": "2027-01-02",
+          "lane": "Build",
+          "depends_on": [],
+          "evidence": [
+            {
+              "provider": "Google",
+              "url": "https://docs.google.com/document/d/1SrEUEgyqk4ubEyPJvVJKBAJUyDJmq5_MDXWby2IzYag/edit",
+              "label": "2 January Booking tracker entries"
             }
           ]
         }
