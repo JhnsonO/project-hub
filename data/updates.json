@@ -4781,6 +4781,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "ef5c833038ce8a45a12021e9ff431969130844fad9f34f471838a2bad4666750"
+    },
+    {
+      "id": "claude-20270102-flames-v6-live",
+      "fingerprint": "36fcd0b606095282dba3763d35016996e93f885850bfe1955f798925a96970e0",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "cards"
+      ],
+      "snapshot_hash": "1e6858403069c0c6174d985af2db6215cdfffa650269b23cf1abd5a027d70373"
     }
   ]
 }
