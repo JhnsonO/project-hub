@@ -4821,6 +4821,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "13dc29087ab397c6be6860f2989417770f68d49b318437403df0699906624183"
+    },
+    {
+      "id": "claude-20270102-owner-view-mockups",
+      "fingerprint": "fe71c2c6cb16f941ad45cad4c963c41842ded8fd0ce4de4efec1cf7bffb20881",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "585faf93007b1554c38f955dd5896074ac6a8ecef54e72620e23535e40c00b59"
     }
   ]
 }
