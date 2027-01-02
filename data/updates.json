@@ -4893,6 +4893,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "cb8b71e6cda49e286984c4a4a961eac0238cf4d217c3354618be2971fa5b45ad"
+    },
+    {
+      "id": "claude-20270102-test-fixes",
+      "fingerprint": "7ab835a6753aee859966ddaecd2808dbde96c2e346ecf736aa6224c4d2acabc0",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "fa0d2c0b4dcd64f985edf174cfa33a773ef6dbe80329f65c6bf6e97eda2c0673"
     }
   ]
 }

@@ -13633,9 +13633,9 @@
         {
           "id": "ffa-booking-150",
           "name": "Fix the faults from the full test",
-          "status": "todo",
+          "status": "doing",
           "owner": "claude",
-          "note": "Ranked list is in the private handover. Waiting for the go-ahead.",
+          "note": "Ticked fixes are on the test site and passed local tests. Nothing is live yet: waiting on the owner's answers, one remaining test-site blocker and his go-ahead.",
           "last_touched": "2027-01-02",
           "lane": "Booking",
           "depends_on": [
