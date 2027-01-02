@@ -4801,6 +4801,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "912f97efb7172605a2da05b1764307ab045b7f789f22ad264675ed65a905ca3d"
+    },
+    {
+      "id": "claude-20270102-owner-view-built",
+      "fingerprint": "01f3d88666d402560a7925b728fcfabaf61c9e7cdb42bdf7082331ae65734a0e",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "4dc36502b1944b12ec6735ad2abdd74c7a54a91f999da8509d0b312a806b51f4"
     }
   ]
 }
