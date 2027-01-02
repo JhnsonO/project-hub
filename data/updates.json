@@ -4873,6 +4873,16 @@
         "oev"
       ],
       "snapshot_hash": "58940925f2827e942ff4c2d1d7350136fe7c588e292e82006a7a122c118a8ca8"
+    },
+    {
+      "id": "claude-20270102-owner-view-tidy",
+      "fingerprint": "eddcc6b349aefe106255eeb5551abbd4b8cc3fd5e131ee5afa86d9edeeafaa91",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "9e3b84d89b8a412eef0815e8e0f29f2741a05fb3d8964650500e397ff3615636"
     }
   ]
 }
