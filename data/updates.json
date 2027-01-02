@@ -4883,6 +4883,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "9e3b84d89b8a412eef0815e8e0f29f2741a05fb3d8964650500e397ff3615636"
+    },
+    {
+      "id": "claude-20270102-desk-menu-overlap",
+      "fingerprint": "9c79583bbe15387e92fd88bd29f426fd44033b96d313201290cdcb40016c1e55",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "cb8b71e6cda49e286984c4a4a961eac0238cf4d217c3354618be2971fa5b45ad"
     }
   ]
 }
