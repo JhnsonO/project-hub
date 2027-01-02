@@ -4841,6 +4841,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "a3b5d5de4f8f3384ea37ad1b87ba0b699776d90dd08efb3c50445e896434c693"
+    },
+    {
+      "id": "claude-20270102-player-tips-live-01",
+      "fingerprint": "d3bdd33a0bc887d8e4fda47ef86f5346aa1ea34d6fceac4ac803de2bc0adf54d",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "b97742966e7c6f7e3eb9f3380e670ee3a204bc43a83ad80ae4b141c793e076c7"
     }
   ]
 }
