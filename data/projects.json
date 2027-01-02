@@ -13529,7 +13529,8 @@
           "owner": null,
           "last_touched": "2027-01-02",
           "lane": "Booking",
-          "depends_on": []
+          "depends_on": [],
+          "completed_on": "2027-01-02"
         },
         {
           "id": "ffa-booking-149",

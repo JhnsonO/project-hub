@@ -4851,6 +4851,16 @@
         "ffa-booking"
       ],
       "snapshot_hash": "b97742966e7c6f7e3eb9f3380e670ee3a204bc43a83ad80ae4b141c793e076c7"
+    },
+    {
+      "id": "claude-20270102-player-tips-date-01",
+      "fingerprint": "474f8eee3a7d663570f6ef41430702333fc80f669da62d042b55fd32e095c3ae",
+      "date": "2027-01-02",
+      "editor": "claude",
+      "projects": [
+        "ffa-booking"
+      ],
+      "snapshot_hash": "1953b2c9d572877257296837ba16a38386898b87b9216023feb3d76850ed1561"
     }
   ]
 }
